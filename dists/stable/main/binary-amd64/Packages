@@ -16,18 +16,18 @@ Description: Conversor de pacotes DEB e RPM com Alien
 
 Package: lume-store
 Architecture: all
-Version: 0.6.4
+Version: 0.6.5
 Priority: optional
 Section: utils
 Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
 Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-3.0, gir1.2-flatpak-1.0, pkexec | policykit-1, gir1.2-appstream-1.0, appstream, gir1.2-packagekitglib-1.0, packagekit, flatpak, apt, python3-apt
 Suggests: aliandeb
-Filename: pool/main/l/lume-store/lume-store_0.6.4_all.deb
-Size: 50270
-MD5sum: 5e8514326ca3b8878af395eb178bc7d3
-SHA1: 69f6d6a9f574b75bab06a079284b388b41c53b26
-SHA256: 4a01ed02c5f3b0d06e5a4c919cd5a76559bcebc7489f7f77139bae820c7c8204
-SHA512: 5459eaa2950a15a386a9962ba53558e2984c40c74dd9b5fa9caa2c8ce7142694838d4b19ded51f772dbb9e25c7a917020537aeba5ff0999d899b8d656141b9b0
+Filename: pool/main/l/lume-store/lume-store_0.6.5_all.deb
+Size: 52752
+MD5sum: 2eee662c34fde62e8ea2fd793b4e9db2
+SHA1: c6963412c9d5eb3d9ccc6411aaa9a5941156dff6
+SHA256: 326766608693e2d927b4b09569137f91dbce97ba23886b72c3d3a56b09c35a64
+SHA512: 22acaaf2e2617f60f921df5c32bb93796bbb820c00156d0888475e7d07eef6dc88229b409ddd15454d284f670b0a8c495bcedb5f71070132a73496370f91e451
 Homepage: https://github.com/eritongrnascimento-svg/lume-store
 Description: Lume Store application catalog
  Browse, install, remove and update applications from APT (through
