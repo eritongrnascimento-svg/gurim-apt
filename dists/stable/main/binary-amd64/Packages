@@ -14,6 +14,26 @@ SHA512: bd3c946261e3be4a461e51b0fd70a5315f3c8603e6b1dcc3b6619875b9797157bd7a3521
 Description: Conversor de pacotes DEB e RPM com Alien
  Interface gráfica e linha de comando para converter e instalar pacotes locais.
 
+Package: gurim-update
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <271584996+eritongrnascimento-svg@users.noreply.github.com>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, pkexec | policykit-1, rsync
+Recommends: flatpak, kdialog, btrfs-progs, libnotify-bin, squashfs-tools
+Filename: pool/main/g/gurim-update/gurim-update_1.0.0_all.deb
+Size: 27144
+MD5sum: 5e2bff3d876df85ff5836ff1bfa146f8
+SHA1: 7a86fe1a9b90c4c113ab562f52c1ba504e9b2699
+SHA256: 0e6bc9cab9c9334aa1c206b79b4dd8a4be5e77b0e3e097d8e1b2dd2cb14ea20d
+SHA512: 5bf4abb1893a2f68b6f9b4aabe114f3aeae4ff752ec011cbae300aa33a48c4ffa99a3012fd749c48819924e619da4c92924433f1f694135824e531311911ec65
+Homepage: https://github.com/eritongrnascimento-svg/gurim-update
+Description: Atualizações do Gurim OS com o risco de cada uma
+ Junta as atualizações do sistema (APT), do Plasma, dos apps Flatpak e dos apps do Gurim
+ (releases do GitHub). Nunca instala sozinho e nunca remove pacotes. Também instala uma
+ versão nova do Gurim OS a partir da ISO, sem formatar (com cópia de segurança no Btrfs).
+
 Package: lume-store
 Architecture: all
 Version: 0.6.5

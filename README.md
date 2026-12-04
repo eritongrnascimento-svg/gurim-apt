@@ -41,8 +41,9 @@ sudo rm /etc/apt/sources.list.d/gurim.sources /usr/share/keyrings/gurim-archive-
 | `lume-store` | Gurim Store, a loja de apps |
 | `nexus-boot` | Nexus Boot, gerenciador de inicialização UEFI |
 | `aliandeb` | AlianDeb, converte pacotes `.rpm` para `.deb` |
+| `gurim-update` | Gurim Update, atualizações com o risco de cada uma |
 
-Os outros apps do Gurim (Player, Jogos, Segurança, Teclado, Update…) entram aqui assim que forem empacotados.
+Os outros apps do Gurim (Player, Jogos, Segurança, Teclado…) entram aqui assim que forem empacotados.
 
 ## Impressão digital da chave
 
