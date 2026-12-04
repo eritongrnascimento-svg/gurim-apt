@@ -1,0 +1,28 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Fri, 04 Dec 2026 04:53:29 +0000
+Description: Apps do Gurim OS
+Label: Gurim OS
+Origin: Gurim OS
+Suite: stable
+MD5Sum:
+ 3e57ae1e15776c42a58ff5e458ea5aaf             1568 Release
+ 6df9a9e9be0b573b86a88fe4ee7d082b             2881 main/binary-amd64/Packages
+ 5b63b4b40a8f1feebf6c5e985ec61453             1509 main/binary-amd64/Packages.gz
+ a1151b5d9a734f97473d2f873eae9fa2             1576 main/binary-amd64/Packages.xz
+SHA1:
+ 2f007203121dba85fdcf12fa47df17135c876de3             1568 Release
+ ba6ccabf74263f2eb7fd8291f50c447fe8f568b3             2881 main/binary-amd64/Packages
+ e55c8ef86d5777c60bb4106ba8dc8299747d42b3             1509 main/binary-amd64/Packages.gz
+ f187f293f714f33a260b5ac6488fdfc1d4c4622e             1576 main/binary-amd64/Packages.xz
+SHA256:
+ 089cfcf861ca1ce06cf6bce2154a59a28b456aab8fa1bf5e6acd7d2909705faa             1568 Release
+ 3b03ef23d85bd84f533d409c5133e0532a0b0c35acd675b04b7bce892fb528db             2881 main/binary-amd64/Packages
+ 8cc7546e54567c9f9ac9a7ca6fa9ffa5711df5c1a10e1b5039622644165bb3ec             1509 main/binary-amd64/Packages.gz
+ 565362963cb47dcdf53b1ff2439269ba23f64d1759f7c0b420f62b7bfb7cc5fb             1576 main/binary-amd64/Packages.xz
+SHA512:
+ e66746055c3447cdf865dd6cf00850f25699594eb458f6d586ff6deb7c97fd6ff934dbe7a94a63278af69a24ae51b9a75739998f96439f5ad83f0837963fecb3             1568 Release
+ 0385e05d60ea61a77ead3a60bc8e65a4993a23fbce1577bdac45b6ae3de6e2607c16fcc001e71a10eb437eeab96ea47aa5135d695ad8018afeaba6440611f399             2881 main/binary-amd64/Packages
+ aa4412bb61bf34c3ef43358c5a0f5d729c312b1147a7319ec7a80e4741933b9feee6897337f702830b108e0d4b4303eb42545bc98589031f0e652c78a3b8f0a4             1509 main/binary-amd64/Packages.gz
+ 0c738fe0323467710f7f5aafa5859a83ce80c232c9086d5a7812788df15ec2358de0fc7915ceaeb5e267350df007b3bcfaef6906630448d73e965ffb7ca74fc9             1576 main/binary-amd64/Packages.xz

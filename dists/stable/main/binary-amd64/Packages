@@ -1,0 +1,56 @@
+Package: aliandeb
+Architecture: amd64
+Version: 0.1.0-1
+Priority: optional
+Section: utils
+Maintainer: AlianDeb Project
+Depends: alien, fakeroot, dpkg, rpm, gjs, gir1.2-gtk-4.0, pkexec | policykit-1, apt, sudo, util-linux, mount, cpio, binutils
+Filename: pool/main/a/aliandeb/aliandeb_0.1.0-1_amd64.deb
+Size: 269788
+MD5sum: f1a09611654de778d9b335ef80ab290d
+SHA1: 1d17a5c3205c54dc25220121fbd0195b679b29f5
+SHA256: 6bcd17e0099b623529cd44095dc93972ef757949a1df0c32a33bf034ce68fd14
+SHA512: bd3c946261e3be4a461e51b0fd70a5315f3c8603e6b1dcc3b6619875b9797157bd7a352104ab8d6304220aadbacba0a623c866592e371b0b3aa4453258ab4275
+Description: Conversor de pacotes DEB e RPM com Alien
+ Interface gráfica e linha de comando para converter e instalar pacotes locais.
+
+Package: lume-store
+Architecture: all
+Version: 0.6.4
+Priority: optional
+Section: utils
+Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
+Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-3.0, gir1.2-flatpak-1.0, pkexec | policykit-1, gir1.2-appstream-1.0, appstream, gir1.2-packagekitglib-1.0, packagekit, flatpak, apt, python3-apt
+Suggests: aliandeb
+Filename: pool/main/l/lume-store/lume-store_0.6.4_all.deb
+Size: 50270
+MD5sum: 5e8514326ca3b8878af395eb178bc7d3
+SHA1: 69f6d6a9f574b75bab06a079284b388b41c53b26
+SHA256: 4a01ed02c5f3b0d06e5a4c919cd5a76559bcebc7489f7f77139bae820c7c8204
+SHA512: 5459eaa2950a15a386a9962ba53558e2984c40c74dd9b5fa9caa2c8ce7142694838d4b19ded51f772dbb9e25c7a917020537aeba5ff0999d899b8d656141b9b0
+Homepage: https://github.com/eritongrnascimento-svg/lume-store
+Description: Lume Store application catalog
+ Browse, install, remove and update applications from APT (through
+ PackageKit) and Flatpak remotes such as Flathub, with AppStream
+ descriptions, icons and screenshots. Local .deb and .rpm files are
+ handed to AlianDeb when it is installed.
+
+Package: nexus-boot
+Architecture: amd64
+Version: 0.3.3
+Priority: optional
+Section: admin
+Maintainer: Nexus Boot <271584996+eritongrnascimento-svg@users.noreply.github.com>
+Installed-Size: 11828
+Depends: libc6 (>= 2.43), libgcc-s1, libgl1, libegl1, libx11-6, libxkbcommon0, libxi6, libxcursor1, libxrandr2, libwayland-client0, libwayland-egl1, bash, pkexec | policykit-1, fdisk, util-linux, mount, udev, dosfstools, efibootmgr, e2fsprogs
+Filename: pool/main/n/nexus-boot/nexus-boot_0.3.3_amd64.deb
+Size: 3278202
+MD5sum: b279d2161271601f9f8584e56f6ecaf1
+SHA1: 4849ba4622458dc42e2167f2e1d0c496ee7203cf
+SHA256: eda333eca0becfdc6ef278b02a70e641ee74d424918242c14d3d4b57266a635a
+SHA512: 2201e049655a4f9c78b135c3eb0adee2784421cd7629884ecbfb25bdccaa08a4e2d36fbf8055c30cb22388f2607a6734cc027c18d088d68b66a258e2c7fb5d64
+Homepage: https://github.com/eritongrnascimento-svg/nexus-boot
+Description: UEFI boot management panel
+ View disks and partitions, manage UEFI boot entries and install the
+ Nexus Boot EFI selector on an EFI system partition.
+

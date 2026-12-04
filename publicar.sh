@@ -44,8 +44,8 @@ mv "dists/$SUITE/Release.tmp" "dists/$SUITE/Release"
 
 # 3. Assinatura (o GPG pede a senha da chave)
 rm -f "dists/$SUITE/InRelease" "dists/$SUITE/Release.gpg"
-gpg --default-key "$CHAVE" --digest-algo SHA512 --clearsign -o "dists/$SUITE/InRelease" "dists/$SUITE/Release"
-gpg --default-key "$CHAVE" --digest-algo SHA512 -abs -o "dists/$SUITE/Release.gpg" "dists/$SUITE/Release"
+gpg --pinentry-mode loopback --default-key "$CHAVE" --digest-algo SHA512 --clearsign -o "dists/$SUITE/InRelease" "dists/$SUITE/Release"
+gpg --pinentry-mode loopback --default-key "$CHAVE" --digest-algo SHA512 -abs -o "dists/$SUITE/Release.gpg" "dists/$SUITE/Release"
 
 # 4. Chave pública (o que os usuários baixam)
 gpg --export "$CHAVE" > gurim-archive-keyring.gpg

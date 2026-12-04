@@ -46,7 +46,7 @@ Os outros apps do Gurim (Player, Jogos, Segurança, Teclado, Update…) entram a
 
 ## Impressão digital da chave
 
-A chave que assina o repositório é `CHAVE_AQUI`. Confira com:
+A chave que assina o repositório é `48F4DBC6A6059A17748BEF66921080A64D4B49C9`. Confira com:
 
 ```bash
 gpg --show-keys /usr/share/keyrings/gurim-archive-keyring.gpg
