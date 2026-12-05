@@ -115,3 +115,24 @@ Description: UEFI boot management panel
  View disks and partitions, manage UEFI boot entries and install the
  Nexus Boot EFI selector on an EFI system partition.
 
+Package: pdv-pro
+Architecture: amd64
+Version: 1.0.0-5
+Priority: optional
+Section: misc
+Maintainer: PDV PRO <suporte@pdvpro.local>
+Installed-Size: 80896
+Depends: libc6 (>= 2.17)
+Recommends: chromium | chromium-browser | google-chrome-stable | microsoft-edge-stable, cups-client
+Filename: pool/main/p/pdv-pro/pdv-pro_1.0.0-5_amd64.deb
+Size: 33555124
+MD5sum: 96711eb80438e2b8ec801a4953d1fb88
+SHA1: fd51fb26e8114057b15b38b79177e0aca3fa5a0b
+SHA256: 465e606e8c0061ccb68f74579a72581fab78f1e6593fbb0d94d1d49c91d62bbc
+SHA512: c48e0adb23d0112c76bb1c54cad7b5eb114ba8ad11027398ed9af5e768058f50ea63d78cc4294c018c2eaa9d5d867237d02a2149e087b224e2cd07524f11d0a2
+Homepage: https://www.deliverylwpe.com.br/pdv-pro
+Description: PDV PRO — Passa Tudo (frente de caixa)
+ Sistema de automação comercial: caixa, estoque, financeiro, fiscal e Delivery.
+ Roda um servidor local e abre a tela do caixa em janela própria do navegador.
+ Os dados ficam em ~/.local/share/pdv-pro/data de cada usuário.
+
