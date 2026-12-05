@@ -14,6 +14,27 @@ SHA512: bd3c946261e3be4a461e51b0fd70a5315f3c8603e6b1dcc3b6619875b9797157bd7a3521
 Description: Conversor de pacotes DEB e RPM com Alien
  Interface gráfica e linha de comando para converter e instalar pacotes locais.
 
+Package: gurim-player
+Architecture: all
+Version: 1.1.0
+Priority: optional
+Section: sound
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 136
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-gtk3, gstreamer1.0-gl, gstreamer1.0-plugins-good
+Recommends: gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav
+Filename: pool/main/g/gurim-player/gurim-player_1.1.0_all.deb
+Size: 32312
+MD5sum: f3aa1074755e1eb8f484b7b162bf05fc
+SHA1: b31012c0700e2ad9dc60d9f9f82c75fdb7ba0dea
+SHA256: 0a02ead58967fe524d8ea455cbc80d1468f17bed8014fd65fe6c6cdf16a39601
+SHA512: c306dcd759fd92b1eced8975c2562d674021e1731eaceafe5bd543f5a1669bd859d205ed226571dc74e74d2299a20f509755f6a31002d6690c3dfcf49084c024
+Homepage: https://gurimos.cloud
+Description: Gurim Player — músicas, vídeos e rádios do Gurim OS
+ Player de música e de vídeo do Gurim OS: biblioteca, playlists, rádios, letras sincronizadas,
+ equalizador e visualizadores. Vídeo decodificado e desenhado pela placa (NVDEC/VA-API + OpenGL),
+ legenda, tela cheia e visual vidro fino.
+
 Package: gurim-update
 Architecture: all
 Version: 1.0.0
