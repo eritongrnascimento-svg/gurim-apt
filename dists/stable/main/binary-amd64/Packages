@@ -169,18 +169,18 @@ Description: Lume Store application catalog
 
 Package: gurim-update
 Architecture: all
-Version: 1.1.0
+Version: 1.1.1
 Priority: optional
 Section: admin
 Maintainer: Gurim OS <271584996+eritongrnascimento-svg@users.noreply.github.com>
 Depends: python3, python3-gi, gir1.2-gtk-3.0, pkexec | policykit-1, rsync
 Recommends: flatpak, gir1.2-flatpak-1.0, kdialog, btrfs-progs, libnotify-bin, squashfs-tools
-Filename: pool/main/g/gurim-update/gurim-update_1.1.0_all.deb
-Size: 57808
-MD5sum: 52aa0e48e7a376c72852e18627dd0491
-SHA1: d396d05ea047905d635ad7477d0fef931c68230d
-SHA256: e2ad88d4d88390131fff205f08b0dd2f66201f0754980d28f9828a02f769f16a
-SHA512: a1a855d6b1fcec94ea9a52820c6511cbed5e3fb77a40500c4bf93b0ffb93397ed3509719115ea31facbf137cffa3bb7d5a51c2f07a7360d5f96ba8ba9531e5bf
+Filename: pool/main/g/gurim-update/gurim-update_1.1.1_all.deb
+Size: 58544
+MD5sum: b51c00a4be294edaf5c0b55712a986da
+SHA1: ccc9f5baffee3ff606230d7e9ba5dfe402e2038d
+SHA256: 12eddd39edd0bc2381b052350fbe3ab3b50280399c3e2de3bda5b738b4d4cbe7
+SHA512: a2ef23a48cce518cb20d9bdd0d3e5ecd0091c475931b4354f5685406176db3434cef8df2847a0608f754cbc467e8f6446fbc873f052bc2cecb34ff08b6f36b4b
 Homepage: https://github.com/eritongrnascimento-svg/gurim-update
 Description: Atualizações do Gurim OS com o risco de cada uma
  Junta as atualizações do sistema (APT), do Plasma, dos apps Flatpak e dos apps do Gurim
