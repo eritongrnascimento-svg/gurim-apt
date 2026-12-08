@@ -38,16 +38,24 @@ sudo rm /etc/apt/sources.list.d/gurim.sources /usr/share/keyrings/gurim-archive-
 
 | Pacote | App |
 |---|---|
-| `lume-store` | Gurim Store, a loja de apps |
+| `gurim-store` | Gurim Store, a loja de apps (Flatpak, APT e AppImage) |
+| `lume-store` | nome antigo da Gurim Store (só faz a passagem para `gurim-store`) |
+| `gurim-update` | Gurim Update: atualizações com o risco de cada uma, fontes, drivers e kernels |
+| `gurim-player` | Gurim Player, música e vídeo |
+| `gurim-calculadora` | Gurim Calculadora |
+| `gurim-pdf` | Gurim PDF, leitor e editor de PDF |
+| `gurim-monitor` | Gurim Monitor, monitor do sistema e otimizador de memória |
+| `gurim-archive` | Gurim Archive, compactador (zip, 7z, rar, tar…) |
+| `gurim-smart` | Gurim Smart, troca de arquivos com o app do celular |
 | `nexus-boot` | Nexus Boot, gerenciador de inicialização UEFI |
-| `aliandeb` | AlianDeb, converte pacotes `.rpm` para `.deb` |
-| `gurim-update` | Gurim Update, atualizações com o risco de cada uma |
+| `lintrucks-vtc` | LinTrucks VTC |
+| `pdv-pro` | PDV PRO |
 
-Os outros apps do Gurim (Player, Jogos, Segurança, Teclado…) entram aqui assim que forem empacotados.
+Os outros apps do Gurim (Jogos, Segurança, Teclado…) entram aqui assim que forem empacotados.
 
 ## Impressão digital da chave
 
-A chave que assina o repositório é `48F4DBC6A6059A17748BEF66921080A64D4B49C9`. Confira com:
+A chave que assina o repositório é `4147E7C98786FFD15C739FF416323907E730908B`. Confira com:
 
 ```bash
 gpg --show-keys /usr/share/keyrings/gurim-archive-keyring.gpg

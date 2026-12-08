@@ -1,18 +1,103 @@
-Package: aliandeb
-Architecture: amd64
-Version: 0.1.0-1
+Package: gurim-archive
+Architecture: all
+Version: 1.0.0
 Priority: optional
 Section: utils
-Maintainer: AlianDeb Project
-Depends: alien, fakeroot, dpkg, rpm, gjs, gir1.2-gtk-4.0, pkexec | policykit-1, apt, sudo, util-linux, mount, cpio, binutils
-Filename: pool/main/a/aliandeb/aliandeb_0.1.0-1_amd64.deb
-Size: 269788
-MD5sum: f1a09611654de778d9b335ef80ab290d
-SHA1: 1d17a5c3205c54dc25220121fbd0195b679b29f5
-SHA256: 6bcd17e0099b623529cd44095dc93972ef757949a1df0c32a33bf034ce68fd14
-SHA512: bd3c946261e3be4a461e51b0fd70a5315f3c8603e6b1dcc3b6619875b9797157bd7a352104ab8d6304220aadbacba0a623c866592e371b0b3aa4453258ab4275
-Description: Conversor de pacotes DEB e RPM com Alien
- Interface gráfica e linha de comando para converter e instalar pacotes locais.
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 244
+Provides: archive-manager
+Depends: python3 (>= 3.14), python3-gi, gir1.2-gtk-3.0, gir1.2-pango-1.0, gir1.2-gdkpixbuf-2.0, 7zip
+Recommends: 7zip-rar | unrar | libarchive-tools, lz4, xz-utils, fonts-jetbrains-mono, librsvg2-common
+Suggests: unrar-free
+Filename: pool/main/g/gurim-archive/gurim-archive_1.0.0_all.deb
+Size: 43320
+MD5sum: 1e71c0c962f39c3f83e1e84a1b33082b
+SHA1: 9c78fe358af997c04e2a70591aca573e14d4602f
+SHA256: 0aac75fa9e56aa3e2603c0e9fe43ef8034d93a9be0dac2df9fd76170841b5054
+SHA512: 572c0a5dad1e4f14b8b8d9f9d900ed9cb7ac70367d3b748a334e13633e9597d2e6fbe9a0f6e18f6333c9a74b9e53518792a13adbf4e0c34bee1529b0d781b430
+Homepage: https://gurimos.cloud
+Description: Gurim Archive — compactador de arquivos do Gurim OS
+ O compactador do Gurim OS, no lugar do Ark: abre, navega e extrai zip, 7z, rar, tar
+ (gz, bz2, xz, zst, lz4), gz/xz/bz2/zst/lz4 soltos, iso, cab, cpio, deb e rpm; cria zip,
+ 7z, tar.gz, tar.xz e tar.zst com nível, senha (AES-256, nomes cifrados no 7z), volumes
+ e comentário. Ver sem extrair, arrastar e soltar, adicionar, excluir e renomear dentro
+ do arquivo, testar, localizar; extração em segundo plano com cancelar e proteção contra
+ caminhos e links que saem da pasta (zip slip). Menus "Extrair" e "Compactar" no Dolphin.
+
+Package: gurim-calculadora
+Architecture: all
+Version: 1.0.1
+Priority: optional
+Section: math
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 164
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-pango-1.0
+Recommends: qalc, fonts-jetbrains-mono
+Filename: pool/main/g/gurim-calculadora/gurim-calculadora_1.0.1_all.deb
+Size: 35688
+MD5sum: 9a19f9e700185d64b779f83ee2b1e60f
+SHA1: a8fde2bbd50979b417f94b089b6f3626850599f2
+SHA256: 4c4daf48d8c749bd9823858562aea41a795e12e1f0806c2da142a6263e7bd34c
+SHA512: f60bc8cc974f35a83db9a7d13aae1349915cec59baa279f908b6c7f443d3786504ae8e76c7fc82bf18ba15129256acaf6b9ca8fe6cd72040d6f5da2dc03836c9
+Homepage: https://gurimos.cloud
+Description: Gurim Calculadora — calculadora do Gurim OS
+ Calculadora básica, científica (graus/radianos, logaritmos, potências, raízes, fatorial,
+ constantes e memória), programador (hex/dec/oct/bin lado a lado, operações de bits e tamanho
+ de palavra), conversões de unidades e de moedas (pelo qalc, funciona sem internet com as
+ últimas cotações), financeira (juros, Price/SAC, porcentagem) e gráfico de funções.
+ Histórico lateral, vírgula decimal e contas exatas em decimal (0,1 + 0,2 = 0,3).
+
+Package: gurim-monitor
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 192
+Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-pango-1.0, python3-psutil, systemd
+Recommends: pulseaudio-utils, lm-sensors, fonts-jetbrains-mono
+Suggests: plasma-systemmonitor
+Filename: pool/main/g/gurim-monitor/gurim-monitor_1.0.0_all.deb
+Size: 43352
+MD5sum: 475b6a7b83ce4d1f29f398610533c2da
+SHA1: 2b4dc097e9a16576f062249c85450da403938da6
+SHA256: 09d396aed83eed8f1df261a96cc5aec0076f7f955dd2984109da6d23ab1461d8
+SHA512: 37c70b53fde6533b8953b7cc284d8803f18fb03124e20de43dc7004d7d1196bad558b7b5d9c69946f784b735b96156e6d82d7ff11bb948abffc605fa8af0fad5
+Homepage: https://gurimos.cloud
+Description: Gurim Monitor — monitor do sistema e otimizador de memória do Gurim OS
+ Visão geral do processador (por núcleo), memória e swap, discos, rede, placa de vídeo
+ (NVIDIA, AMD e Intel) e temperaturas, com histórico; aplicativos agrupados pelo escopo
+ systemd, com memória, CPU, encerrar e recuperar memória; processos em árvore, com busca,
+ prioridade e sinais.
+ .
+ O otimizador (serviço do usuário gurim-otimizador) limpa o que os apps deixam em segundo
+ plano: quando um app é fechado, encerra o que sobrou dele, e nos perfis Rigoroso,
+ Recomendado e Completo encerra o que fica em segundo plano sem precisar. Processos
+ essenciais e as exceções escolhidas pelo usuário nunca são tocados.
+
+Package: gurim-pdf
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: graphics
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 184
+Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-poppler-0.18, gir1.2-pango-1.0, python3-pikepdf, python3-pil, ghostscript
+Recommends: tesseract-ocr, tesseract-ocr-por, tesseract-ocr-eng, fonts-jetbrains-mono
+Suggests: ocrmypdf
+Filename: pool/main/g/gurim-pdf/gurim-pdf_1.0.0_all.deb
+Size: 43176
+MD5sum: 6c2445abd86a3f3dfe75d1f2a27f0955
+SHA1: d0ceda73c71ea061c91c131fa46f6bd5af083892
+SHA256: a97b574136e74199cc5cdf59386e1238d914837a3bc892ccb3601e02827a9572
+SHA512: f307f017649bcbd718dece42877aaa4a8585d5e91ca6fb2c7786ad8071c10db846d8da0d51546a4c0a08db4a9dceb71afb2b13f50e5ab1a92f615be0ae931b31
+Homepage: https://gurimos.cloud
+Description: Gurim PDF — leitor e editor de PDF do Gurim OS
+ Leitor e editor de PDF do Gurim OS, no lugar do Okular: abas, miniaturas, sumário, busca,
+ apresentação, modo noturno e impressão. Anotações (realce, sublinhado, tachado, nota, texto,
+ desenho, formas e setas), formulários, assinatura desenhada ou por imagem, texto e imagem na
+ página; reordenar, girar, excluir, extrair e inserir páginas; juntar, dividir, comprimir
+ (Ghostscript), OCR (Tesseract), marca d'água, numeração e metadados, com desfazer e refazer.
 
 Package: gurim-player
 Architecture: all
@@ -35,20 +120,67 @@ Description: Gurim Player — músicas, vídeos e rádios do Gurim OS
  equalizador e visualizadores. Vídeo decodificado e desenhado pela placa (NVDEC/VA-API + OpenGL),
  legenda, tela cheia e visual vidro fino.
 
-Package: gurim-update
+Package: gurim-smart
 Architecture: all
 Version: 1.0.0
+Priority: optional
+Section: net
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 56
+Depends: python3, python3-gi, gir1.2-gtk-3.0, openssl, systemd
+Recommends: libnotify-bin
+Filename: pool/main/g/gurim-smart/gurim-smart_1.0.0_all.deb
+Size: 12592
+MD5sum: 3c1b02e0c25d19497b744cf5d0939931
+SHA1: f808118be206e520e6dd091f70625114df4278cb
+SHA256: f5bdbb62926366d518eb004175c101b5a229623ace1bea32806b0394315cab52
+SHA512: c9c0dc8d2c123c82f90ba7120ecdc3383eb6b07676c607fe7768463c3442bb1a828468156fab7a75ab73dbc66500d76a13ac657c5e34889317bfac86874838a3
+Homepage: https://gurimos.cloud
+Description: Gurim Smart — o celular Android e o computador pela rede local
+ Lado do PC do app Gurim Smart: pareamento por código, troca de arquivos nos dois sentidos
+ pela rede local (HTTPS com certificado próprio na porta 47820, descoberta UDP na 47821) e
+ "Enviar para o celular" no menu do Dolphin. Funciona como serviço do usuário
+ (gurim-smart.service), sem internet e sem conta.
+
+Package: gurim-store
+Architecture: all
+Version: 0.7.2
+Priority: optional
+Section: utils
+Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
+Depends: python3 (>= 3.10), python3-gi, squashfs-tools, gir1.2-gtk-3.0, gir1.2-flatpak-1.0, pkexec | policykit-1, gir1.2-appstream-1.0, appstream, gir1.2-packagekitglib-1.0, packagekit, flatpak, apt, python3-apt
+Recommends: alien, fakeroot, rpm
+Breaks: lume-store (<< 0.7.2~)
+Replaces: lume-store (<< 0.7.2~)
+Filename: pool/main/g/gurim-store/gurim-store_0.7.2_all.deb
+Size: 62500
+MD5sum: 98141fb23a1762f05f46898a157928d1
+SHA1: 8f4670516efb009e39612159c39d9531f9939df8
+SHA256: fcd97b47e79615293f643f7be571ee29fe8c5d96a0164c723854807a6c2741cc
+SHA512: 0c8782521d890f4c30065c6ec40cd84abb9b8ad0b838c66112a99792ec9803ad0ea2428a4c333fb0df53af017134c1ad47f17c212c1e7a22d90b3d7c26d53a7c
+Homepage: https://github.com/eritongrnascimento-svg/lume-store
+Description: Lume Store application catalog
+ Browse, install, remove and update applications from APT (through
+ PackageKit) and Flatpak remotes such as Flathub, with AppStream
+ descriptions, icons and screenshots. AppImage files are extracted and
+ integrated into the menu without FUSE. Local .deb and .rpm files are
+ installed through apt (.rpm converted by alien), and packages can be
+ converted between .deb and .rpm.
+
+Package: gurim-update
+Architecture: all
+Version: 1.1.0
 Priority: optional
 Section: admin
 Maintainer: Gurim OS <271584996+eritongrnascimento-svg@users.noreply.github.com>
 Depends: python3, python3-gi, gir1.2-gtk-3.0, pkexec | policykit-1, rsync
-Recommends: flatpak, kdialog, btrfs-progs, libnotify-bin, squashfs-tools
-Filename: pool/main/g/gurim-update/gurim-update_1.0.0_all.deb
-Size: 27144
-MD5sum: 5e2bff3d876df85ff5836ff1bfa146f8
-SHA1: 7a86fe1a9b90c4c113ab562f52c1ba504e9b2699
-SHA256: 0e6bc9cab9c9334aa1c206b79b4dd8a4be5e77b0e3e097d8e1b2dd2cb14ea20d
-SHA512: 5bf4abb1893a2f68b6f9b4aabe114f3aeae4ff752ec011cbae300aa33a48c4ffa99a3012fd749c48819924e619da4c92924433f1f694135824e531311911ec65
+Recommends: flatpak, gir1.2-flatpak-1.0, kdialog, btrfs-progs, libnotify-bin, squashfs-tools
+Filename: pool/main/g/gurim-update/gurim-update_1.1.0_all.deb
+Size: 57808
+MD5sum: 52aa0e48e7a376c72852e18627dd0491
+SHA1: d396d05ea047905d635ad7477d0fef931c68230d
+SHA256: e2ad88d4d88390131fff205f08b0dd2f66201f0754980d28f9828a02f769f16a
+SHA512: a1a855d6b1fcec94ea9a52820c6511cbed5e3fb77a40500c4bf93b0ffb93397ed3509719115ea31facbf137cffa3bb7d5a51c2f07a7360d5f96ba8ba9531e5bf
 Homepage: https://github.com/eritongrnascimento-svg/gurim-update
 Description: Atualizações do Gurim OS com o risco de cada uma
  Junta as atualizações do sistema (APT), do Plasma, dos apps Flatpak e dos apps do Gurim
@@ -77,24 +209,20 @@ Description: Cliente proprietário LinTrucks VTC para ETS2 e ATS
 
 Package: lume-store
 Architecture: all
-Version: 0.6.5
+Version: 0.7.2
 Priority: optional
-Section: utils
+Section: oldlibs
 Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-3.0, gir1.2-flatpak-1.0, pkexec | policykit-1, gir1.2-appstream-1.0, appstream, gir1.2-packagekitglib-1.0, packagekit, flatpak, apt, python3-apt
-Suggests: aliandeb
-Filename: pool/main/l/lume-store/lume-store_0.6.5_all.deb
-Size: 52752
-MD5sum: 2eee662c34fde62e8ea2fd793b4e9db2
-SHA1: c6963412c9d5eb3d9ccc6411aaa9a5941156dff6
-SHA256: 326766608693e2d927b4b09569137f91dbce97ba23886b72c3d3a56b09c35a64
-SHA512: 22acaaf2e2617f60f921df5c32bb93796bbb820c00156d0888475e7d07eef6dc88229b409ddd15454d284f670b0a8c495bcedb5f71070132a73496370f91e451
-Homepage: https://github.com/eritongrnascimento-svg/lume-store
-Description: Lume Store application catalog
- Browse, install, remove and update applications from APT (through
- PackageKit) and Flatpak remotes such as Flathub, with AppStream
- descriptions, icons and screenshots. Local .deb and .rpm files are
- handed to AlianDeb when it is installed.
+Depends: gurim-store (>= 0.7.2)
+Filename: pool/main/l/lume-store/lume-store_0.7.2_all.deb
+Size: 878
+MD5sum: 9c2f8fbd22060b95d581dfaaf9564ad1
+SHA1: 2dbd3a6e67980d990ce3a288dd54b18272431cce
+SHA256: 9ec0fc9f33d0b273e82b3b332d10a8d83f7a9a44cd1571e8ea731f9d16933ca1
+SHA512: fcb01875dc2fb432f304b959406f3e88fc06e1c897c679e6247248af99eb195ea478cc69b861032639a1db04679d1c51cd11ac3024b5c33728b2d7d460fa79eb
+Description: transitional package for gurim-store
+ The Lume Store package is now called gurim-store. This empty package
+ can be removed safely.
 
 Package: nexus-boot
 Architecture: amd64
