@@ -372,6 +372,31 @@ Description: Lume Store application catalog
  installed through apt (.rpm converted by alien), and packages can be
  converted between .deb and .rpm.
 
+Package: gurim-store
+Architecture: all
+Version: 0.7.5
+Priority: optional
+Section: utils
+Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
+Depends: python3 (>= 3.10), python3-gi, squashfs-tools, gir1.2-gtk-3.0, gir1.2-flatpak-1.0, pkexec | policykit-1, gir1.2-appstream-1.0, appstream, gir1.2-packagekitglib-1.0, packagekit, flatpak, apt, python3-apt
+Recommends: alien, fakeroot, rpm
+Breaks: lume-store (<< 0.7.2~)
+Replaces: lume-store (<< 0.7.2~)
+Filename: pool/main/g/gurim-store/gurim-store_0.7.5_all.deb
+Size: 63576
+MD5sum: c24f45039b89190613baa2a8c7717c4f
+SHA1: 21600aa0be4b5e8af2c46576a4769b77393a8c52
+SHA256: df92716a29e833f2bb119647037c66647cb8fddd65355705bae56430bfe5dc56
+SHA512: bd7a2f69a09099e2f2ddd99c180586331b077cb366e0250cfa4aa6121bb88e5e965fd55689f32d625d69dec1bb28054a28767777f3f107ab7ef238ea0fc55b5d
+Homepage: https://github.com/eritongrnascimento-svg/lume-store
+Description: Lume Store application catalog
+ Browse, install, remove and update applications from APT (through
+ PackageKit) and Flatpak remotes such as Flathub, with AppStream
+ descriptions, icons and screenshots. AppImage files are extracted and
+ integrated into the menu without FUSE. Local .deb and .rpm files are
+ installed through apt (.rpm converted by alien), and packages can be
+ converted between .deb and .rpm.
+
 Package: gurim-update
 Architecture: all
 Version: 1.1.1
@@ -442,6 +467,23 @@ MD5sum: 9e6c09a62d0df57c85544046bd03c946
 SHA1: a7ab605380176753293a062a8f64a53aa7aec9c2
 SHA256: b79e2548ed63ff31220c0aa563756a99952063b5aeee293179cae12d1cfc5fd2
 SHA512: a665c19dd719e8fd943f11793f1e9831fe272f4617690d128a251d1741b919afaf817a2148b81fb25736f71b044136ddcdb5fb71ddb9637692934e291c9fc0b8
+Description: transitional package for gurim-store
+ The Lume Store package is now called gurim-store. This empty package
+ can be removed safely.
+
+Package: lume-store
+Architecture: all
+Version: 0.7.5
+Priority: optional
+Section: oldlibs
+Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
+Depends: gurim-store (>= 0.7.5)
+Filename: pool/main/l/lume-store/lume-store_0.7.5_all.deb
+Size: 878
+MD5sum: be9058ed78f764d19032c103c3718a38
+SHA1: 7c16277055160d2971977ac8e6c59d71e28ef772
+SHA256: 8f4e3c657a7559ec0775acad52b02b5ba5e8da85b1016045c05b708b84ea071b
+SHA512: 836c755821b78b09ebfd120c4e1ee300078b1af935b791627e0a2fa7813b463f932df65ce528e304bf46ee6085c1d304827baafc0333a465f063e97a42e64b29
 Description: transitional package for gurim-store
  The Lume Store package is now called gurim-store. This empty package
  can be removed safely.
