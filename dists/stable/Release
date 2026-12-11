@@ -1,28 +1,28 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Fri, 11 Dec 2026 03:21:08 +0000
+Date: Fri, 11 Dec 2026 03:27:25 +0000
 Description: Apps do Gurim OS
 Label: Gurim OS
 Origin: Gurim OS
 Suite: stable
 MD5Sum:
- 79a8f3a32d8cfbf32014d2142562559f             1940 Release
+ dd7190aa9227a58e7e8a463b08c43fd3             1940 Release
  aba554fcce8c0d87030849ca64ac9283            15460 main/binary-amd64/Packages
  3a61f83c09abb70da6868612d8a7a22c             6767 main/binary-amd64/Packages.gz
  ad8ea8ede1552d6d043139e1d0c4e4b2             6464 main/binary-amd64/Packages.xz
 SHA1:
- 9d6643b1d6612cc6ccf4ebc16e14230c26f8f186             1940 Release
+ b5073533e1fe5cc6a1afbfd8211b3e0fe01901cf             1940 Release
  861ab644ecaf9f826b41bf1f78e74642521a3bb7            15460 main/binary-amd64/Packages
  92d36b53059257a032bb0a8dcf440c03716d0898             6767 main/binary-amd64/Packages.gz
  95de8ab2a6b08f6169ed843b7b74d41a4b03298a             6464 main/binary-amd64/Packages.xz
 SHA256:
- ef88ac0c318dd1b528c43a2322843e2ea7ee8b7b9fbd95953c75c6d3ed1d980d             1940 Release
+ 2775f3ab65542bab608a246fa49df6656254e0f0303954b6a1ed0ae5bbffa6bb             1940 Release
  aeeea7b6416603539aaf9eb51cc0cd396966f3000bdb109808c015ae3838964f            15460 main/binary-amd64/Packages
  c3fb2ed19bf5c805cc182d21e7a36cec144724197a6e9f7a434d78efa9081cf0             6767 main/binary-amd64/Packages.gz
  3673e98e2148aa4d68bf83bec3ad249aaa135a592b910c186ebd394bf2dcc01f             6464 main/binary-amd64/Packages.xz
 SHA512:
- a748f080b8bb34e9124d3317817f0329fb4dbf89d160cd73e1c0bfe325b0cdf3f48007bcb8d05c5f252054c960c96e1b4413af4f66b828052c7cf285f5cb229a             1940 Release
+ b295cff8338d70fed828ec421746ab40a670f2225c0d77e62e66f49ee847e0770acf57367e8ccecf2fc0e406dde2ff6726fe0ead5ed9e7551fddebc54de07a3a             1940 Release
  e5fd706f232ec5d9c8d5e1f0c6dc8ed2e18aaa7ea8171e861039bdf17190e0c8c5fe7b51c03cb9ea8036d6574fedd2c92d7e6d844fbbc47cb2568f5c61986676            15460 main/binary-amd64/Packages
  e788985d860e9a7760a86ac6a2aaf2994b4e64b4cf92ef24537cd0a2f173dfba7143dd3c617f885818b7d0b1578d4f27ff1174cff964df7010997888fd3e71e2             6767 main/binary-amd64/Packages.gz
  904f9e696839b2e30b4becc9dd95f723adcd9d719c974f8c7514c209e29437a0136de6e74a727ebc7557f2ffd5bd9d88c6c35281a30c82f99d880a949cd58545             6464 main/binary-amd64/Packages.xz
