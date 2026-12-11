@@ -73,6 +73,29 @@ Description: Gurim Calculadora — calculadora do Gurim OS
  últimas cotações), financeira (juros, Price/SAC, porcentagem) e gráfico de funções.
  Histórico lateral, vírgula decimal e contas exatas em decimal (0,1 + 0,2 = 0,3).
 
+Package: gurim-emojis
+Architecture: amd64
+Version: 1.0.3
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 80
+Depends: python3 (>= 3.9), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-pango-1.0, gir1.2-ibus-1.0,
+ ibus-data, wl-clipboard, fonts-noto-color-emoji, libwayland-client0, libc6
+Recommends: fonts-jetbrains-mono
+Filename: pool/main/g/gurim-emojis/gurim-emojis_1.0.3_amd64.deb
+Size: 17868
+MD5sum: 9b288bfcfaea90c6cdf32e40e087ed37
+SHA1: d844d8ccc80814418b6bcf5cf6400890ab108662
+SHA256: be57a4d17aa56de4d073c38a615536983433fc066ffdb9284a1266b4e14a2c99
+SHA512: 62eecb66c874510e59ec7a63a08b11ee22e7d733b2ed0d1d77d97a0cebc3b2b1e97600bb0ddb25dc76116979d216c06a9264901d9e1c476e025d7b812e0d4652
+Homepage: https://gurimos.cloud
+Description: Gurim Emojis — painel de emojis que insere com um clique
+ Meta+. abre o painel; um clique põe o emoji direto onde você está digitando, em qualquer app
+ (navegador, Kate, terminal...). Busca em português sem acento, recentes, tons de pele e navegação
+ pelo teclado. Ctrl+clique insere e deixa o painel aberto para pôr vários.
+ A área de transferência volta ao que era depois de colar.
+
 Package: gurim-monitor
 Architecture: all
 Version: 1.0.0
