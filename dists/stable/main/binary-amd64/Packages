@@ -73,6 +73,29 @@ Description: Gurim Calculadora — calculadora do Gurim OS
  últimas cotações), financeira (juros, Price/SAC, porcentagem) e gráfico de funções.
  Histórico lateral, vírgula decimal e contas exatas em decimal (0,1 + 0,2 = 0,3).
 
+Package: gurim-discos
+Architecture: all
+Version: 1.0.1
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 104
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-pango-1.0, udisks2
+Recommends: exfatprogs, dosfstools, ntfs-3g, e2fsprogs, btrfs-progs, smartmontools
+Filename: pool/main/g/gurim-discos/gurim-discos_1.0.1_all.deb
+Size: 25504
+MD5sum: 90b1695683b371a75e4b347db9176d97
+SHA1: 8fc7357a7889ee62b884c796ddd128057efff65b
+SHA256: 24b422080374982b4803fee54b6b82ecc5cd2f5a3e54e40b84bcfb70bc9e3104
+SHA512: 583e8ee30d69a61494fe53af9c710a28968edf338cb5befa9e07c13e86c3fa99340d3bf9b2f48a57775150a6e1a8f8591f7de0a329d2a8befaa18acdc517da94
+Homepage: https://gurimos.cloud
+Description: Gurim Discos — discos e partições
+ Mapa do disco no estilo dos gerenciadores de partição: montar e desmontar, verificar e reparar
+ o sistema de arquivos, renomear, criar, formatar, apagar e redimensionar partições, nova tabela
+ GPT/MBR e saúde do disco (SMART, teste rápido). "Montar ao iniciar" grava no /etc/fstab sempre
+ com nofail e tempo-limite: se o disco faltar, o computador liga do mesmo jeito. Partições em uso
+ pelo sistema ficam protegidas. Tudo pelo UDisks2. Substitui o Gnome Disks.
+
 Package: gurim-emojis
 Architecture: amd64
 Version: 1.0.3
@@ -95,6 +118,70 @@ Description: Gurim Emojis — painel de emojis que insere com um clique
  (navegador, Kate, terminal...). Busca em português sem acento, recentes, tons de pele e navegação
  pelo teclado. Ctrl+clique insere e deixa o painel aberto para pôr vários.
  A área de transferência volta ao que era depois de colar.
+
+Package: gurim-fotos
+Architecture: all
+Version: 1.1.1
+Priority: optional
+Section: graphics
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 164
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, python3-pil
+Recommends: libimage-exiftool-perl, gvfs-backends, webp-pixbuf-loader, heif-gdk-pixbuf, glycin-loaders
+Filename: pool/main/g/gurim-fotos/gurim-fotos_1.1.1_all.deb
+Size: 34144
+MD5sum: 48d8289fffb37625d866a567b5a1df21
+SHA1: ac54638bffe7c2e43dbcfe34d61d26f6a3c62fb2
+SHA256: aa5ef6cb306e572fd453895446f9c50274a01bf3df6549bd8ad476525b149a23
+SHA512: 748ae0ea942824fa571b345b361ecb276c29f18f4aa4d050ba6b18517eaddb67f9ea9a26fff239d62696a9559705c00fe555eeb2ebf4906a60715b3efc8c1622
+Homepage: https://gurimos.cloud
+Description: Gurim Fotos — visualizador e editor de imagens
+ Abre a foto e anda pela pasta (setas, faixa de miniaturas, grade da pasta), zoom com a roda ou pinça,
+ tela cheia, apresentação, abertas recentemente e impressão. Edita: cortar (livre ou 1:1, 4:3, 16:9…),
+ girar, espelhar, tamanho, brilho/contraste/saturação e olhos vermelhos; salva em JPEG/PNG/WebP com
+ os dados da câmera e manda a versão anterior para a lixeira. Gira JPEG/HEIC sem perder qualidade,
+ mostra os dados da foto (câmera, exposição, GPS) e importa fotos e vídeos de câmera, celular ou
+ cartão para Imagens, separados por data, sem apagar nada do aparelho.
+
+Package: gurim-leitor-biblia
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: text
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 3876
+Enhances: gurim-leitor
+Filename: pool/main/g/gurim-leitor-biblia/gurim-leitor-biblia_1.0.0_all.deb
+Size: 948112
+MD5sum: 599b9c8011af5c2c189e5d03425c01c3
+SHA1: 04c88653edf1d00ff64e3eb98d2076e62420d522
+SHA256: fb2243c9b287e47c2aaf3438354c65a6607696734b95d54b6a80c93f146d25b4
+SHA512: ae9fd5f74fef067a92cc5170a40b8d460bc389900998dbc5ff77d44cd32b86379f6658f6dab8fbc04f2572b856e63d9f93b10504738f3d2a2fb33a06090b7559
+Homepage: https://gurimos.cloud
+Description: Bíblia em português para o Gurim Leitor
+ Bíblia Livre: Copyright © 2018 Diego Santos, Mario Sérgio e Marco Teles (sites.google.com/site/biblialivre). Licença Creative Commons Atribuição 3.0 Brasil (CC BY 3.0 BR): reprodução permitida desde que mencionados fonte e autores. Texto USFM do eBible.org.
+
+Package: gurim-leitor
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: text
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 1636
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-webkit2-4.1, gir1.2-gstreamer-1.0, gstreamer1.0-plugins-base
+Recommends: gurim-leitor-biblia
+Replaces: xepub
+Filename: pool/main/g/gurim-leitor/gurim-leitor_1.0.0_all.deb
+Size: 1532472
+MD5sum: 02ef8835eee7e4d638ee492725496322
+SHA1: 1c1ec9ab5d04c3ace2156fb378c652ddd893359a
+SHA256: 6835ab5a4456f4e4acf94c73aab65285187274796bc5aacf4f731e0224458663
+SHA512: 7794b512c642423af284e94e8584b4c4e0dfbcc198c92e10bf6d3c19da41f2d94c10037392be1b46cbe93834892a0c3ecffd18aa580fb6f62faef1db90cb2172
+Homepage: https://gurimos.cloud
+Description: Gurim Leitor — livros e a Bíblia
+ Lê EPUB, FB2, TXT e quadrinhos CBZ com estante de capas, onde parou em cada livro, sumário, busca,
+ temas claro/sépia/escuro, letra e largura ajustáveis e tela cheia. A Bíblia tem abertura animada,
+ navegação por livro e capítulo, busca em tudo e o versículo do dia, que pode ficar na área de trabalho.
 
 Package: gurim-monitor
 Architecture: all
@@ -148,6 +235,29 @@ Description: Gurim PDF — leitor e editor de PDF do Gurim OS
  página; reordenar, girar, excluir, extrair e inserir páginas; juntar, dividir, comprimir
  (Ghostscript), OCR (Tesseract), marca d'água, numeração e metadados, com desfazer e refazer.
 
+Package: gurim-pendrive
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 76
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-pango-1.0, udisks2, xz-utils
+Recommends: zstd, exfatprogs, dosfstools, ntfs-3g, e2fsprogs
+Filename: pool/main/g/gurim-pendrive/gurim-pendrive_1.0.0_all.deb
+Size: 17484
+MD5sum: 35866a2b3e365af1b5b4966f3d5521e1
+SHA1: 2dce6104daf9eec1b35678f1287fbb17fb48c1be
+SHA256: 1f33f1f627f310ddfbbb2ec416ecb3d4545d23857ef1db3d87b379c26411704a
+SHA512: 83276edea7eec12dda80a419a10b96a88b0bd243ee313f8b139ff8511606e2a1d526a09b8e2e5ec6e9ca42a8f31af9785ff572d3586182265cd618dc7a15ad10
+Homepage: https://gurimos.cloud
+Description: Gurim Pendrive — grava imagens e formata pendrives
+ Grava ISO e IMG (também compactadas em .xz, .gz, .bz2 e .zst) em pendrives e cartões de memória,
+ confere o SHA-256 publicado ao lado da imagem e lê o pendrive de volta para comparar (pega pendrive
+ com defeito ou falsificado). Formata em FAT32, exFAT, NTFS ou ext4, com opção de apagar tudo com
+ zeros. Discos internos nunca aparecem. Tudo pelo UDisks2: o app não roda como root.
+ Item "Gravar no pendrive" no menu do Dolphin. Substitui o mintstick.
+
 Package: gurim-player
 Architecture: all
 Version: 1.1.0
@@ -163,6 +273,27 @@ MD5sum: f3aa1074755e1eb8f484b7b162bf05fc
 SHA1: b31012c0700e2ad9dc60d9f9f82c75fdb7ba0dea
 SHA256: 0a02ead58967fe524d8ea455cbc80d1468f17bed8014fd65fe6c6cdf16a39601
 SHA512: c306dcd759fd92b1eced8975c2562d674021e1731eaceafe5bd543f5a1669bd859d205ed226571dc74e74d2299a20f509755f6a31002d6690c3dfcf49084c024
+Homepage: https://gurimos.cloud
+Description: Gurim Player — músicas, vídeos e rádios do Gurim OS
+ Player de música e de vídeo do Gurim OS: biblioteca, playlists, rádios, letras sincronizadas,
+ equalizador e visualizadores. Vídeo decodificado e desenhado pela placa (NVDEC/VA-API + OpenGL),
+ legenda, tela cheia e visual vidro fino.
+
+Package: gurim-player
+Architecture: all
+Version: 1.1.1
+Priority: optional
+Section: sound
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 140
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-gtk3, gstreamer1.0-gl, gstreamer1.0-plugins-good
+Recommends: gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav
+Filename: pool/main/g/gurim-player/gurim-player_1.1.1_all.deb
+Size: 32908
+MD5sum: c2c35d63f56ef973b7df62e3baf67697
+SHA1: b567c16eca424ad63ce4338917f978ad82c51ee1
+SHA256: c87615755efab7fe474d44e8a19139bc0634e12f138091f0bdb8c689b5ad7cd5
+SHA512: bf36cb3e424b529384ff6b27fb217e2bff2a286ec3c841197875308cdabf1c6809364c8a3be7d4986b0027898c6263025d434380d6bde0a81a3165349dc9c551
 Homepage: https://gurimos.cloud
 Description: Gurim Player — músicas, vídeos e rádios do Gurim OS
  Player de música e de vídeo do Gurim OS: biblioteca, playlists, rádios, letras sincronizadas,
@@ -207,6 +338,31 @@ MD5sum: 98141fb23a1762f05f46898a157928d1
 SHA1: 8f4670516efb009e39612159c39d9531f9939df8
 SHA256: fcd97b47e79615293f643f7be571ee29fe8c5d96a0164c723854807a6c2741cc
 SHA512: 0c8782521d890f4c30065c6ec40cd84abb9b8ad0b838c66112a99792ec9803ad0ea2428a4c333fb0df53af017134c1ad47f17c212c1e7a22d90b3d7c26d53a7c
+Homepage: https://github.com/eritongrnascimento-svg/lume-store
+Description: Lume Store application catalog
+ Browse, install, remove and update applications from APT (through
+ PackageKit) and Flatpak remotes such as Flathub, with AppStream
+ descriptions, icons and screenshots. AppImage files are extracted and
+ integrated into the menu without FUSE. Local .deb and .rpm files are
+ installed through apt (.rpm converted by alien), and packages can be
+ converted between .deb and .rpm.
+
+Package: gurim-store
+Architecture: all
+Version: 0.7.3
+Priority: optional
+Section: utils
+Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
+Depends: python3 (>= 3.10), python3-gi, squashfs-tools, gir1.2-gtk-3.0, gir1.2-flatpak-1.0, pkexec | policykit-1, gir1.2-appstream-1.0, appstream, gir1.2-packagekitglib-1.0, packagekit, flatpak, apt, python3-apt
+Recommends: alien, fakeroot, rpm
+Breaks: lume-store (<< 0.7.2~)
+Replaces: lume-store (<< 0.7.2~)
+Filename: pool/main/g/gurim-store/gurim-store_0.7.3_all.deb
+Size: 63100
+MD5sum: 17a4378d1dca250be5949085511c8aeb
+SHA1: ade010f71759144dcc8902703bfef36faf2885ab
+SHA256: 441df3a950535e16e8f58c6c4de7f887d1e1a35eacbb489cbe5809c6bec7e440
+SHA512: 1d20757f945869019de2909b1fe9e11149e7807966bddfde4b78e509211cfbf147763899aec5f49f2484fac3a7e2da79627477244a8c1c1fef1422dd6a3ecf08
 Homepage: https://github.com/eritongrnascimento-svg/lume-store
 Description: Lume Store application catalog
  Browse, install, remove and update applications from APT (through
@@ -269,6 +425,23 @@ MD5sum: 9c2f8fbd22060b95d581dfaaf9564ad1
 SHA1: 2dbd3a6e67980d990ce3a288dd54b18272431cce
 SHA256: 9ec0fc9f33d0b273e82b3b332d10a8d83f7a9a44cd1571e8ea731f9d16933ca1
 SHA512: fcb01875dc2fb432f304b959406f3e88fc06e1c897c679e6247248af99eb195ea478cc69b861032639a1db04679d1c51cd11ac3024b5c33728b2d7d460fa79eb
+Description: transitional package for gurim-store
+ The Lume Store package is now called gurim-store. This empty package
+ can be removed safely.
+
+Package: lume-store
+Architecture: all
+Version: 0.7.3
+Priority: optional
+Section: oldlibs
+Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
+Depends: gurim-store (>= 0.7.3)
+Filename: pool/main/l/lume-store/lume-store_0.7.3_all.deb
+Size: 880
+MD5sum: 9e6c09a62d0df57c85544046bd03c946
+SHA1: a7ab605380176753293a062a8f64a53aa7aec9c2
+SHA256: b79e2548ed63ff31220c0aa563756a99952063b5aeee293179cae12d1cfc5fd2
+SHA512: a665c19dd719e8fd943f11793f1e9831fe272f4617690d128a251d1741b919afaf817a2148b81fb25736f71b044136ddcdb5fb71ddb9637692934e291c9fc0b8
 Description: transitional package for gurim-store
  The Lume Store package is now called gurim-store. This empty package
  can be removed safely.
