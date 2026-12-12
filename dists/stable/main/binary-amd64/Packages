@@ -322,6 +322,30 @@ Description: Gurim Player — músicas, vídeos e rádios do Gurim OS
  equalizador e visualizadores. Vídeo decodificado e desenhado pela placa (NVDEC/VA-API + OpenGL),
  legenda, tela cheia e visual vidro fino.
 
+Package: gurim-recovery
+Architecture: all
+Version: 0.3.0
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 176
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-pango-1.0, pkexec | policykit-1, util-linux, mtools, dosfstools, gdisk, efibootmgr
+Recommends: btrfs-progs, gpgv, gir1.2-vte-2.91, network-manager, curl, gurim-update (>= 1.3.0)
+Replaces: gurim-recovery (<< 0.3.0)
+Filename: pool/main/g/gurim-recovery/gurim-recovery_0.3.0_all.deb
+Size: 39000
+MD5sum: 57636221a02f9cc6553435d7b6e05cf0
+SHA1: 1feee765f203f62f965ad21e8f2d2dd4ff1e397b
+SHA256: 633fd9604b88825211e76c96fe878a031e27a3636f0e3d8a29f706e7850239ca
+SHA512: f313957fbd3c93eaab834ccbab42aa044845c74c89dfc74cdc71f5fa0d052b531ed4e8c65ef02dbf6cd8c72efe05cab838d384af152e52373c00fbcd20c55666
+Homepage: https://gurimos.cloud
+Description: Gurim Recovery — recuperação do boot do Gurim OS
+ Partição de recuperação com espelho do boot (partição EFI, GRUB, kernel, tabela de
+ partições e entradas da placa-mãe) e modo recuperação em tela cheia, 100% gráfico:
+ recria a partição EFI e a do sistema apagadas (a do sistema sem formatar), devolve os
+ arquivos de boot, reinstala GRUB e kernel e deixa o Gurim OS para a próxima
+ inicialização. O terminal só existe como saída de emergência.
+
 Package: gurim-smart
 Architecture: all
 Version: 1.0.0
