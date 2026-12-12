@@ -346,6 +346,30 @@ Description: Gurim Recovery — recuperação do boot do Gurim OS
  arquivos de boot, reinstala GRUB e kernel e deixa o Gurim OS para a próxima
  inicialização. O terminal só existe como saída de emergência.
 
+Package: gurim-recovery
+Architecture: all
+Version: 0.3.1
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 192
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-pango-1.0, pkexec | policykit-1, util-linux, mtools, dosfstools, gdisk, efibootmgr
+Recommends: btrfs-progs, gpgv, gir1.2-vte-2.91, network-manager, curl, gurim-update (>= 1.3.0)
+Replaces: gurim-recovery (<< 0.3.0)
+Filename: pool/main/g/gurim-recovery/gurim-recovery_0.3.1_all.deb
+Size: 42512
+MD5sum: 75b51b5f5bcdc8e3d59e8840b762320f
+SHA1: b04614b330e536ceaa9c57eeae46559f471ffbde
+SHA256: dd7c62058f87bdf2813400adeae17c4572ccff81e8f658b6032ce4a1654e4739
+SHA512: 7221be4e3059c52e4eaf8f90996ff2435e574d303fcc131958375c06817d21888fcc99e50bd61046745ba84bd61e6b064a1a0f185d9e8ced351e6d21e7f1b561
+Homepage: https://gurimos.cloud
+Description: Gurim Recovery — recuperação do boot do Gurim OS
+ Partição de recuperação com espelho do boot (partição EFI, GRUB, kernel, tabela de
+ partições e entradas da placa-mãe) e modo recuperação em tela cheia, 100% gráfico:
+ recria a partição EFI e a do sistema apagadas (a do sistema sem formatar), devolve os
+ arquivos de boot, reinstala GRUB e kernel e deixa o Gurim OS para a próxima
+ inicialização. O terminal só existe como saída de emergência.
+
 Package: gurim-smart
 Architecture: all
 Version: 1.0.0
