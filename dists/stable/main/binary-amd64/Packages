@@ -143,6 +143,28 @@ Description: Gurim Fotos — visualizador e editor de imagens
  mostra os dados da foto (câmera, exposição, GPS) e importa fotos e vídeos de câmera, celular ou
  cartão para Imagens, separados por data, sem apagar nada do aparelho.
 
+Package: gurim-gpu
+Architecture: amd64
+Version: 1.0.0+gurim3
+Priority: optional
+Section: utils
+Maintainer: Ériton Nascimento <271584996+eritongrnascimento-svg@users.noreply.github.com>
+Provides: gpu-pro
+Depends: libarchive13t64 (>= 3.0.4), libc6 (>= 2.38), libcairo2 (>= 1.10.0), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.28.0), libgtk-3-0t64 (>= 3.21.4), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6network6 (>= 6.7.2), libqt6opengl6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 13), libvulkan1 (>= 1.2.131.2), libx11-6
+Recommends: ffmpeg, pkexec, x-terminal-emulator
+Conflicts: gpu-pro
+Replaces: gpu-pro
+Filename: pool/main/g/gurim-gpu/gurim-gpu_1.0.0+gurim3_amd64.deb
+Size: 10291424
+MD5sum: 94dac2afc00b522d1b099bc6c8e56379
+SHA1: c5f38288a5f35b831bc5e2c6272d4c885c29590f
+SHA256: dfb1bed459f5cebafe66364cd22400e5e8810a345e83851989063ca37b1b7d73
+SHA512: bf9d416faaac90c05d435c65dd45e18f054c25fe53dbdf9e6abd0f7d0ff9e6aa285478ec8ecafeb7367ecf4c6c26503e4a3d063c3b6d8f264705acb80c3104df
+Homepage: https://github.com/eritongrnascimento-svg/GPU-PRO
+Description: Gurim-GPU: monitor, overlay e testes da placa de vídeo
+ Interface Qt para NVIDIA, AMD e Intel, overlay e ferramentas de benchmark.
+ Compilado para o Gurim OS.
+
 Package: gurim-leitor-biblia
 Architecture: all
 Version: 1.0.0
