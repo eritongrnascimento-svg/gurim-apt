@@ -439,6 +439,28 @@ Description: Atualizações do Gurim OS com o risco de cada uma
  (releases do GitHub). Nunca instala sozinho e nunca remove pacotes. Também instala uma
  versão nova do Gurim OS a partir da ISO, sem formatar (com cópia de segurança no Btrfs).
 
+Package: gurim-update
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <271584996+eritongrnascimento-svg@users.noreply.github.com>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, pkexec | policykit-1, rsync, gpgv
+Recommends: flatpak, gir1.2-flatpak-1.0, kdialog, btrfs-progs, libnotify-bin, squashfs-tools
+Filename: pool/main/g/gurim-update/gurim-update_1.3.0_all.deb
+Size: 75636
+MD5sum: 363675d4729258bf3f452e852e299a55
+SHA1: 04d2977da2e62410d1d77848133e940fe17f18b1
+SHA256: 7d60fff1b0a2183f17ac2c0fa62297568391238cd1768f2d57b98a0f8c2debdb
+SHA512: 5f2e64a28f6c99762102ca90cb521e946b2d8a5cf6088a470dd7f1c212494bb3d7fca733dfed06f3adc7f8b0eff17cf1a4627c4a8b09966070fb658c519dd46b
+Homepage: https://github.com/eritongrnascimento-svg/gurim-update
+Description: Atualizações do Gurim OS com o risco de cada uma
+ Junta as atualizações do sistema (APT), do Plasma, dos apps Flatpak e dos apps do Gurim
+ (releases do GitHub). Nunca instala sozinho. Aba Limpeza: dependências sem uso, restos
+ de programas e lixo do sistema (por padrão depois de cada atualização). Também instala uma
+ versão nova do Gurim OS sem formatar (com cópia de segurança no Btrfs): pela ISO ou baixada
+ do servidor de atualização do Gurim, com assinatura e SHA-256 conferidos antes de instalar.
+
 Package: kwin-better-blur-dx-gurim
 Architecture: amd64
 Version: 2.6.0+gurim4
