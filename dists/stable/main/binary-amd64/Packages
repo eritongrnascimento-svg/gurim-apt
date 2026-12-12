@@ -439,6 +439,117 @@ Description: Atualizações do Gurim OS com o risco de cada uma
  (releases do GitHub). Nunca instala sozinho e nunca remove pacotes. Também instala uma
  versão nova do Gurim OS a partir da ISO, sem formatar (com cópia de segurança no Btrfs).
 
+Package: kwin-better-blur-dx-gurim
+Architecture: amd64
+Version: 2.6.0+gurim4
+Priority: optional
+Section: kde
+Maintainer: Ériton Nascimento <271584996+eritongrnascimento-svg@users.noreply.github.com>
+Depends: kwin-wayland (= 4:6.6.7-0ubuntu0.1gurim3)
+Filename: pool/main/k/kwin-better-blur-dx-gurim/kwin-better-blur-dx-gurim_2.6.0+gurim4_amd64.deb
+Size: 187594
+MD5sum: 96d31fb872eb4c0dd57b09e450c82b11
+SHA1: 4689d2be81c67fc78e1491f4d98c5ea4b43104e2
+SHA256: 806a504d576ba9f4f56b3e970a04b21b5b2f739c5ef4435a0cf57a6b94d59628
+SHA512: 3ffc6e060a0b813a4388b0ac4d7541d6b3455b6bf5ab3601ffec84af00013109fa67baa4ed3d22f77836c98bd2fea3dc196f705b7f67101ab31b957f1ba13d57
+Homepage: https://github.com/xarblu/kwin-effects-better-blur-dx
+Description: Better Blur DX — vidro (desfoque) forçado nas janelas do KWin
+ Fork do efeito de desfoque do KWin com desfoque forçado por classe de janela, cantos
+ arredondados e refração. Gurim OS: sem rastro de desfoque com as janelas gelatinosas (GPL-3).
+
+Package: kwin-common
+Architecture: amd64
+Version: 4:6.6.7-0ubuntu0.1gurim3
+Priority: optional
+Section: kde
+Source: kwin
+Maintainer: Kubuntu Developers <kubuntu-devel@lists.ubuntu.com>
+Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 6339
+Depends: hwdata, kglobalacceld, kwin-data (= 4:6.6.7-0ubuntu0.1gurim3), plasma-desktoptheme, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-qt5compat-graphicaleffects, qml6-module-qtquick, qml6-module-qtquick-window, libc6 (>= 2.35), libeis1 (>= 1.5.0), libepoxy0 (>= 1.0), libevdev2 (>= 0.9.1), libkdecorations3-6 (>= 4:6.6.4~), libkdecorations3private2 (>= 4:6.6.4~), libkf6authcore6 (>= 6.22.0~), libkf6colorscheme6 (>= 6.22.0~), libkf6configcore6 (>= 6.22.0~), libkf6configgui6 (>= 6.22.0~), libkf6coreaddons6 (>= 6.22.0~), libkf6globalaccel6 (>= 6.22.0~), libkf6guiaddons6 (>= 6.22.0~), libkf6i18n6 (>= 6.22.0~), libkf6i18nqml6 (>= 6.24.0), libkf6kcmutils6 (>= 6.22.0~), libkf6kcmutilscore6 (>= 6.22.0~), libkf6kcmutilsquick6 (>= 6.22.0~), libkf6newstuffcore6 (>= 6.22.0~), libkf6newstuffwidgets6 (>= 6.22.0~), libkf6notifications6 (>= 6.22.0~), libkf6package6 (>= 6.22.0~), libkf6service-bin, libkf6service6 (>= 6.22.0~), libkf6svg6 (>= 6.22.0~), libkf6widgetsaddons6 (>= 6.22.0~), libkf6windowsystem6 (>= 6.22.0~), libkf6xmlgui6 (>= 6.22.0~), libknighttime0 (>= 6.6.5~), libkwin6 (>= 4:6.6.7), libpipewire-0.3-0t64 (>= 0.3.29), libplasmaactivities7 (>= 6.6.4~), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.10.0~), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.10.0~), libqt6uitools6 (>= 6.10.0~), libqt6widgets6 (>= 6.10.0~), libstdc++6 (>= 13.1), libudev1 (>= 183), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2)
+Recommends: plasma-desktop (>= 4:6.2.90~)
+Suggests: kwin-addons (>= 4:6.2.90~)
+Filename: pool/main/k/kwin-common/kwin-common_6.6.7-0ubuntu0.1gurim3_amd64.deb
+Size: 2170606
+MD5sum: c5e30162fede10f1d117f76f0d1ba712
+SHA1: bf3a971f03decbc5debe2f834e6fe12c24819f14
+SHA256: 5e0ab568fa176c3b3a2f13b74094f866109c971d70fd2d9d0ca65649ab306586
+SHA512: f8bfc02ac1162380dc63a8be56a80c9a43bc246ccce09f5e10fe3d48194b3450a90eaabdd700ed2b9d2824dcfdd0afccb02a5c72993e6b98a3d020f0eba00fe2
+Homepage: https://projects.kde.org/projects/kde/workspace/kwin
+Description: KDE window manager, common files
+ KWin (pronounced as one syllable "kwin") is the window
+ manager for the KDE Plasma Desktop. It gives you complete
+ control over your windows, making sure they're not in the way
+ but aid you in your task. It paints the window decoration,
+ the bar on top of every window with (configurable) buttons
+ like close, maximize and minimize. It also handles placing
+ of windows and switching between them.
+ .
+ This package is part of the KDE base workspace module.
+
+Package: kwin-data
+Architecture: all
+Version: 4:6.6.7-0ubuntu0.1gurim3
+Multi-Arch: foreign
+Priority: optional
+Section: kde
+Source: kwin
+Maintainer: Kubuntu Developers <kubuntu-devel@lists.ubuntu.com>
+Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 14799
+Recommends: plasma-desktoptheme, qml6-module-org-kde-kirigami, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-kquickcontrolsaddons, qml6-module-org-kde-ksvg, qml6-module-org-kde-quickcharts, qml6-module-qt5compat-graphicaleffects, qml6-module-qtmultimedia, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, systemsettings
+Breaks: kwin-addons (<< 4:6.1.4~)
+Replaces: kwin-addons (<< 4:6.1.4~)
+Filename: pool/main/k/kwin-data/kwin-data_6.6.7-0ubuntu0.1gurim3_all.deb
+Size: 5660110
+MD5sum: 3a7e79a0f4646495981142f8b7388577
+SHA1: 2ad3e650e43b3e346b56e95abae0e1d1705c72fc
+SHA256: 9d8b7e4a53cce6dbd5d6f5d103ad51693ab04f0a22278bb884d46360d77b0784
+SHA512: 01d2228d97123f5bbdd792d237f961f40c5762f4fa8cd38733303b1284064acb23a5c9687c1c6b8f09c5a6c2ef38f3574a9e7a96c788beddc2f933741582c134
+Homepage: https://projects.kde.org/projects/kde/workspace/kwin
+Description: KDE window manager data files
+ KWin (pronounced as one syllable "kwin") is the window
+ manager for the KDE Plasma Desktop. It gives you complete
+ control over your windows, making sure they're not in the way
+ but aid you in your task. It paints the window decoration,
+ the bar on top of every window with (configurable) buttons
+ like close, maximize and minimize. It also handles placing
+ of windows and switching between them.
+ .
+ This package contains the data files
+
+Package: kwin-wayland
+Architecture: amd64
+Version: 4:6.6.7-0ubuntu0.1gurim3
+Priority: optional
+Section: kde
+Source: kwin
+Maintainer: Kubuntu Developers <kubuntu-devel@lists.ubuntu.com>
+Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1568
+Provides: kwin
+Depends: libcap2-bin, xwayland, libc6 (>= 2.38), libcanberra0 (>= 0.2), libepoxy0 (>= 1.0), libkdecorations3-6 (>= 4:6.6.4~), libkf6configcore6 (>= 6.22.0~), libkf6configgui6 (>= 6.22.0~), libkf6coreaddons6 (>= 6.22.0~), libkf6crash6 (>= 6.22.0~), libkf6dbusaddons6 (>= 6.22.0~), libkf6globalaccel6 (>= 6.22.0~), libkf6i18n6 (>= 6.22.0~), libkf6idletime6 (>= 6.22.0~), libkf6notifications6 (>= 6.22.0~), libkf6svg6 (>= 6.22.0~), libkf6windowsystem6 (>= 6.22.0~), libkglobalacceld0 (>= 6.6.5~), libkwin6 (>= 4:6.6.7), libqaccessibilityclient-qt6-0 (>= 0.6.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.10.0~), libqt6qml6 (>= 6.10.0~), libqt6quick6 (>= 6.10.0~), libqt6widgets6 (>= 6.10.0~), libstdc++6 (>= 13.1), libsystemd0 (>= 214), libxcb-composite0, libxcb-randr0 (>= 1.3), libxcb-xfixes0, libxcb1 (>= 1.8), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2)
+Recommends: kwin-style-aurorae
+Filename: pool/main/k/kwin-wayland/kwin-wayland_6.6.7-0ubuntu0.1gurim3_amd64.deb
+Size: 468742
+MD5sum: 9f056cfa35b83cc2d0e01baa8e3e7dca
+SHA1: 5502a8cf869c04a00fd1537caaca31ba393f0d6f
+SHA256: 2e5814aea8b36700030345c3952c23c467a3bca68553511e51ca3e47215a82e9
+SHA512: 9db1673eb5bf7f5fe6f81d5e190f007492f81bc725ba2752e1d4fe22d7c4bffd26ce364c7bad90167cc6746efed3c35a716a944ca3e7a752a1cc0c978364617b
+Homepage: https://projects.kde.org/projects/kde/workspace/kwin
+Description: KDE window manager, Wayland version
+ KWin (pronounced as one syllable "kwin") is the window
+ manager for the KDE Plasma Desktop. It gives you complete
+ control over your windows, making sure they're not in the way
+ but aid you in your task. It paints the window decoration,
+ the bar on top of every window with (configurable) buttons
+ like close, maximize and minimize. It also handles placing
+ of windows and switching between them.
+ .
+ This package provides the wayland version, which is still a work in progress
+ project, and is available as a PREVIEW release. Don't expect the same
+ stability as with the x11 version.
+
 Package: lintrucks-vtc
 Architecture: amd64
 Version: 0.1.0-28
@@ -509,6 +620,34 @@ SHA512: 836c755821b78b09ebfd120c4e1ee300078b1af935b791627e0a2fa7813b463f932df65c
 Description: transitional package for gurim-store
  The Lume Store package is now called gurim-store. This empty package
  can be removed safely.
+
+Package: libkwin6
+Architecture: amd64
+Version: 4:6.6.7-0ubuntu0.1gurim3
+Priority: optional
+Section: libs
+Source: kwin
+Maintainer: Kubuntu Developers <kubuntu-devel@lists.ubuntu.com>
+Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 8962
+Depends: libc6 (>= 2.38), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.119), libepoxy0 (>= 1.5.2), libgbm1 (>= 21.1.0), libinput10 (>= 1.27.1), libkdecorations3-6 (>= 4:6.6.4~), libkdecorations3private2 (>= 4:6.6.4~), libkf6colorscheme6 (>= 6.22.0~), libkf6configcore6 (>= 6.22.0~), libkf6configgui6 (>= 6.22.0~), libkf6configqml6 (>= 6.22.0~), libkf6coreaddons6 (>= 6.22.0~), libkf6crash6 (>= 6.22.0~), libkf6globalaccel6 (>= 6.22.0~), libkf6i18n6 (>= 6.22.0~), libkf6i18nqml6 (>= 6.24.0), libkf6notifications6 (>= 6.22.0~), libkf6package6 (>= 6.22.0~), libkf6service-bin, libkf6service6 (>= 6.22.0~), libkf6windowsystem6 (>= 6.22.0~), libkglobalacceld0 (>= 6.6.5~), libkscreenlocker6 (>= 6.6.5~), libkwaylandclient6 (>= 4:6.6.4~), liblcms2-2 (>= 2.4), libplasmaactivities7 (>= 6.6.4~), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.10.0~), libqt6opengl6 (>= 6.10.0~), libqt6qml6 (>= 6.10.0~), libqt6quick6 (>= 6.10.0~), libqt6svg6 (>= 6.10.0~), libqt6widgets6 (>= 6.10.0~), libstdc++6 (>= 13.1), libudev1 (>= 183), libwayland-client0 (>= 1.22~), libwayland-server0 (>= 1.23.0), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-icccm4 (>= 0.4.2), libxcb-keysyms1 (>= 0.4.1), libxcb-present0, libxcb-randr0 (>= 1.12), libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.6), libxcvt0 (>= 0.1.0), libxkbcommon0 (>= 1.0.0), qt6-base-private-abi (= 6.10.2), qt6-svg-private-abi (= 6.10.2)
+Filename: pool/main/libk/libkwin6/libkwin6_6.6.7-0ubuntu0.1gurim3_amd64.deb
+Size: 2457484
+MD5sum: aa870380da8bf862ac7c1431b8408ce3
+SHA1: cf35bee70c3e0afa87628b3c65cd4fc9d12ccd02
+SHA256: 362d133c90c54fa65fb14808f0e905d7cedd066228d1978bb9eaaa2258fcd264
+SHA512: d45091fda7420bb81e8865a5974f8d7ed6be880b29e7780d3a0c7f994d41386cc166338c926c7a9fc1dbdd2640ae81420be2e1bf4bfaa6e3aee0687c5636cd57
+Homepage: https://projects.kde.org/projects/kde/workspace/kwin
+Description: KDE window manager library
+ KWin (pronounced as one syllable "kwin") is the window
+ manager for the KDE Plasma Desktop. It gives you complete
+ control over your windows, making sure they're not in the way
+ but aid you in your task. It paints the window decoration,
+ the bar on top of every window with (configurable) buttons
+ like close, maximize and minimize. It also handles placing
+ of windows and switching between them.
+ .
+ This package is part of the KDE base workspace module.
 
 Package: nexus-boot
 Architecture: amd64
