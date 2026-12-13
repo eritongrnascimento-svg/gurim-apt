@@ -41,6 +41,7 @@ sudo rm /etc/apt/sources.list.d/gurim.sources /usr/share/keyrings/gurim-archive-
 | `gurim-store` | Gurim Store, a loja de apps (Flatpak, APT e AppImage) |
 | `lume-store` | nome antigo da Gurim Store (só faz a passagem para `gurim-store`) |
 | `gurim-update` | Gurim Update: atualizações com o risco de cada uma, fontes, drivers e kernels |
+| `gurim-recovery` | Gurim Recovery para PCs amd64 com UEFI, com kernel e ambiente próprios |
 | `gurim-player` | Gurim Player, música e vídeo |
 | `gurim-calculadora` | Gurim Calculadora |
 | `gurim-fotos` | Gurim Fotos, visualizador e editor de imagens |
@@ -76,3 +77,15 @@ gpg --show-keys /usr/share/keyrings/gurim-archive-keyring.gpg
 ## Licença
 
 Os scripts deste repositório estão sob a GPL-3.0. Cada pacote mantém a licença do próprio app.
+
+### Gurim Recovery
+
+O APT instala as três partes da imagem como dependências de `gurim-recovery`. O pacote principal monta a imagem e confere o SHA-256 antes de usá-la. Reserve cerca de 1 GB livre para o download, os arquivos instalados e a montagem.
+
+Para publicar uma nova versão, use uma pasta vazia para os pacotes gerados.
+
+```bash
+saida=$(mktemp -d)
+./preparar-recovery.sh /caminho/para/gurim-recovery_VERSAO_amd64.deb "$saida"
+./publicar.sh "$saida"/*.deb
+```
