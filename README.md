@@ -43,6 +43,7 @@ sudo rm /etc/apt/sources.list.d/gurim.sources /usr/share/keyrings/gurim-archive-
 | `gurim-update` | Gurim Update: atualizações com o risco de cada uma, fontes, drivers e kernels |
 | `gurim-recovery` | Gurim Recovery para PCs amd64 com UEFI, com kernel e ambiente próprios |
 | `gurim-player` | Gurim Player, música e vídeo |
+| `gurim-effects` | Gurim Effects, tratamento do microfone e equalização da saída |
 | `gurim-calculadora` | Gurim Calculadora |
 | `gurim-fotos` | Gurim Fotos, visualizador e editor de imagens |
 | `gurim-discos` | Gurim Discos, discos e partições |
