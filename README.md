@@ -80,7 +80,7 @@ Os scripts deste repositório estão sob a GPL-3.0. Cada pacote mantém a licen�
 
 ### Gurim Recovery
 
-O APT instala as três partes da imagem como dependências de `gurim-recovery`. O pacote principal monta a imagem e confere o SHA-256 antes de usá-la. Reserve cerca de 1 GB livre para o download, os arquivos instalados e a montagem.
+O APT instala as cinco partes da imagem como dependências de `gurim-recovery`. O pacote principal monta a imagem e confere o SHA-256 antes de usá-la. Reserve pelo menos 2 GB livres para o download, os arquivos instalados e a montagem.
 
 Para publicar uma nova versão, use uma pasta vazia para os pacotes gerados.
 
