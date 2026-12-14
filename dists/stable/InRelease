@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sun, 13 Dec 2026 23:49:42 +0000
+Date: Mon, 14 Dec 2026 02:51:06 +0000
 Description: Apps do Gurim OS
 Label: Gurim OS
 Origin: Gurim OS
 Suite: stable
 MD5Sum:
- 8ff7cf63b99645a2e842b142b89ee275             1940 Release
- 403244b82d56188c762465b983bf7bca            58341 main/binary-amd64/Packages
- 5ca8efc768681e26a704da9849806a37            18629 main/binary-amd64/Packages.gz
- 922189b4ccb32cef5f910edce6a9973f            16748 main/binary-amd64/Packages.xz
+ 2d41b9fcb17e5e2686f0b6b9e53a0661             1940 Release
+ f6450e48e40bcfa36571929200c3af37            60378 main/binary-amd64/Packages
+ 9a9b7793729a0197ea5cc12d7b68f0ee            19244 main/binary-amd64/Packages.gz
+ 063dec3ac6669d6ca4c98be066945b9d            17288 main/binary-amd64/Packages.xz
 SHA1:
- f2aca48a89cc366d29a858aea299de3fd0e05739             1940 Release
- 5f429d34612badafa2a4d0c86f440f3d3de80d88            58341 main/binary-amd64/Packages
- aae3c0b6cc8db03c57d17dc077cba2890bb01fec            18629 main/binary-amd64/Packages.gz
- a770f4a9fa0f68a35af3a4c0ce58ef658194aa76            16748 main/binary-amd64/Packages.xz
+ ecdbcd6f2b4e53e9a7a0360677572476e60a1d79             1940 Release
+ 19854c80bd1e14bea7e0adb1326cc4c6d0705822            60378 main/binary-amd64/Packages
+ 2b5daa78c169dfbb1785c7bc3b7a4310638644ed            19244 main/binary-amd64/Packages.gz
+ 48bd65f3c470ba971a7a6b88c49c46679c950cb3            17288 main/binary-amd64/Packages.xz
 SHA256:
- b3a38d1753e5848bc8850bb6287bff9c5f3b46dee0645b4a9d70922d675e4c18             1940 Release
- 7c17a001c1c7878adc48a203a0d951a34b9787c408f6cee35a77307eac4c9014            58341 main/binary-amd64/Packages
- 0788df34a1ec3379784021f10e78e75d6b6d4a8c3748d61799f77284d374f2a7            18629 main/binary-amd64/Packages.gz
- fb17711a380b3cede4fa8d9875a4ba145ed320e0b7d44208fed597e82b420530            16748 main/binary-amd64/Packages.xz
+ 11decc8a3b49bc10a9e6157ddc612c120dea118e43cc2f390442882f4dc57ec0             1940 Release
+ 359fd0c8b36a9e1ce88f868e4081394166ff86900125ae8e9ee61721e46e55b5            60378 main/binary-amd64/Packages
+ af831f228ce8b1ea845107fa6d8b3da3bbaa050543b37044d84ffce6711bee8e            19244 main/binary-amd64/Packages.gz
+ f98c6c3f79dc6943802f2ae1606b42823e81c9aadb15573e2405a8d6e6ff3e1c            17288 main/binary-amd64/Packages.xz
 SHA512:
- 7c86065cfc8156e7e1bcc7b7b2ea1d9336d06b5655edbbd31a819684520da8c167af76f0172df6dbeb3b8f0d4b133b2d932df7de10cf1e418042bbc558a1d0f8             1940 Release
- e8c937721a212e90e22fc53c8adc2d1e281393c4ec24b84447170234f33504ed88f0c8273ec8b06720226fe1695edc2591c6ed7eb45aadcc5b2f8eba7f254981            58341 main/binary-amd64/Packages
- 562616cadfce5fc923cea9ac04273cc97884f9a5af4e8c362a66558b81f8eb6f12c55aaab073345dd45fb043fbd83bebb4f4360314d26d44f318d72bd5eb8f2f            18629 main/binary-amd64/Packages.gz
- f23c052e23b7a475011d59ffaf67f080faa2dd32550904f602c7924b1d6cd4712d25c81c6236643908f3a914cb69857e8ab86e6ced399369258f012eef751d19            16748 main/binary-amd64/Packages.xz
+ 884dad3d10d22bd1a6ebbb61d7a271139936fac8930b9540b8dda8b683d6edd9c01a41205658a71775a790b094d5329411d836befba6e8d6ad2dadb5c8527bf5             1940 Release
+ bc8fb9407589dd611f8927fcb45dd4120ae7141c00b03473218342a5835fb2778281d3e224bf255bbb7d079d60ea3c1db3d327734da18d41c471789b5eeb85fc            60378 main/binary-amd64/Packages
+ 9b76f586c2a183ddfb8c8046ca45172158c8a8351bf16f1e3e629e22b11067c136fc0a52638c8dbb74d0ffea316e2cd54efffe324d90cac1d2ab8562e2debcd0            19244 main/binary-amd64/Packages.gz
+ 7253bdede0493da26c06067e37d329e7d7034f6b857fe1ff25e1d2e12e270d2b563d1f52ca526a72dc090c7319e092590b91c17cdc5238e540e19067f182d62a            17288 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRBR+fJh4b/0Vxzn/QWMjkH5zCQiwUCax8vFgAKCRAWMjkH5zCQ
-i8BnAPwPoxs4T3qxU/ZaqffXgeaqfX4RYACB4zbx+y/wBDJjxAD/Wb2PsEWktKWN
-4nwAFFsG4DciraRJJ22mLesedqIldgo=
-=lRm6
+iHUEARYKAB0WIQRBR+fJh4b/0Vxzn/QWMjkH5zCQiwUCax9ZmgAKCRAWMjkH5zCQ
+i+VhAQD7XAzXxlvKS9CqVX+o5hL7/Jnit/Nb9Mm535LuzJspHAD/XKnzXLUTUEsR
+BFv9IpOqEMrPpKOoK/Ug/Kx2P1b4Vgc=
+=T3kH
 -----END PGP SIGNATURE-----
