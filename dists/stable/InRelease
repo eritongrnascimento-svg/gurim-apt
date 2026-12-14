@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 14 Dec 2026 13:56:00 +0000
+Date: Mon, 14 Dec 2026 15:31:22 +0000
 Description: Apps do Gurim OS
 Label: Gurim OS
 Origin: Gurim OS
 Suite: stable
 MD5Sum:
- 246efbd5178fd7dc7f1d7dd59753a109             1940 Release
- 42aedf2472d079c3d98fbbdc9aa33bed            61804 main/binary-amd64/Packages
- 1d98bdddf852a03e786e70c1149d24c8            19482 main/binary-amd64/Packages.gz
- 564bec7dd016fa40a96cd57840b78dac            17468 main/binary-amd64/Packages.xz
+ 251714448ec02cafa388b23800ca5e3e             1940 Release
+ af1c1044be375e10aedf6bdc5ef0f5a1            63243 main/binary-amd64/Packages
+ 50d52431897dd0eb794a66f33488ff09            19696 main/binary-amd64/Packages.gz
+ 8e0286458d0905e309d3db04ed84b735            17636 main/binary-amd64/Packages.xz
 SHA1:
- 6a077801eccf70d54d0466aa9f5f2a920d27e433             1940 Release
- bf8d309b38052df6591d24fc52c8a7d76e4ebe9a            61804 main/binary-amd64/Packages
- cab916425bc04a93f0e0b338d3c0a3d411cb6fa5            19482 main/binary-amd64/Packages.gz
- a64e3f370a78828ee284b4c80e54530cce66b12d            17468 main/binary-amd64/Packages.xz
+ bd0848d0332257f984ed0e26985c2667de02eb04             1940 Release
+ fb3b15a054cb43348f9dc8540a89724f693a30b7            63243 main/binary-amd64/Packages
+ 610489d4365f2424c1bc97fd04ee323a1b25f464            19696 main/binary-amd64/Packages.gz
+ 1b4a020cf13c26e2cc2eaeffc9b8bcb624f60ae6            17636 main/binary-amd64/Packages.xz
 SHA256:
- 7708c4e175d47bc050ad9ebd9d7e19493fa930946da090e2f74854e901b4027d             1940 Release
- 1f8a284fd68e942ab33c735795c11e28f0376426bc9a4d5db18df98e9296c1a4            61804 main/binary-amd64/Packages
- 34ebc12678cff24c4bbe45ccd8c4a7a2ffc9ef2a51c94598daedbbea124b220b            19482 main/binary-amd64/Packages.gz
- d6463ff6bf9971d91764b46a14c98786aeb8e1a4f4f48fef67dd2c8412d89c78            17468 main/binary-amd64/Packages.xz
+ 78ffca9649e31592fd9376f3579a9c76d16b7c96d05dd817fa0fc90d062f5d74             1940 Release
+ 40914ffccbc719270cc1da081528fb5aeebd61e7c42c8a2a394440defc0468a6            63243 main/binary-amd64/Packages
+ 7ff9f498e318acfcac70b64d56268ac5a8e8478c8f44ea5b48ad29ec2e3ba988            19696 main/binary-amd64/Packages.gz
+ 6656ddecd2a103c0f0efe8919712bef0560489dca0a5e3bd46bdaca57cb08389            17636 main/binary-amd64/Packages.xz
 SHA512:
- 6dbf3d9f9a367feba0e6689fee9499b25d6c5b22a3bf115a700ddde9dab720d46d4a4179f6dbec86255439a0fdd65b8f7f9d63e4ae30946bbfa4f07403ad20c6             1940 Release
- 10c4accf397c6b0489e9ddce673c2a83fbc406c64752e8c35b17e3d669c0a07b8bf5c2d59fb76fc9ab327d7c4fd3691fb8cd591065cb09d7a24fba8f28c4ea13            61804 main/binary-amd64/Packages
- 25e1fc4ec970b9c6ad003aff13da25ec4e1e2ffdbc2103d1951eb330b7c5779b5a1f328c874ef9fc3b3a6ecdd45637d3f4c1139475b0ea4c13073eab37bfc357            19482 main/binary-amd64/Packages.gz
- 462e611e25de2b5babd0223d6efe74a8d03218176b516026e1f64c5fbc3a7c5ab3ad28c1c11a7988d3ab09eaa41dd9883031d9e24948d53ac1f1fed855a527e0            17468 main/binary-amd64/Packages.xz
+ 96ccecb21a1f40dfc535e68cd22ece59aea39ae72b1345688f6eae8b31642aa34ea58f70059dc3211e3591ea244bd78c7808120cd9a80d11c1591efe3aee2927             1940 Release
+ bba4c0d905d3575e759ba245788f85dd51d21b38fbc00d142a160dccd7c5979d14b750dcff4e195f50faddd51321b1e5bfde069787c7578104a67831113bd7b7            63243 main/binary-amd64/Packages
+ ad91919bf645ef2e7c9793f178108e0d2770b21fb79a7e86d83df84d5f1278abe43612b6b968f8b76ddc628ee116114ba0cd1d832c3bf434507e2e0e96c9ef4e            19696 main/binary-amd64/Packages.gz
+ 4f2d0579f23ff2fd2b0e154ae026141f957826d0d39f28ce257f94e847b3b5abe24250d4c3a1a1a4302c843972d2023ccd18b22921bbd92bcc3034ee64e9c03d            17636 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRBR+fJh4b/0Vxzn/QWMjkH5zCQiwUCax/1cAAKCRAWMjkH5zCQ
-i21yAP0Wrg7FfquwGWbJ9O17dLdiQBKU/ccbdLFj/pPkTK8xKwD/bWFluovGD1rX
-L3g5MZoLaE6x2I0yY3XlG9IjuYT6sAQ=
-=DBFo
+iHUEARYKAB0WIQRBR+fJh4b/0Vxzn/QWMjkH5zCQiwUCayALygAKCRAWMjkH5zCQ
+i3tkAP44o1rW8z5srZOIh+qeEoJScHYhP/a35jWu8QmmjaoetgD/V/DcmRKY7ouL
+0yjp9TMTrvrUG1VbEi5JDj5Z+yZ87QA=
+=P3Y2
 -----END PGP SIGNATURE-----
