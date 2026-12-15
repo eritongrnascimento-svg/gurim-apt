@@ -48,6 +48,7 @@ sudo rm /etc/apt/sources.list.d/gurim.sources /usr/share/keyrings/gurim-archive-
 | `gurim-fotos` | Gurim Fotos, visualizador e editor de imagens |
 | `gurim-discos` | Gurim Discos, discos e partições |
 | `gurim-pendrive` | Gurim Pendrive, grava imagens e formata pendrives |
+| `ilha` | Gurim Shell (Ilha), grade de aplicativos e busca |
 | `gurim-leitor` | Gurim Leitor, livros (EPUB, FB2, TXT, CBZ) e a Bíblia |
 | `gurim-leitor-biblia` | Bíblia Livre para o Gurim Leitor (CC BY 3.0 BR) |
 | `gurim-pdf` | Gurim PDF, leitor e editor de PDF |
@@ -58,7 +59,7 @@ sudo rm /etc/apt/sources.list.d/gurim.sources /usr/share/keyrings/gurim-archive-
 | `lintrucks-vtc` | LinTrucks VTC |
 | `pdv-pro` | PDV PRO |
 
-Os outros apps do Gurim (Jogos, Segurança, Teclado…) entram aqui assim que forem empacotados.
+Os outros apps do Gurim (Segurança…) entram aqui assim que forem empacotados.
 
 ## Impressão digital da chave
 

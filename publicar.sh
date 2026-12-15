@@ -13,6 +13,9 @@ SUITE=stable
 COMP=main
 ARCH=amd64
 CHAVE=$(tr -d ' \n' < CHAVE)
+# Usa o pinentry do agente do usuário (normalmente uma janela gráfica); permita loopback
+# apenas quando o mantenedor pedir explicitamente via GPG_PINENTRY_MODE=loopback.
+GPG_PINENTRY_MODE=${GPG_PINENTRY_MODE:-ask}
 
 # 1. Copia os pacotes novos para pool/main/<letra>/<nome>/
 for deb in "$@"; do
@@ -44,8 +47,8 @@ mv "dists/$SUITE/Release.tmp" "dists/$SUITE/Release"
 
 # 3. Assinatura (o GPG pede a senha da chave)
 rm -f "dists/$SUITE/InRelease" "dists/$SUITE/Release.gpg"
-gpg --pinentry-mode loopback --default-key "$CHAVE" --digest-algo SHA512 --clearsign -o "dists/$SUITE/InRelease" "dists/$SUITE/Release"
-gpg --pinentry-mode loopback --default-key "$CHAVE" --digest-algo SHA512 -abs -o "dists/$SUITE/Release.gpg" "dists/$SUITE/Release"
+gpg --pinentry-mode "$GPG_PINENTRY_MODE" --default-key "$CHAVE" --digest-algo SHA512 --clearsign -o "dists/$SUITE/InRelease" "dists/$SUITE/Release"
+gpg --pinentry-mode "$GPG_PINENTRY_MODE" --default-key "$CHAVE" --digest-algo SHA512 -abs -o "dists/$SUITE/Release.gpg" "dists/$SUITE/Release"
 
 # 4. Chave pública (o que os usuários baixam)
 gpg --export "$CHAVE" > gurim-archive-keyring.gpg
