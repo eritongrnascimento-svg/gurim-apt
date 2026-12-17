@@ -1,28 +1,28 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 15 Dec 2026 21:06:04 +0000
+Date: Thu, 17 Dec 2026 03:09:13 +0000
 Description: Apps do Gurim OS
 Label: Gurim OS
 Origin: Gurim OS
 Suite: stable
 MD5Sum:
- 62628b2eaf4a08b1f18ea2dc50308a88             1940 Release
- 06476b7fec47cd33dce974f0d2fb3329            68291 main/binary-amd64/Packages
- 34270e5fb188f9d9c5d15b366d47337e            20664 main/binary-amd64/Packages.gz
- bd50973a9b5ca555f7cdbda3c9537400            18368 main/binary-amd64/Packages.xz
+ a84f420d908a1024d038daec195956d4             1940 Release
+ 202488a39a776abd1f3518692427fd39            69730 main/binary-amd64/Packages
+ 0a7c6f1abf1bd606cb217f8448d11cee            20867 main/binary-amd64/Packages.gz
+ f6812518204beeef7b04e82a47b942d2            18528 main/binary-amd64/Packages.xz
 SHA1:
- 363bd766c67b2d1efc5fd3d2115e44069be9aa20             1940 Release
- 1bc51b430c8d78a39d860e3fa3af9046b0491728            68291 main/binary-amd64/Packages
- 44526caeeb72343955489d78b2fa1c5ba0a19adb            20664 main/binary-amd64/Packages.gz
- d8a6816b4b76ae755aec2c87944e67bc76a9f5f8            18368 main/binary-amd64/Packages.xz
+ 0d28355e1ed740c723949407a20e420f6d4f6348             1940 Release
+ b3993da96338db9482eaeb67744c6764cf0ad162            69730 main/binary-amd64/Packages
+ 6076f25d85d397ddbf9915f5a256af5430c8a5ea            20867 main/binary-amd64/Packages.gz
+ 0e4baf6cc2edccaadba90a92cdca5aa85b988b58            18528 main/binary-amd64/Packages.xz
 SHA256:
- fdc2ab9d514450421a5c8d0fb216224f41c921cd6b4679b0a5b0483af855db1b             1940 Release
- 210a10e4d21f2e7593813820d5b8494941bca3068c6a2f4a13230bdf80c45755            68291 main/binary-amd64/Packages
- a93638a208efa27214590454aec8b390a7be8b4852a30414165bf2bd27013e98            20664 main/binary-amd64/Packages.gz
- 53a0440c25ad8f73635d821104de8e0df214069cb696051db4dec07d1aa1946b            18368 main/binary-amd64/Packages.xz
+ 99e6e302579f85669d9ba7b55d44405e5b9016662ef86b859f2840fbe25e1677             1940 Release
+ b695d8bc570a963996e2ff86ef09ee5fb35e19bb9a7a1fc9c62b1e1b56c80741            69730 main/binary-amd64/Packages
+ 2f6c13655eea8f5e9e9898bbf1944fcc31ade6ead1cbf229af5af24cfdc5512b            20867 main/binary-amd64/Packages.gz
+ 3b77e85681c228a337c9938e21edaac82f5524e12a37ba78a0555ada5311ae90            18528 main/binary-amd64/Packages.xz
 SHA512:
- 7602b80ea3867d5b5df69d990584e4833970fb79011f9f3642bde613d23e6d88e81ac72261989bd0a514f8ffc53ecbb12ff43ddacd8fad3810ee33cfafee11e5             1940 Release
- 57dbae120d5da9faf696e645ea17fb15eee8e9e65b24f8da83ba239c0d61f6917589448215351444a7346b9db427b25a37cea2a476ec3b8d131c78fd06097e03            68291 main/binary-amd64/Packages
- a4bbf9155112cd82b4de870a3c38850fccc25a11364ff94998e4695152b08bb4c6a9a20747326e182b8968448e9bb1393b4d2768cc853bf778f587f9c001e746            20664 main/binary-amd64/Packages.gz
- fd4fcef7bb145fd7c0d168e316e3b53f0ce3fc95f804e8ad5bf0b1c4a2ef3ef169d63f1e42729d76430e4d8b6f695fec4279ab9f8c5ab80fa58340d838025813            18368 main/binary-amd64/Packages.xz
+ 8a91abaf071806b863503619026259d6c37456d9c757ed07a65ea14231d65666040b4a63c16c34895ec969cf9f02e72c59a7bef27a8079f7d509389d4cfd546d             1940 Release
+ 37e20ce4ca7b6b8f9b388a3d024fc270859268d0aae9b08e73c11c4acd8a623cf9fb5af38b2a5eb5bee045aea62c5c28d14f24c248b0e3e7d97dc06cce35b5c6            69730 main/binary-amd64/Packages
+ 0fab4729a4df2bf5952a3ff0a054706469252d7bbfa5f190e9d8899b95cf7ef45eed42d30d7aab76c00d6bc4cb0235bf0ab5ef9bbba2c6ef882fd7cae7b6b539            20867 main/binary-amd64/Packages.gz
+ f9011bd36417689e1f987294127b92b8ea1c97fa2df17af88e0acc8248ef64c6762b45be246c9c94e5636d66fde83f3080e1d6056d7398bcfb49858e84a26e4f            18528 main/binary-amd64/Packages.xz
