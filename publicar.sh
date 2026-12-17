@@ -3,6 +3,8 @@
 #
 # Uso:
 #   ./publicar.sh [pacote.deb ...]   copia os .deb para pool/ e refaz os índices assinados
+#   ./publicar.sh fonte.dsc          copia o pacote-fonte (.dsc e os arquivos que ele cita) para pool/:
+#                                    obrigatório para pacotes GPL modificados (ex.: o KWin do Gurim)
 #   ./publicar.sh                    só refaz os índices (ex.: depois de apagar um pacote do pool)
 #
 # A chave privada fica no chaveiro do GPG (~/.gnupg), nunca neste repositório.
@@ -19,6 +21,18 @@ GPG_PINENTRY_MODE=${GPG_PINENTRY_MODE:-ask}
 
 # 1. Copia os pacotes novos para pool/main/<letra>/<nome>/
 for deb in "$@"; do
+    if [[ $deb == *.dsc ]]; then
+        nome=$(awk '/^Source:/{print $2; exit}' "$deb")
+        case $nome in lib*) letra=${nome:0:4} ;; *) letra=${nome:0:1} ;; esac
+        destino=pool/$COMP/$letra/$nome
+        mkdir -p "$destino"
+        cp -v "$deb" "$destino/"
+        # os arquivos citados no .dsc (orig.tar e debian.tar), da mesma pasta
+        awk '/^Files:/{f=1; next} /^[^ ]/{f=0} f && NF==3 {print $3}' "$deb" | while read -r arq; do
+            cp -v "$(dirname "$deb")/$arq" "$destino/"
+        done
+        continue
+    fi
     nome=$(dpkg-deb -f "$deb" Package)
     case $nome in lib*) letra=${nome:0:4} ;; *) letra=${nome:0:1} ;; esac
     destino=pool/$COMP/$letra/$nome
@@ -33,6 +47,13 @@ apt-ftparchive --arch "$ARCH" packages pool > "$D/Packages"
 gzip -9nkf "$D/Packages"
 xz -9kf "$D/Packages"
 [[ -s $D/Packages ]] || { echo "Nenhum pacote em pool/"; exit 1; }
+
+# Fontes (deb-src): índice dos .dsc do pool, para quem precisa do código dos pacotes modificados
+S=dists/$SUITE/$COMP/source
+mkdir -p "$S"
+apt-ftparchive sources pool > "$S/Sources"
+gzip -9nkf "$S/Sources"
+xz -9kf "$S/Sources"
 
 apt-ftparchive \
     -o APT::FTPArchive::Release::Origin="Gurim OS" \

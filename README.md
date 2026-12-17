@@ -4,12 +4,19 @@ Apps do [Gurim OS](https://github.com/eritongrnascimento-svg/gurim-os) pelo APT:
 resto do sistema. Este repositório é servido pelo GitHub Pages em
 <https://eritongrnascimento-svg.github.io/gurim-apt>.
 
-Feito para o Gurim OS 0.3.1-alfa e para o Ubuntu 26.04 e derivados (amd64).
+Feito para o Gurim OS (0.5.x) e para o Ubuntu 26.04 e derivados (amd64).
 
 ## Adicionar ao sistema (depois de instalar o Gurim OS)
 
 ```bash
 sudo curl -fsSLo /usr/share/keyrings/gurim-archive-keyring.gpg https://eritongrnascimento-svg.github.io/gurim-apt/gurim-archive-keyring.gpg
+```
+
+Confira a impressão digital antes de seguir. Tem que aparecer `4147E7C98786FFD15C739FF416323907E730908B`
+(a mesma publicada em gurimos.cloud/downloads); se for outra, apague o arquivo e não continue:
+
+```bash
+gpg --show-keys /usr/share/keyrings/gurim-archive-keyring.gpg
 ```
 
 ```bash
@@ -33,6 +40,15 @@ curl -fsSL https://eritongrnascimento-svg.github.io/gurim-apt/instalar.sh | sudo
 ```bash
 sudo rm /etc/apt/sources.list.d/gurim.sources /usr/share/keyrings/gurim-archive-keyring.gpg && sudo apt update
 ```
+
+## Código-fonte dos pacotes modificados (GPL)
+
+O Gurim distribui versões modificadas de programas GPL. O código correspondente fica aqui:
+
+- **KWin** (`kwin-wayland`, `kwin-common`, `kwin-data`, `libkwin6`, versão `4:6.6.7-0ubuntu0.1gurim3`): pacote-fonte
+  em `pool/main/k/kwin/` (`.dsc`, `.orig.tar.xz` e `.debian.tar.xz` com os patches do Gurim em `debian/patches/gurim-*`).
+  Pelo APT: acrescente `deb-src` em `Types:` do `gurim.sources` e rode `apt source kwin`.
+- **Better Blur DX** (`kwin-better-blur-dx-gurim`): código de origem e patch em `fontes/kwin-better-blur-dx-gurim/`.
 
 ## Pacotes
 

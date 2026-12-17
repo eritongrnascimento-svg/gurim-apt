@@ -6,11 +6,23 @@
 set -eu
 URL=https://eritongrnascimento-svg.github.io/gurim-apt
 CHAVE=/usr/share/keyrings/gurim-archive-keyring.gpg
+# Impressão digital da chave que assina o repositório. Também publicada no site (gurimos.cloud/downloads)
+# e no README; se a chave mudar, este valor muda num commit visível, e o download de outra chave é recusado.
+IMPRESSAO=4147E7C98786FFD15C739FF416323907E730908B
 APPS="gurim-update gurim-store lume-store gurim-player gurim-calculadora gurim-pdf gurim-monitor gurim-archive gurim-smart"
 [ "$(id -u)" -eq 0 ] || { echo "Rode com sudo."; exit 1; }
 
 echo "Baixando a chave do repositório..."
 curl -fsSL "$URL/gurim-archive-keyring.gpg" -o "$CHAVE.novo"
+# confere a impressão digital antes de confiar na chave (gpg num diretório temporário, sem tocar no do root)
+tmp=$(mktemp -d)
+achada=$(gpg --homedir "$tmp" --batch --with-colons --show-keys "$CHAVE.novo" 2>/dev/null | awk -F: '/^fpr:/{print $10; exit}')
+rm -rf "$tmp"
+if [ "$achada" != "$IMPRESSAO" ]; then
+    rm -f "$CHAVE.novo"
+    echo "ERRO: a chave baixada ($achada) não é a do Gurim OS ($IMPRESSAO). Nada foi alterado." >&2
+    exit 1
+fi
 mv "$CHAVE.novo" "$CHAVE"
 chmod 644 "$CHAVE"
 cat > /etc/apt/sources.list.d/gurim.sources <<EOF

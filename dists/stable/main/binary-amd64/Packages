@@ -24,6 +24,23 @@ Description: Gurim Agenda — calendário, alarmes e relógios do Gurim OS
  Alarmes, temporizadores e lembretes tocam com a janela fechada (serviço systemd --user
  gurim-agenda.service) e o que passou com o computador desligado vira aviso de perdido.
 
+Package: gurim-archive-keyring
+Architecture: all
+Version: 2026.12.17
+Priority: important
+Section: misc
+Maintainer: Gurim OS <gurim@gurimos.cloud>
+Filename: pool/main/g/gurim-archive-keyring/gurim-archive-keyring_2026.12.17_all.deb
+Size: 1352
+MD5sum: c5590939c55e5c3ca0499a92cee241c1
+SHA1: c7c5a9a455403c481ca488d60a986647530cb511
+SHA256: 9be900c2d2a0a37b26bfa846b84586b13859e3806ab73ae7fbe3f8cb84737171
+SHA512: 1d14430d74ef7175dbce9f27eccc1cf463a33f561fde197d80749919569a3e51b9f0f3673bd754e8b6edc7accec3b048b506f7fde823234f2b789edb3a24dd7d
+Homepage: https://github.com/eritongrnascimento-svg/gurim-apt
+Description: chaves que assinam o repositório APT do Gurim OS
+ Mantém o chaveiro do repositório do Gurim atualizado (validade renovada
+ e troca de chave com transição), para o apt seguir conferindo as assinaturas.
+
 Package: gurim-archive
 Architecture: all
 Version: 1.0.0
@@ -742,6 +759,31 @@ Description: Lume Store application catalog
  installed through apt (.rpm converted by alien), and packages can be
  converted between .deb and .rpm.
 
+Package: gurim-store
+Architecture: all
+Version: 0.7.7
+Priority: optional
+Section: utils
+Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
+Depends: python3 (>= 3.10), python3-gi, squashfs-tools, gir1.2-gtk-3.0, gir1.2-flatpak-1.0, pkexec | policykit-1, gir1.2-appstream-1.0, appstream, gir1.2-packagekitglib-1.0, packagekit, flatpak, apt, python3-apt
+Recommends: alien, fakeroot, rpm
+Breaks: lume-store (<< 0.7.2~)
+Replaces: lume-store (<< 0.7.2~)
+Filename: pool/main/g/gurim-store/gurim-store_0.7.7_all.deb
+Size: 64824
+MD5sum: 3bbf9d7f55b4a2fb9015c43311f17035
+SHA1: 4edd2d34f37d8dfd6b7cbafe58957f09f07762fd
+SHA256: 310a277d7f7896b75ed87de238a2390f4485a1e859d8696534db9fc6d31cf84f
+SHA512: a2ebe0fc67c440aa383cb7246a7ec49e4330721fb712113c26c499f29301e54441050a5187660ab0906fd7390d6d2efc77ec67c7e6be0084888872b532feec79
+Homepage: https://github.com/eritongrnascimento-svg/lume-store
+Description: Lume Store application catalog
+ Browse, install, remove and update applications from APT (through
+ PackageKit) and Flatpak remotes such as Flathub, with AppStream
+ descriptions, icons and screenshots. AppImage files are extracted and
+ integrated into the menu without FUSE. Local .deb and .rpm files are
+ installed through apt (.rpm converted by alien), and packages can be
+ converted between .deb and .rpm.
+
 Package: gurim-teclado
 Architecture: all
 Version: 1.0.0
@@ -903,6 +945,28 @@ MD5sum: c08283be8908e5f190dd273d92dad611
 SHA1: ed2d479e8a4d1e0e49f54b09c88ab28334f88f5a
 SHA256: 96bc36a418062c9f444c8c49f9acf8a1b95ccd8fcab2078df3c7e78e4274eae0
 SHA512: e1831b43c4e078e88178243a1883612c78a89f940f61bfa7324ddbbcaf4c5c5870fff755c5b50e986d481cd541ca57fd484af4b43b0903689c0e5a2592ecd76c
+Homepage: https://github.com/eritongrnascimento-svg/gurim-update
+Description: Atualizações do Gurim OS com o risco de cada uma
+ Junta as atualizações do sistema (APT), do Plasma, dos apps Flatpak e dos apps do Gurim
+ (releases do GitHub). Somente o próprio Gurim Update se atualiza sozinho por padrão. Aba Limpeza: dependências sem uso, restos
+ de programas e lixo do sistema (por padrão depois de cada atualização). Também instala uma
+ versão nova do Gurim OS sem formatar (com cópia de segurança no Btrfs): pela ISO ou baixada
+ do servidor de atualização do Gurim, com assinatura e SHA-256 conferidos antes de instalar.
+
+Package: gurim-update
+Architecture: all
+Version: 1.4.2
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <271584996+eritongrnascimento-svg@users.noreply.github.com>
+Depends: gurim-archive-keyring, python3, python3-gi, gir1.2-gtk-3.0, python3-cairo, pkexec | policykit-1, rsync, gpgv, apt, debconf, ca-certificates, dpkg-repack
+Recommends: gir1.2-gtklayershell-0.1, flatpak, gir1.2-flatpak-1.0, kdialog, btrfs-progs, libnotify-bin, squashfs-tools
+Filename: pool/main/g/gurim-update/gurim-update_1.4.2_all.deb
+Size: 93316
+MD5sum: abef92f0f2416cce366336b41983e941
+SHA1: 0de796c23db933f1fe690af1323afeab45eeb9b3
+SHA256: d1aa8c45fd48bc83e27dea8e2df99b5d8828e86309ddd36734012b33be502216
+SHA512: 099948e5a918281491a62d6e7dcc04465cca15930f46132e3a72eb10e27910d12fb8bced1439ab05f4f9d5bbd434db077c202430a263451213ba1aca6b23a4a2
 Homepage: https://github.com/eritongrnascimento-svg/gurim-update
 Description: Atualizações do Gurim OS com o risco de cada uma
  Junta as atualizações do sistema (APT), do Plasma, dos apps Flatpak e dos apps do Gurim
