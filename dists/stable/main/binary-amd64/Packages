@@ -90,6 +90,28 @@ Description: Gurim Calculadora — calculadora do Gurim OS
  últimas cotações), financeira (juros, Price/SAC, porcentagem) e gráfico de funções.
  Histórico lateral, vírgula decimal e contas exatas em decimal (0,1 + 0,2 = 0,3).
 
+Package: gurim-certificados
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <271584996+eritongrnascimento-svg@users.noreply.github.com>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, python3-cryptography, pkexec | policykit-1
+Suggests: libnss3-tools, opensc, opensc-pkcs11, pcscd, libccid
+Filename: pool/main/g/gurim-certificados/gurim-certificados_1.0.0_all.deb
+Size: 18306
+MD5sum: 53b488e848cbbf9fd647280c258e6814
+SHA1: cbe1663ca186ed1bcb3a94622a23943c18f18673
+SHA256: c2a9df9bdb2fb5d431fce91322bc942b1738c24144296d4e294a6b6115780dda
+SHA512: 455f56d13b723a714efb68c43cce4bd03668d8add2c951e1b2ef788e143dadd680912cdfae3d545036c55f9fb2b98823ce2aab1500043a2077fad446702992ba
+Homepage: https://gurimos.cloud
+Description: Gurim Certificados: certificado digital no Gurim OS
+ Instala o certificado A1 (.pfx/.p12) no Firefox, no Chrome e nos outros
+ navegadores, ativa o token ou cartão A3 (PKCS#11) e baixa a cadeia da
+ ICP-Brasil do ITI conferindo o SHA-512. As ferramentas do NSS e do OpenSC
+ são instaladas pelo próprio app quando faltam.
+ Requer os componentes do Gurim OS incluídos na imagem do sistema.
+
 Package: gurim-discos
 Architecture: all
 Version: 1.0.1
@@ -1030,6 +1052,25 @@ MD5sum: 8c0055ab4a5054c82f10b09dc458cc19
 SHA1: 9c847009d1940d82c3a5f570bbc1c488b0b3dabe
 SHA256: 471575e11fb0142270ee81a3a899dabdae7eb9e1bbf133ed107d272bfac6bffc
 SHA512: f5307e6221c74a111022ef7911b278df0710d3b9f127971ef62276fc7691dda986f4b33adcac91322ae68e1f9394c14d9812451c8ae22abd50220eab36b264bb
+Homepage: https://gurimos.cloud
+Description: Ilha: a Shell do Gurim OS (ilha no topo da tela e dock)
+ Pílula no topo da tela com relógio, notificações, mídia, bandeja e central de
+ controle, com o vidro do KWin e uma dock na borda de baixo. Plasma 6.6, Wayland.
+
+Package: ilha
+Architecture: amd64
+Version: 0.3.0~gurim3
+Priority: optional
+Section: kde
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Depends: kio6, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6bluezqt6 (>= 6.0.0), libkf6calendarcore6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6holidays6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6pulseaudioqt5 (>= 1.6.0), libkf6runner6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkwaylandclient6 (>= 4:6.1.0), liblayershellqtinterface6 (>= 6.6.0), libpipewire-0.3-0t64 (>= 0.3.1), libpulse0 (>= 0.99.1), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qml6-module-qtquick, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-dialogs, qml6-module-qtcore, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtquick-window, geoclue-2.0, qt6-image-formats-plugins, kdialog
+Recommends: kimageformat6-plugins, qml6-module-org-kde-desktop, kio-extras, kmenuedit
+Filename: pool/main/i/ilha/ilha_0.3.0~gurim3_amd64.deb
+Size: 2576772
+MD5sum: 39e73b1ac516e08a3f09b1d23f5a624b
+SHA1: 0787cb6d7b2107c99bb51751eec4940f0841fb61
+SHA256: 31245412b2e3ff48c93192a1a7a2882d979232278f7b766448f9b7f4bb85ae3e
+SHA512: ebe0ed3511d6227ad6e59c5a10e723f7ed84f50f12ec3e93c50c1892bcc3decde06a3826978d16830d6c37de994c9f5071ba525e00857f26fbc2c9fb79f216b9
 Homepage: https://gurimos.cloud
 Description: Ilha: a Shell do Gurim OS (ilha no topo da tela e dock)
  Pílula no topo da tela com relógio, notificações, mídia, bandeja e central de
