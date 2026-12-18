@@ -181,6 +181,27 @@ Description: Gurim Câmera — webcam do Gurim OS
  e código de barras. O texto lido fica copiado para colar num campo.
  O aplicativo não abre links.
 
+Package: gurim-camera
+Architecture: all
+Version: 1.0.8
+Priority: optional
+Section: video
+Maintainer: Gurim OS <gurim@gurimos.cloud>
+Installed-Size: 244
+Depends: python3 (>= 3.9), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, gstreamer1.0-libav, gstreamer1.0-pipewire, gstreamer1.0-gtk3, libzxing3, xdg-user-dirs
+Recommends: fonts-jetbrains-mono, sound-theme-freedesktop, linux-modules-v4l2loopback-generic | v4l2loopback-dkms
+Filename: pool/main/g/gurim-camera/gurim-camera_1.0.8_all.deb
+Size: 40284
+MD5sum: 6401bf0d54b764b6a125b15af119f689
+SHA1: 7cda3bc75ad7f9b3f7b7669787f38e5c4c0d4486
+SHA256: fdd7e24f798b72636aae83f2b76870278ff85ad51e11e9d20316d16e93824a37
+SHA512: 31371b7bb3150977c4ce63f249ae723f1d0d6528b2f0386821c8c9902950d7894bed942a09701a78d7ea9d767700792887e65f1a75068387245f6b9fbed52d6f
+Homepage: https://gurimos.cloud
+Description: Gurim Câmera — webcam do Gurim OS
+ Veja a webcam, tire foto, grave vídeo com microfone e leia QR
+ e código de barras. O texto lido fica copiado para colar num campo.
+ O aplicativo não abre links.
+
 Package: gurim-captura
 Architecture: amd64
 Version: 1.0.4
@@ -853,6 +874,28 @@ MD5sum: ec82c81ae98295b2db5b489c037b55be
 SHA1: 95993336fef1b3e035929981cfa2b78223575b77
 SHA256: 95f626842a64c9e8669837b2114c47ee6497ba62e3994b8ffcf4002cc89ccf32
 SHA512: d4ae82c2984fba5d17d8acb3d5db2b754c85c15063889b9317a27d2c59afed545944e9e1daccb4c7d300c05094fbd2e70876fe32c011a6ce682499fbb23cb497
+Homepage: https://gurimos.cloud
+Description: Gurim Smart — celular, telas, áudio, impressão e drivers
+ Lado do PC do app Gurim Smart: pareamento por código, troca de arquivos nos dois sentidos
+ pela rede local (HTTPS com certificado próprio na porta 47820, descoberta UDP na 47821) e
+ "Enviar para o celular" no menu do Dolphin. Funciona como serviço do usuário
+ (gurim-smart.service), sem internet e sem conta.
+
+Package: gurim-smart
+Architecture: all
+Version: 1.4.3
+Priority: optional
+Section: net
+Maintainer: Gurim OS <https://gurimos.cloud>
+Installed-Size: 184
+Depends: python3, python3-gi, gir1.2-gtk-3.0, openssl, systemd, python3-cairo, python3-cups, cups, cups-client, sane-utils, system-config-printer, skanpage, qdbus-qt6, kscreen, pulseaudio-utils, polkitd, pkexec, plasma-pa
+Recommends: libnotify-bin, ipp-usb, sane-airscan, wl-clipboard
+Filename: pool/main/g/gurim-smart/gurim-smart_1.4.3_all.deb
+Size: 41764
+MD5sum: d4c0c5e17c773e6dbd60b2fe46d6526c
+SHA1: 0e1fdc7fa124e15ed89b95d585ea3eeb19399d95
+SHA256: 36951aef3030e6409de7ca4a583a7fa2ff75b32ac920812a72d29d241b949cb4
+SHA512: 54b6c9b11bd6b0993e92eb52cd0ff0ed135c5a9647ac12e375a6783b4ae8d1c095fde1cf18859aaab62c519747311409700c30b12b4f25a28e6235985d36a851
 Homepage: https://gurimos.cloud
 Description: Gurim Smart — celular, telas, áudio, impressão e drivers
  Lado do PC do app Gurim Smart: pareamento por código, troca de arquivos nos dois sentidos
