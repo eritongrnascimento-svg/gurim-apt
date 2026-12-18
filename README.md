@@ -70,7 +70,10 @@ O Gurim distribui versões modificadas de programas GPL. O código correspondent
 | `gurim-pdf` | Gurim PDF, leitor e editor de PDF |
 | `gurim-monitor` | Gurim Monitor, monitor do sistema e otimizador de memória |
 | `gurim-archive` | Gurim Archive, compactador (zip, 7z, rar, tar…) |
-| `gurim-smart` | Gurim Smart, troca de arquivos com o app do celular |
+| `gurim-smart` | Gurim Smart, troca de arquivos com o app do celular e o celular como webcam |
+| `gurim-camera` | Gurim Câmera, foto, vídeo, leitor de códigos e câmera virtual (OBS, Zoom, Teams, navegador) |
+| `gurim-captura` | Gurim Captura, foto e vídeo da tela com marcação ao vivo |
+| `gurim-bloco` | Gurim Bloco de Notas, texto, código e notas adesivas na área de trabalho |
 | `nexus-boot` | Nexus Boot, gerenciador de inicialização UEFI |
 | `lintrucks-vtc` | LinTrucks VTC |
 | `pdv-pro` | PDV PRO |
