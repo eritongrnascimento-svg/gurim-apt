@@ -12,8 +12,7 @@ Feito para o Gurim OS (0.5.x) e para o Ubuntu 26.04 e derivados (amd64).
 sudo curl -fsSLo /usr/share/keyrings/gurim-archive-keyring.gpg https://eritongrnascimento-svg.github.io/gurim-apt/gurim-archive-keyring.gpg
 ```
 
-Confira a impressão digital antes de seguir. Tem que aparecer `4147E7C98786FFD15C739FF416323907E730908B`
-(a mesma publicada em gurimos.cloud/downloads); se for outra, apague o arquivo e não continue:
+Confira a impressão digital antes de seguir. Tem que aparecer `4147E7C98786FFD15C739FF416323907E730908B`; se for outra, apague o arquivo e não continue:
 
 ```bash
 gpg --show-keys /usr/share/keyrings/gurim-archive-keyring.gpg
@@ -49,6 +48,10 @@ O Gurim distribui versões modificadas de programas GPL. O código correspondent
   em `pool/main/k/kwin/` (`.dsc`, `.orig.tar.xz` e `.debian.tar.xz` com os patches do Gurim em `debian/patches/gurim-*`).
   Pelo APT: acrescente `deb-src` em `Types:` do `gurim.sources` e rode `apt source kwin`.
 - **Better Blur DX** (`kwin-better-blur-dx-gurim`): código de origem e patch em `fontes/kwin-better-blur-dx-gurim/`.
+
+O código do **Gurim Update** fica em [gurim-update](https://github.com/eritongrnascimento-svg/gurim-update).
+
+Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 
 ## Pacotes
 
