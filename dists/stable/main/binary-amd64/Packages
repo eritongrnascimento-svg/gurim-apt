@@ -88,6 +88,27 @@ Description: Editor de texto local do Gurim OS
  solta nota adesiva na área de trabalho com prazo. O servidor escuta só em
  127.0.0.1 e nada é enviado para fora.
 
+Package: gurim-bloco
+Architecture: amd64
+Version: 0.2.4
+Priority: optional
+Section: editors
+Maintainer: Gurim OS <gurim@gurimos.cloud>
+Installed-Size: 54152
+Depends: python3 (>= 3.14), python3 (<< 3.15), python3.14, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, gir1.2-gdkpixbuf-2.0, libc6 (>= 2.34)
+Recommends: gir1.2-gtklayershell-0.1
+Filename: pool/main/g/gurim-bloco/gurim-bloco_0.2.4_amd64.deb
+Size: 11429564
+MD5sum: 8acf5990643ea506b5c18f0ce8301e36
+SHA1: b9a54b581e3864973b3adaf1a57ffe735e2efe35
+SHA256: a8e0ee58f9d837ec866857984068823e6ef827d2830fb4b75c525e820cab28e1
+SHA512: 03af7337202ab3b828d84942129d224a40c5b9136a7b9bc18c5420eb5d043d5d84f41a49fca090a6f305890861fb1e82dd639a54e0ffa7ba2a1be1e6e955b2d0
+Homepage: https://gurimos.cloud
+Description: Editor de texto local do Gurim OS
+ Escreve nota, formata, traduz entre português e inglês neste computador e
+ solta nota adesiva na área de trabalho com prazo. O servidor escuta só em
+ 127.0.0.1 e nada é enviado para fora.
+
 Package: gurim-calculadora
 Architecture: all
 Version: 1.0.1
@@ -1248,6 +1269,28 @@ MD5sum: bc7a56d6b47ba2cd22ef9173bb9a7ab6
 SHA1: 0c8154641eb53caa7936ba050dca8ffdfafa7772
 SHA256: 45ae4a8d51cfcddedb46e5f8f3d5c87695296fe16dba5fa790daf29951f3a8e8
 SHA512: ac60b57c2887241dc70cde7d0a762235a636f876867edfd8e51f991e154f7d6c3f3821690cb292daf78054edb087c67746c627590c9057cf02dbb2dba6ff59af
+Homepage: https://github.com/eritongrnascimento-svg/gurim-update
+Description: Atualizações do Gurim OS com o risco de cada uma
+ Junta as atualizações do sistema (APT), do Plasma, dos apps Flatpak e dos apps do Gurim
+ (releases do GitHub). Somente o próprio Gurim Update se atualiza sozinho por padrão. Aba Limpeza: dependências sem uso, restos
+ de programas e lixo do sistema (por padrão depois de cada atualização). Também instala uma
+ versão nova do Gurim OS sem formatar (com cópia de segurança no Btrfs): pela ISO ou baixada
+ do servidor de atualização do Gurim, com assinatura e SHA-256 conferidos antes de instalar.
+
+Package: gurim-update
+Architecture: all
+Version: 1.4.4
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <271584996+eritongrnascimento-svg@users.noreply.github.com>
+Depends: gurim-archive-keyring, python3, python3-gi, gir1.2-gtk-3.0, python3-cairo, pkexec | policykit-1, rsync, gpgv, apt, debconf, ca-certificates, dpkg-repack
+Recommends: gir1.2-gtklayershell-0.1, flatpak, gir1.2-flatpak-1.0, kdialog, btrfs-progs, libnotify-bin, squashfs-tools
+Filename: pool/main/g/gurim-update/gurim-update_1.4.4_all.deb
+Size: 93812
+MD5sum: 0185bc1245f152a8e1dcfecb3d97e09d
+SHA1: 6f11a9b639dbc12650a359ee1cbc5c486d80c23c
+SHA256: 98a1ca72c5c4177c7244f1af71be9dc46cea3665dd25184e615c9e0733d3617e
+SHA512: a4dc9ed2c4920fcf8122e7b8387963a57020e65563fd1b784122e3cd9041c2b07956a51843439433ddf99aa4e7fc71b9439cdaf8e0da2a0146628443c0f6a7eb
 Homepage: https://github.com/eritongrnascimento-svg/gurim-update
 Description: Atualizações do Gurim OS com o risco de cada uma
  Junta as atualizações do sistema (APT), do Plasma, dos apps Flatpak e dos apps do Gurim
