@@ -12,6 +12,22 @@ echo "Conferindo o repositório:"
 gpgv --keyring ./gurim-archive-keyring.gpg "$R/InRelease" 2>/dev/null && ok "InRelease assinado" || ruim "assinatura do InRelease"
 gpgv --keyring ./gurim-archive-keyring.gpg "$R/Release.gpg" "$R/Release" 2>/dev/null && ok "Release.gpg" || ruim "Release.gpg"
 
+# A assinatura autentica o campo; a validade curta limita replay/freeze de índices antigos.
+mapfile -t valid_until_fields < <(awk -F': ' '$1 == "Valid-Until" {print $2}' "$R/Release")
+if (( ${#valid_until_fields[@]} != 1 )); then
+    ruim "Release deve conter exatamente um Valid-Until"
+else
+    expira=$(date -u -d "${valid_until_fields[0]}" +%s 2>/dev/null || printf '0')
+    agora=$(date -u +%s)
+    if (( expira <= agora )); then
+        ruim "Valid-Until ausente, inválido ou expirado"
+    elif (( expira > agora + 30 * 86400 )); then
+        ruim "Valid-Until excede o limite de 30 dias"
+    else
+        ok "Valid-Until válido (${valid_until_fields[0]})"
+    fi
+fi
+
 # Todo arquivo citado no Packages existe e tem o SHA-256 certo
 while read -r arq sha; do
     if [[ ! -f $arq ]]; then ruim "falta $arq"
