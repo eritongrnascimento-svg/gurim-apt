@@ -14,6 +14,8 @@ cd "$(dirname "$(readlink -f "$0")")"
 SUITE=stable
 COMP=main
 ARCH=amd64
+VALID_UNTIL_DAYS=${GURIM_APT_VALID_UNTIL_DAYS:-14}
+[[ $VALID_UNTIL_DAYS =~ ^([1-9]|[12][0-9]|30)$ ]] || { echo "GURIM_APT_VALID_UNTIL_DAYS deve ser de 1 a 30 dias."; exit 2; }
 CHAVE=$(tr -d ' \n' < CHAVE)
 # Usa o pinentry do agente do usuário (normalmente uma janela gráfica); permita loopback
 # apenas quando o mantenedor pedir explicitamente via GPG_PINENTRY_MODE=loopback.
@@ -63,6 +65,7 @@ apt-ftparchive \
     -o APT::FTPArchive::Release::Architectures="$ARCH" \
     -o APT::FTPArchive::Release::Components="$COMP" \
     -o APT::FTPArchive::Release::Description="Apps do Gurim OS" \
+    -o APT::FTPArchive::Release::Valid-Until="$(date -u -R -d "+${VALID_UNTIL_DAYS} days")" \
     release "dists/$SUITE" > "dists/$SUITE/Release.tmp"
 mv "dists/$SUITE/Release.tmp" "dists/$SUITE/Release"
 
