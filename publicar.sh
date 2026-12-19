@@ -65,7 +65,7 @@ apt-ftparchive \
     -o APT::FTPArchive::Release::Architectures="$ARCH" \
     -o APT::FTPArchive::Release::Components="$COMP" \
     -o APT::FTPArchive::Release::Description="Apps do Gurim OS" \
-    -o APT::FTPArchive::Release::Valid-Until="$(date -u -R -d "+${VALID_UNTIL_DAYS} days")" \
+    -o APT::FTPArchive::Release::ValidTime="$((VALID_UNTIL_DAYS * 86400))" \
     release "dists/$SUITE" > "dists/$SUITE/Release.tmp"
 mv "dists/$SUITE/Release.tmp" "dists/$SUITE/Release"
 
