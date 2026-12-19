@@ -14,7 +14,7 @@ cd "$(dirname "$(readlink -f "$0")")"
 SUITE=stable
 COMP=main
 ARCH=amd64
-VALID_UNTIL_DAYS=${GURIM_APT_VALID_UNTIL_DAYS:-14}
+VALID_UNTIL_DAYS=${GURIM_APT_VALID_UNTIL_DAYS:-30}
 [[ $VALID_UNTIL_DAYS =~ ^([1-9]|[12][0-9]|30)$ ]] || { echo "GURIM_APT_VALID_UNTIL_DAYS deve ser de 1 a 30 dias."; exit 2; }
 CHAVE=$(tr -d ' \n' < CHAVE)
 # Usa o pinentry do agente do usuário (normalmente uma janela gráfica); permita loopback
