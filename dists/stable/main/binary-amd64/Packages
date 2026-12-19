@@ -3,16 +3,16 @@ Architecture: all
 Version: 1.0.1
 Priority: optional
 Section: utils
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 228
 Depends: python3 (>= 3.9), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-pango-1.0, tzdata
 Recommends: pipewire-bin | pulseaudio-utils, sound-theme-freedesktop, fonts-jetbrains-mono
 Filename: pool/main/g/gurim-agenda/gurim-agenda_1.0.1_all.deb
-Size: 47068
-MD5sum: 8553d197d0d0aa4a2888d8ca885afd3a
-SHA1: 91eb56b618b05a176ccf72ce12205ba6331e1699
-SHA256: 59e39953a73c6f4bbb1f25d21fad185dfb853fb2b16ba1e5fdf71294958ab63f
-SHA512: 76945abccc0b4d5ba4cf53b2bf625076d7fed916a64ebdb96e200859c8b66940a3cd06e89b5c35dba8fe130bfa701cd94a779067d2072e62fe93a385e7e8d129
+Size: 47092
+MD5sum: d032bbac71a54b400ed73ca789941401
+SHA1: 5121a68e564dca5b98802300d806c893cf0913f7
+SHA256: a1d4aa147a1560051b4443e56cd66366076ad9ebd848acd07f3ecd996502edd0
+SHA512: 63e1c3cde7b6d33e721fa84fc555cdcd305987d4cfc915f42905385852d76da18e4d5ece80593a7b219e84b8ffabcf216dd9e0b825555cf5d9f9440e8df3bb8d
 Homepage: https://gurimos.cloud
 Description: Gurim Agenda — calendário, alarmes e relógios do Gurim OS
  Calendário com visões de dia, semana, mês e ano, eventos com cores por categoria,
@@ -46,18 +46,18 @@ Architecture: all
 Version: 1.0.0
 Priority: optional
 Section: utils
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 244
 Provides: archive-manager
 Depends: python3 (>= 3.14), python3-gi, gir1.2-gtk-3.0, gir1.2-pango-1.0, gir1.2-gdkpixbuf-2.0, 7zip
 Recommends: 7zip-rar | unrar | libarchive-tools, lz4, xz-utils, fonts-jetbrains-mono, librsvg2-common
 Suggests: unrar-free
 Filename: pool/main/g/gurim-archive/gurim-archive_1.0.0_all.deb
-Size: 43320
-MD5sum: 1e71c0c962f39c3f83e1e84a1b33082b
-SHA1: 9c78fe358af997c04e2a70591aca573e14d4602f
-SHA256: 0aac75fa9e56aa3e2603c0e9fe43ef8034d93a9be0dac2df9fd76170841b5054
-SHA512: 572c0a5dad1e4f14b8b8d9f9d900ed9cb7ac70367d3b748a334e13633e9597d2e6fbe9a0f6e18f6333c9a74b9e53518792a13adbf4e0c34bee1529b0d781b430
+Size: 43312
+MD5sum: 2005d3b94014bedb36a262e808acacbf
+SHA1: c31b2566918d37023d1a1181df89e87d439d2dbf
+SHA256: bc0ab82e5f413af49bbf5ecf2d12882474dcf88ccef03100065f02e884e60877
+SHA512: 326d881471c07aaa099aead3ca4e7dde6fe264b1c73db59ef771dd4bcc1d76b04b43d9dd89b3de81cdf98775e2b84db159b1ee3ffd26f98a32bbf6d6c3bf96e5
 Homepage: https://gurimos.cloud
 Description: Gurim Archive — compactador de arquivos do Gurim OS
  O compactador do Gurim OS, no lugar do Ark: abre, navega e extrai zip, 7z, rar, tar
@@ -114,16 +114,16 @@ Architecture: all
 Version: 1.0.1
 Priority: optional
 Section: math
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 164
 Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-pango-1.0
 Recommends: qalc, fonts-jetbrains-mono
 Filename: pool/main/g/gurim-calculadora/gurim-calculadora_1.0.1_all.deb
-Size: 35688
-MD5sum: 9a19f9e700185d64b779f83ee2b1e60f
-SHA1: a8fde2bbd50979b417f94b089b6f3626850599f2
-SHA256: 4c4daf48d8c749bd9823858562aea41a795e12e1f0806c2da142a6263e7bd34c
-SHA512: f60bc8cc974f35a83db9a7d13aae1349915cec59baa279f908b6c7f443d3786504ae8e76c7fc82bf18ba15129256acaf6b9ca8fe6cd72040d6f5da2dc03836c9
+Size: 35692
+MD5sum: 7f169923c7ac02a6f184fbb5ee927c16
+SHA1: ca7fe148b334d11ce12f28519d1deab3b536e8f8
+SHA256: 2cceac7570b67fcf137add40eb4ab48f3e94f551dc76a909a93dca391707545d
+SHA512: 880ca242766f24c2dbd9c9b99de998759d34ea544e8b4669c0ac4480465e3dbd6216f9a9a30110252e87b2d43772009b55d810efa0268da9aa31c2cd08a43d19
 Homepage: https://gurimos.cloud
 Description: Gurim Calculadora — calculadora do Gurim OS
  Calculadora básica, científica (graus/radianos, logaritmos, potências, raízes, fatorial,
@@ -137,16 +137,16 @@ Architecture: all
 Version: 1.2.1
 Priority: optional
 Section: math
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 292
 Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-pango-1.0
 Recommends: qalc, fonts-jetbrains-mono
 Filename: pool/main/g/gurim-calculadora/gurim-calculadora_1.2.1_all.deb
-Size: 64220
-MD5sum: cf9835ab3ce8ff7cf13a5ac647bbde04
-SHA1: 36660a8c405f342637bb020e3bc025589608ed83
-SHA256: 19f2e5af2234a53dbc62bc8f969e0aa062054835d6f47f62f8bb01b785faef74
-SHA512: 3897cdf0d5d03ba930ec3b190ea51c7871e747bb05eef50c69577de99a0fed072e837bdecd9d0237922de156d12c71be816c1797b2c980579435cf3815851bb3
+Size: 64240
+MD5sum: be1c39a1f499385f524849062138c9e8
+SHA1: bdd7be47d9c5924cd42dd14cfc2dc068742916a6
+SHA256: 1bb01f30b2be1ddddc2f619b767eaf51a59b79436e709d3233ff27325d98452e
+SHA512: 1a5b4402885fb07d346cec8924e794ac5300e3c7da81273e58030a2ccaa34064e0858a5f4ef314576d77ab58514a3e05569eb9ad5c934f4356bc6555d632266f
 Homepage: https://gurimos.cloud
 Description: Gurim Calculadora — calculadora do Gurim OS com 27 modos
  Abre sempre no modo Padrão; o menu suspenso da barra troca o modo.
@@ -270,16 +270,16 @@ Architecture: all
 Version: 1.0.1
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 104
 Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-pango-1.0, udisks2
 Recommends: exfatprogs, dosfstools, ntfs-3g, e2fsprogs, btrfs-progs, smartmontools
 Filename: pool/main/g/gurim-discos/gurim-discos_1.0.1_all.deb
-Size: 25504
-MD5sum: 90b1695683b371a75e4b347db9176d97
-SHA1: 8fc7357a7889ee62b884c796ddd128057efff65b
-SHA256: 24b422080374982b4803fee54b6b82ecc5cd2f5a3e54e40b84bcfb70bc9e3104
-SHA512: 583e8ee30d69a61494fe53af9c710a28968edf338cb5befa9e07c13e86c3fa99340d3bf9b2f48a57775150a6e1a8f8591f7de0a329d2a8befaa18acdc517da94
+Size: 25512
+MD5sum: 4d43b1827a0c6a777b26084166d42814
+SHA1: e5473c8d89a6b77e5bb93ed0f06aae7aa31a0bc1
+SHA256: 45a48ef268b111d75c6f7b14ecfd1bad25df6fa08d68b2cb93750be053e67832
+SHA512: 948fe25b7d8d37ec479ffff00a6d9dc6ad7e7bd8cb9ceaacda0befb8a97ef353edf16115a1eaea55392c73711c5aafdf9687a1b9e49ae742dc0fd79b6357f79e
 Homepage: https://gurimos.cloud
 Description: Gurim Discos — discos e partições
  Mapa do disco no estilo dos gerenciadores de partição: montar e desmontar, verificar e reparar
@@ -343,17 +343,17 @@ Architecture: amd64
 Version: 1.0.3
 Priority: optional
 Section: utils
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 80
 Depends: python3 (>= 3.9), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-pango-1.0, gir1.2-ibus-1.0,
  ibus-data, wl-clipboard, fonts-noto-color-emoji, libwayland-client0, libc6
 Recommends: fonts-jetbrains-mono
 Filename: pool/main/g/gurim-emojis/gurim-emojis_1.0.3_amd64.deb
-Size: 17868
-MD5sum: 9b288bfcfaea90c6cdf32e40e087ed37
-SHA1: d844d8ccc80814418b6bcf5cf6400890ab108662
-SHA256: be57a4d17aa56de4d073c38a615536983433fc066ffdb9284a1266b4e14a2c99
-SHA512: 62eecb66c874510e59ec7a63a08b11ee22e7d733b2ed0d1d77d97a0cebc3b2b1e97600bb0ddb25dc76116979d216c06a9264901d9e1c476e025d7b812e0d4652
+Size: 17884
+MD5sum: 49077a3a6a1a74fe575ab0ac2eed53b4
+SHA1: 408682302b81ecaeb2fa6362fa6bdb69b6b36008
+SHA256: 843cf5b8f17c52daf953ca3a78c1a890ecbbc62c9d3babf4e91376a710bc6f09
+SHA512: 1e37793bb43638fcb06e1a868e7f85a8c1a9210101ecf648a0760a2340141c6e684994e2027a55bcf38ae10b2a64bde51e5bad09dbe076dc242055834deca8d0
 Homepage: https://gurimos.cloud
 Description: Gurim Emojis — painel de emojis que insere com um clique
  Meta+. abre o painel; um clique põe o emoji direto onde você está digitando, em qualquer app
@@ -366,16 +366,16 @@ Architecture: all
 Version: 1.1.1
 Priority: optional
 Section: graphics
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 164
 Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, python3-pil
 Recommends: libimage-exiftool-perl, gvfs-backends, webp-pixbuf-loader, heif-gdk-pixbuf, glycin-loaders
 Filename: pool/main/g/gurim-fotos/gurim-fotos_1.1.1_all.deb
-Size: 34144
-MD5sum: 48d8289fffb37625d866a567b5a1df21
-SHA1: ac54638bffe7c2e43dbcfe34d61d26f6a3c62fb2
-SHA256: aa5ef6cb306e572fd453895446f9c50274a01bf3df6549bd8ad476525b149a23
-SHA512: 748ae0ea942824fa571b345b361ecb276c29f18f4aa4d050ba6b18517eaddb67f9ea9a26fff239d62696a9559705c00fe555eeb2ebf4906a60715b3efc8c1622
+Size: 34148
+MD5sum: 9e8a7b07074b69fd34f8d415df101e5e
+SHA1: 9cc3059e9b07639e0c950710d7e12d6b8128e9c6
+SHA256: 0b923cb5518c2e3a92c583f2e6157542dd3412ed197406e2b273197cb8f7a469
+SHA512: d17cca507729e69006d98388f5b05808426f51198e739d02df6fd80ae0b4dd9ccbb415ef9830df08bc2b8759497c45565109f79b20a6eb027222682a061c0654
 Homepage: https://gurimos.cloud
 Description: Gurim Fotos — visualizador e editor de imagens
  Abre a foto e anda pela pasta (setas, faixa de miniaturas, grade da pasta), zoom com a roda ou pinça,
@@ -390,16 +390,16 @@ Architecture: all
 Version: 1.1.2
 Priority: optional
 Section: graphics
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 168
 Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, python3-pil
 Recommends: libimage-exiftool-perl, gvfs-backends, webp-pixbuf-loader, heif-gdk-pixbuf, glycin-loaders
 Filename: pool/main/g/gurim-fotos/gurim-fotos_1.1.2_all.deb
-Size: 35272
-MD5sum: be7b234ab8554847c3287eb4713f29ea
-SHA1: 679279540eccc8cd1589ad3cc120124e3cd7495c
-SHA256: 74c4605605b3ece449ee77c626a154d4290b69e166630591aa73509ec4de3680
-SHA512: 770d105bf53e954cb019626ae6f39d1ce6d3c4f60ee85094de69f34dd919fa82b488154fb4deb602660da474898bbe07505b1673356d382cc9e520efd5095e5c
+Size: 35308
+MD5sum: f2ba2337da43bbf93e520199584c4066
+SHA1: 9fa9775280298cd5b9190ddd55bb8548a2a9741e
+SHA256: a286e1e9bbc67380645f84da8da51dbf3496926540e4290a8a50b744994017ba
+SHA512: 1e171a9f0bbd8bfdee953209a6b552486b53b1d2dba94d356cb8468af89d76e567773091309741f92d43e9db4304c8f62a80313c688d9ff26a5b89f4de71e98d
 Homepage: https://gurimos.cloud
 Description: Gurim Fotos — visualizador e editor de imagens
  Abre a foto e anda pela pasta (setas, faixa de miniaturas, grade da pasta), zoom com a roda ou pinça,
@@ -453,15 +453,15 @@ Architecture: all
 Version: 1.0.0
 Priority: optional
 Section: text
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 3876
 Enhances: gurim-leitor
 Filename: pool/main/g/gurim-leitor-biblia/gurim-leitor-biblia_1.0.0_all.deb
-Size: 948112
-MD5sum: 599b9c8011af5c2c189e5d03425c01c3
-SHA1: 04c88653edf1d00ff64e3eb98d2076e62420d522
-SHA256: fb2243c9b287e47c2aaf3438354c65a6607696734b95d54b6a80c93f146d25b4
-SHA512: ae9fd5f74fef067a92cc5170a40b8d460bc389900998dbc5ff77d44cd32b86379f6658f6dab8fbc04f2572b856e63d9f93b10504738f3d2a2fb33a06090b7559
+Size: 948072
+MD5sum: b4c342dffba62838a232b95f62a58945
+SHA1: 16f141aea9b5d585a54295ca397a8581fcaa1730
+SHA256: 7de9f902b44ee57c7029c7513afea25bcf48ec1c99b95096a0242e3ec6e6c508
+SHA512: 8f793f533723c34d209ad45cbf6aeffea06bc593006aa30ccbfbc4a24ca0f9fa97e0e48375ec11feb7887107cbb903afab174b3b1abf2c1b58b095af3e69736b
 Homepage: https://gurimos.cloud
 Description: Bíblia em português para o Gurim Leitor
  Bíblia Livre: Copyright © 2018 Diego Santos, Mario Sérgio e Marco Teles (sites.google.com/site/biblialivre). Licença Creative Commons Atribuição 3.0 Brasil (CC BY 3.0 BR): reprodução permitida desde que mencionados fonte e autores. Texto USFM do eBible.org.
@@ -471,17 +471,17 @@ Architecture: all
 Version: 1.0.0
 Priority: optional
 Section: text
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 1636
 Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-webkit2-4.1, gir1.2-gstreamer-1.0, gstreamer1.0-plugins-base
 Recommends: gurim-leitor-biblia
 Replaces: xepub
 Filename: pool/main/g/gurim-leitor/gurim-leitor_1.0.0_all.deb
 Size: 1532472
-MD5sum: 02ef8835eee7e4d638ee492725496322
-SHA1: 1c1ec9ab5d04c3ace2156fb378c652ddd893359a
-SHA256: 6835ab5a4456f4e4acf94c73aab65285187274796bc5aacf4f731e0224458663
-SHA512: 7794b512c642423af284e94e8584b4c4e0dfbcc198c92e10bf6d3c19da41f2d94c10037392be1b46cbe93834892a0c3ecffd18aa580fb6f62faef1db90cb2172
+MD5sum: 970ae4dfd0a585de9e13805268a38888
+SHA1: 5638b1f7117835a1f5834d83b297314f54498103
+SHA256: ad25fd78823311468daece4b2442186519628d3dc184adc5aa4b28d84964848c
+SHA512: 1c4eeff75a51a89e8aeba369d935183955977fb2e1f708442992eec1715821ff143e75c8e0120a4d2bec565f05e28f9bcc37f396e24ceb51b5b882aa222f54b3
 Homepage: https://gurimos.cloud
 Description: Gurim Leitor — livros e a Bíblia
  Lê EPUB, FB2, TXT e quadrinhos CBZ com estante de capas, onde parou em cada livro, sumário, busca,
@@ -493,17 +493,17 @@ Architecture: all
 Version: 1.0.0
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 192
 Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-pango-1.0, python3-psutil, systemd
 Recommends: pulseaudio-utils, lm-sensors, fonts-jetbrains-mono
 Suggests: plasma-systemmonitor
 Filename: pool/main/g/gurim-monitor/gurim-monitor_1.0.0_all.deb
-Size: 43352
-MD5sum: 475b6a7b83ce4d1f29f398610533c2da
-SHA1: 2b4dc097e9a16576f062249c85450da403938da6
-SHA256: 09d396aed83eed8f1df261a96cc5aec0076f7f955dd2984109da6d23ab1461d8
-SHA512: 37c70b53fde6533b8953b7cc284d8803f18fb03124e20de43dc7004d7d1196bad558b7b5d9c69946f784b735b96156e6d82d7ff11bb948abffc605fa8af0fad5
+Size: 43388
+MD5sum: 34e5ccb0909be8fac3c6f4abd6106476
+SHA1: 861439b967bf33ee7c2fd864718fd121cdc46314
+SHA256: edeca20a3493a6dfeefcfd79da84407e2a1eeead64a8037c9668c9eed0593d5e
+SHA512: e243041a9fa70d315ad322b63dd149a9d886a736931b33536912b5631c43813702bde88cf95b36f5ae0006502674f1d82b04bce7d4a2727d1cc660960cd63502
 Homepage: https://gurimos.cloud
 Description: Gurim Monitor — monitor do sistema e otimizador de memória do Gurim OS
  Visão geral do processador (por núcleo), memória e swap, discos, rede, placa de vídeo
@@ -521,17 +521,17 @@ Architecture: all
 Version: 1.0.0
 Priority: optional
 Section: graphics
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 184
 Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-poppler-0.18, gir1.2-pango-1.0, python3-pikepdf, python3-pil, ghostscript
 Recommends: tesseract-ocr, tesseract-ocr-por, tesseract-ocr-eng, fonts-jetbrains-mono
 Suggests: ocrmypdf
 Filename: pool/main/g/gurim-pdf/gurim-pdf_1.0.0_all.deb
-Size: 43176
-MD5sum: 6c2445abd86a3f3dfe75d1f2a27f0955
-SHA1: d0ceda73c71ea061c91c131fa46f6bd5af083892
-SHA256: a97b574136e74199cc5cdf59386e1238d914837a3bc892ccb3601e02827a9572
-SHA512: f307f017649bcbd718dece42877aaa4a8585d5e91ca6fb2c7786ad8071c10db846d8da0d51546a4c0a08db4a9dceb71afb2b13f50e5ab1a92f615be0ae931b31
+Size: 43192
+MD5sum: f639026989d53a4153e78cd192699aec
+SHA1: 0a340ede725c16bfbb6b99a91e1d8e2fb196bb16
+SHA256: aab8ce0f0ef905cd5ffd6e2a8beada6f2a09f2906adeb151c3f5d79288cca3c0
+SHA512: 49176526adc68a087978b6914b39b5d5bfdc1d2cc60da7f73c6175dc756e912deb1e3109c51acadc86982ccb47148d3cf07ea4d24d69da68b9cf9d7bb2f17cf0
 Homepage: https://gurimos.cloud
 Description: Gurim PDF — leitor e editor de PDF do Gurim OS
  Leitor e editor de PDF do Gurim OS, no lugar do Okular: abas, miniaturas, sumário, busca,
@@ -545,16 +545,16 @@ Architecture: all
 Version: 1.0.0
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 76
 Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-pango-1.0, udisks2, xz-utils
 Recommends: zstd, exfatprogs, dosfstools, ntfs-3g, e2fsprogs
 Filename: pool/main/g/gurim-pendrive/gurim-pendrive_1.0.0_all.deb
-Size: 17484
-MD5sum: 35866a2b3e365af1b5b4966f3d5521e1
-SHA1: 2dce6104daf9eec1b35678f1287fbb17fb48c1be
-SHA256: 1f33f1f627f310ddfbbb2ec416ecb3d4545d23857ef1db3d87b379c26411704a
-SHA512: 83276edea7eec12dda80a419a10b96a88b0bd243ee313f8b139ff8511606e2a1d526a09b8e2e5ec6e9ca42a8f31af9785ff572d3586182265cd618dc7a15ad10
+Size: 17504
+MD5sum: 06e6f850ecb9561f5c708e44ab055b6f
+SHA1: fb97c6b653a42024429085a1de8b4a2c5bd0afaf
+SHA256: 9ca5935dba7d982d94bd149e72bcdf53e1227a3a03f5b180f100d37968743a2f
+SHA512: 9efa0a123c251bd0f5285f0e8e46552e0bf50db07f4d997e5ffb050eddd60a9bfc0ede220f0a8cded50729cecb8c81d93a49a563997cf963c7993356c53a5729
 Homepage: https://gurimos.cloud
 Description: Gurim Pendrive — grava imagens e formata pendrives
  Grava ISO e IMG (também compactadas em .xz, .gz, .bz2 e .zst) em pendrives e cartões de memória,
@@ -568,16 +568,16 @@ Architecture: all
 Version: 1.1.0
 Priority: optional
 Section: sound
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 136
 Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-gtk3, gstreamer1.0-gl, gstreamer1.0-plugins-good
 Recommends: gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav
 Filename: pool/main/g/gurim-player/gurim-player_1.1.0_all.deb
-Size: 32312
-MD5sum: f3aa1074755e1eb8f484b7b162bf05fc
-SHA1: b31012c0700e2ad9dc60d9f9f82c75fdb7ba0dea
-SHA256: 0a02ead58967fe524d8ea455cbc80d1468f17bed8014fd65fe6c6cdf16a39601
-SHA512: c306dcd759fd92b1eced8975c2562d674021e1731eaceafe5bd543f5a1669bd859d205ed226571dc74e74d2299a20f509755f6a31002d6690c3dfcf49084c024
+Size: 32316
+MD5sum: 6ccf2eae4d14c75b9f57aaff8590853a
+SHA1: acd8c56d0b1a02d28b6d3b97451265242b9995fd
+SHA256: 61fe506a6a459d5fa0b65c074800993a268986da0110fa38f867103725a7a89a
+SHA512: 8efd857e12a45e1f9671c178302881c6589700bb1245334a476042e1f7301e85a6857ebe6bf3c33ce4b25123769c2db70c0b07c5061b240a704e124a0cb6b527
 Homepage: https://gurimos.cloud
 Description: Gurim Player — músicas, vídeos e rádios do Gurim OS
  Player de música e de vídeo do Gurim OS: biblioteca, playlists, rádios, letras sincronizadas,
@@ -589,16 +589,16 @@ Architecture: all
 Version: 1.1.1
 Priority: optional
 Section: sound
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 140
 Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-gtk3, gstreamer1.0-gl, gstreamer1.0-plugins-good
 Recommends: gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav
 Filename: pool/main/g/gurim-player/gurim-player_1.1.1_all.deb
-Size: 32908
-MD5sum: c2c35d63f56ef973b7df62e3baf67697
-SHA1: b567c16eca424ad63ce4338917f978ad82c51ee1
-SHA256: c87615755efab7fe474d44e8a19139bc0634e12f138091f0bdb8c689b5ad7cd5
-SHA512: bf36cb3e424b529384ff6b27fb217e2bff2a286ec3c841197875308cdabf1c6809364c8a3be7d4986b0027898c6263025d434380d6bde0a81a3165349dc9c551
+Size: 32928
+MD5sum: ba96469a30778752a12dcdb05da99bc4
+SHA1: 4f9bc0432c11e4da3f49ed8801247488f98ce252
+SHA256: 486d6d655f521b9a1fb2687a4c54d40e2f0437f2d864e79e8e4ad8e895527e7a
+SHA512: b355e96154eb0356940446415a69ce2964ecf7f0fe962010665dba739328ab7acbc8e44aa5d3efd21bf1f26580a5a796171cb942ee514bdce0ecbf69376e18b3
 Homepage: https://gurimos.cloud
 Description: Gurim Player — músicas, vídeos e rádios do Gurim OS
  Player de música e de vídeo do Gurim OS: biblioteca, playlists, rádios, letras sincronizadas,
@@ -610,14 +610,14 @@ Architecture: amd64
 Version: 0.3.2-1
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 89664
 Filename: pool/main/g/gurim-recovery-imagem-0/gurim-recovery-imagem-0_0.3.2-1_amd64.deb
-Size: 82046784
-MD5sum: 28d16fbc2378bd90400e82f0528dcd15
-SHA1: 0a3922d4fecb4dc9c3a44c000afdd697864302bd
-SHA256: 4ed82da6b394cfb057a04082577ec4cac28e079acda48e1da7107b4eae2d9b42
-SHA512: d6546807dcafd3cd706be78b82ce084f06fc965be681e7e039e56ec2f5189f93bce9bd7ed4b54261e0d9f588d69993b593bf9ebffe91426474873e5e99f55f74
+Size: 78951652
+MD5sum: ab9ef8271d4addbf6f1b3e86b1e72a34
+SHA1: 5a0ff84a183e91fb974e3a52d69580473183a06b
+SHA256: 703116e2f388d8ea269604c140841f0777d1fae6464df8b05a4881b04e552527
+SHA512: badf957ef8ce2d5fb59d4ce58127a99cca4b8b5136d1c95deab0790b92064f02c658b7c4d9f85a06af3837c6f412bd1a969712af2750e87524b409615776ee16
 Description: Gurim Recovery - parte 1 de 3 da imagem de recuperação
  O Gurim Recovery monta e verifica a imagem durante a instalação.
 
@@ -626,14 +626,14 @@ Architecture: amd64
 Version: 0.3.3-1
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 80124
 Filename: pool/main/g/gurim-recovery-imagem-0/gurim-recovery-imagem-0_0.3.3-1_amd64.deb
-Size: 81376780
-MD5sum: 55075a2bb63e7d5f4cb40ac586b3fc28
-SHA1: d4402346b83d9587ba803cd3ac72af7489ba3a7f
-SHA256: c85c8ac7bfe975f732dae77dae64bac2979b939da032b1b0c98b9d65090ce907
-SHA512: bf6356d8f1e4558dbb14c712c6f7870cdd11982725baed3686180d261b34113d4a904796dec8949a2c491d99a8c1f84337c2ad69ea1adb485c9a53de66914038
+Size: 80320584
+MD5sum: 44d433b11e33e2b9c178bf993c888047
+SHA1: fba3db940b6f5cebded8811005da9eb08566db60
+SHA256: bef1b8f18357650814e778f1812e99c8eaf7ff3cf3896ff0c5902045b87f2a80
+SHA512: b8c145e7096d0be0fd779d1d0ca479ae6be404ac8c6b9c8b6fd5576270c9b9da252c25ed0ed88b8ea4503c9430e358d6651c6ca67fa138b6fc13952d84489ca7
 Description: Gurim Recovery - parte 1 de 5 da imagem de recuperação
  O Gurim Recovery monta e verifica a imagem durante a instalação.
 
@@ -642,14 +642,14 @@ Architecture: amd64
 Version: 0.3.2-1
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 89664
 Filename: pool/main/g/gurim-recovery-imagem-1/gurim-recovery-imagem-1_0.3.2-1_amd64.deb
-Size: 91653770
-MD5sum: 28668a56565a20cdce36ad5bc01e4cfc
-SHA1: 951daa3a1b92dc3dadedb28ab49b3753f00d707d
-SHA256: 79765dbb8f566144b60bc9857252355166107220fd73fddef3e87b734f87f3fa
-SHA512: 8942104d6656627e29f60938eeb5e1a3863b653a605cb42f2d02127746aba5f111c52f3f43ef87eb2c725c2006861d9d585ca8f121d7a0c995c7fe926c5df840
+Size: 91143144
+MD5sum: 23c4bdd305ad4f8144c11971f96ae85d
+SHA1: c9b531633180df2cbc5c6d9dfd6c3b6372cdbece
+SHA256: c259d056f8b377512631aa7ce5b0abb416074349cdbde5b549e7f632c4774038
+SHA512: 22f648764bc4445ee35d8b03956ce22c2a868238c3c08131f1adbbe4282d89b0a777b44d11717fe5aac4309b3a8f0672f3cd49a2c3c6c61e716a591f6851e942
 Description: Gurim Recovery - parte 2 de 3 da imagem de recuperação
  O Gurim Recovery monta e verifica a imagem durante a instalação.
 
@@ -658,14 +658,14 @@ Architecture: amd64
 Version: 0.3.3-1
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 80124
 Filename: pool/main/g/gurim-recovery-imagem-1/gurim-recovery-imagem-1_0.3.3-1_amd64.deb
-Size: 74703512
-MD5sum: a57b5da07e11f3cf863bf4a146079120
-SHA1: 2de53dd97e4ec806cd53814df5c0035272a1536e
-SHA256: 9aca8a0d6985a74962c89f5750b7b164acec228de5b2a4cf13bb68a9065b4b55
-SHA512: 08391d0de9318adaada88f1010a886f5ec3b9989332607271e8170f369cfb2996ed028dc8d1fabd69b120dac92d266e61e6c33a2f1bcf09591904c64b91b2e8f
+Size: 72522776
+MD5sum: f459380b2246096b4b5aa452272d46c0
+SHA1: cbf6e4131941d7504abf46d1f2a0222823f33fd7
+SHA256: d5971332ba60c1c7a459629f8f9dd190f1034ba327ebda77bf31ff630fe02bf3
+SHA512: 01ce98afa7d64c4c51b736db6031b9f5cdf8c3be738789fcd6fb4f9411bb9120d88d9835806ca1f067674d49e2794600df1c359678091d24511784162b77966b
 Description: Gurim Recovery - parte 2 de 5 da imagem de recuperação
  O Gurim Recovery monta e verifica a imagem durante a instalação.
 
@@ -674,14 +674,14 @@ Architecture: amd64
 Version: 0.3.2-1
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 89664
 Filename: pool/main/g/gurim-recovery-imagem-2/gurim-recovery-imagem-2_0.3.2-1_amd64.deb
-Size: 91672938
-MD5sum: b30d5e6042ba1cf24fb1c49379ad10fd
-SHA1: ade92442fee855eee03e19c0b9b5183aea3a3d69
-SHA256: 420a5ca67245e2fd377fa5590a62581d08b7eaa8ad6e280a4f7e99331d3e0d2e
-SHA512: 3e897df76d0c45e0d3a61bfb92b32c38a4a5fa55facb3b5b0f75a4ee1121bdcfb7d4c48028a3e472c4499265040202a7dab8995d8b81bbc36712875b42b00d8e
+Size: 91186628
+MD5sum: 5f5669571df0344d39d029ec9396b4f8
+SHA1: b6c1cf0ae0f145a9b544314ddd57188e6f7688fa
+SHA256: 3530a9ec7601f7ce1c309f6d847931bd89de90e34ca90e5232d3d9d8039ffc5d
+SHA512: f4cb124da847f6a79c6437fcd0ab57873c4c4b22322eb790e1712956497eb83e0fd074aad4cd82c43ac9af367dbef236bfa91c06b3c9dd8cd478781486865ebc
 Description: Gurim Recovery - parte 3 de 3 da imagem de recuperação
  O Gurim Recovery monta e verifica a imagem durante a instalação.
 
@@ -690,14 +690,14 @@ Architecture: amd64
 Version: 0.3.3-1
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 80124
 Filename: pool/main/g/gurim-recovery-imagem-2/gurim-recovery-imagem-2_0.3.3-1_amd64.deb
-Size: 80712922
-MD5sum: e7f486cfe4c16edf412dd644b48df5e1
-SHA1: 2eaa3f135a4b1eef90bb21f1ec17cb21969c40c9
-SHA256: 9bf060b72497d760f66057052beff6fabac5b0e7f6207a1fa6b7a7f899962809
-SHA512: b5641f210c7ddaf314930629fa55fd14f1603bc8f8c1472f12c9cf1ad2f8b2d56b4bb65d356924cd84609c0d9a9286d08464930001fa730c899461254f0b5d73
+Size: 80323552
+MD5sum: 596697ca6d5bd46a33b9720c6deaa999
+SHA1: a43e0669c8df2f92890e50e747ca5d78abeffa4d
+SHA256: 7bfd13801ef4a7d094a6ba799e244862b16afb354437a8e3437a1746d4106963
+SHA512: b83ff194728e94767e9a03dc15734ca137b8cb059fe5e95559ab4f588b3de7efa22890e5fe2b4cd7281a4eab2a2844e958f877108d111397a880c412a87c0c7b
 Description: Gurim Recovery - parte 3 de 5 da imagem de recuperação
  O Gurim Recovery monta e verifica a imagem durante a instalação.
 
@@ -706,14 +706,14 @@ Architecture: amd64
 Version: 0.3.3-1
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 80124
 Filename: pool/main/g/gurim-recovery-imagem-3/gurim-recovery-imagem-3_0.3.3-1_amd64.deb
-Size: 82006140
-MD5sum: 12359b07b15aba562242acea4cf7753b
-SHA1: 8cdaaabbf78f7edf53f01136cc6e48ce2e146336
-SHA256: b1cddb70780de14b70a2039d4ceb4f63bb8daaaa048bba4d93a973bcf99bb265
-SHA512: 913ed8e656b5d439af65b9cae826ef38f51a6b5b8f76c32bd95a88d3505d173271df77557aa130df2f72de0a7855e35c6203d256a13d641f90f6c630ff978d5f
+Size: 81653688
+MD5sum: d76bf78915d01164197f183d3eab9d90
+SHA1: d3346dcb2d92a7b34932ece9fbe34b9072125361
+SHA256: ce22ef649038d2a159920fff302231ee0fec89f649a588a1852bf4a2771ce80c
+SHA512: dd43382be2aa6904473e6199590038ba4dd474181d24c9cd2de28246e35783adb71f3a406ec4ea77c13a62c7a1360d49b89405e9dc367182751122e94251e9ec
 Description: Gurim Recovery - parte 4 de 5 da imagem de recuperação
  O Gurim Recovery monta e verifica a imagem durante a instalação.
 
@@ -722,14 +722,14 @@ Architecture: amd64
 Version: 0.3.3-1
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 80124
 Filename: pool/main/g/gurim-recovery-imagem-4/gurim-recovery-imagem-4_0.3.3-1_amd64.deb
-Size: 81917108
-MD5sum: 1e2c725bc88687c90b29d195aecc6292
-SHA1: db2d76109912e420a2ff72eaf85b6df6ecb7d267
-SHA256: beedd8845bc78ed45a8604dbe693232922cf9b70145387cc0e52d49244314054
-SHA512: 0dbf93554ebb103f8664b2d71849c26f00e7f27b19ff1a93ac44f2073db0f30318721270afc13dfdc5d98569a985e994ffc78c96e070d8d45b372906e80c57d8
+Size: 81412608
+MD5sum: 75f0007a17fb20cf3b1ac1a525f68291
+SHA1: 31df627a8a18bf9fbc57a27efc5c5cfb323ddf3b
+SHA256: df53e0abafe8da97b0c9f24678f65cd2c6329ff3fb8c92bcef5682322b409bc5
+SHA512: ae8c006e821c6d373ade4bce8e5c4308c6e070b158879b58d630c2a7ba329bf4cd47fd24b88caf0a7b7b718bb2a93ab95e351674a7be8c6cf643f4e02d852bdf
 Description: Gurim Recovery - parte 5 de 5 da imagem de recuperação
  O Gurim Recovery monta e verifica a imagem durante a instalação.
 
@@ -738,17 +738,17 @@ Architecture: all
 Version: 0.3.0
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 176
 Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-pango-1.0, pkexec | policykit-1, util-linux, mtools, dosfstools, gdisk, efibootmgr
 Recommends: btrfs-progs, gpgv, gir1.2-vte-2.91, network-manager, curl, gurim-update (>= 1.3.0)
 Replaces: gurim-recovery (<< 0.3.0)
 Filename: pool/main/g/gurim-recovery/gurim-recovery_0.3.0_all.deb
-Size: 39000
-MD5sum: 57636221a02f9cc6553435d7b6e05cf0
-SHA1: 1feee765f203f62f965ad21e8f2d2dd4ff1e397b
-SHA256: 633fd9604b88825211e76c96fe878a031e27a3636f0e3d8a29f706e7850239ca
-SHA512: f313957fbd3c93eaab834ccbab42aa044845c74c89dfc74cdc71f5fa0d052b531ed4e8c65ef02dbf6cd8c72efe05cab838d384af152e52373c00fbcd20c55666
+Size: 39020
+MD5sum: 60dc118d0e0323d0eab3e2517bdf884a
+SHA1: 64b802311c6908b212a15d08ed5c266d178eb85f
+SHA256: 4b93e9282a86161445eb32f4c2c23d0ba54a11d0770b35de9830db8ad9bd9017
+SHA512: 8989de3e71d5c401080963c00079668455eecbac20a253c07be6ab35fc30bf1d8d60f10a364c4b8cdaab2199d3414b3b46977490cf26cf915d067dc28cda9c77
 Homepage: https://gurimos.cloud
 Description: Gurim Recovery — recuperação do boot do Gurim OS
  Partição de recuperação com espelho do boot (partição EFI, GRUB, kernel, tabela de
@@ -762,17 +762,17 @@ Architecture: all
 Version: 0.3.1
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 192
 Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-pango-1.0, pkexec | policykit-1, util-linux, mtools, dosfstools, gdisk, efibootmgr
 Recommends: btrfs-progs, gpgv, gir1.2-vte-2.91, network-manager, curl, gurim-update (>= 1.3.0)
 Replaces: gurim-recovery (<< 0.3.0)
 Filename: pool/main/g/gurim-recovery/gurim-recovery_0.3.1_all.deb
-Size: 42512
-MD5sum: 75b51b5f5bcdc8e3d59e8840b762320f
-SHA1: b04614b330e536ceaa9c57eeae46559f471ffbde
-SHA256: dd7c62058f87bdf2813400adeae17c4572ccff81e8f658b6032ce4a1654e4739
-SHA512: 7221be4e3059c52e4eaf8f90996ff2435e574d303fcc131958375c06817d21888fcc99e50bd61046745ba84bd61e6b064a1a0f185d9e8ced351e6d21e7f1b561
+Size: 42532
+MD5sum: b9d4fdf8e58b5dd2c2ee26191237a1bd
+SHA1: ef88516eca8bc5637b5acf008750817309b5f733
+SHA256: 4acb339b3781fe43320c80c7ce7e93b0fc2271fe8c2a0f681ca1f769488085ae
+SHA512: cd3509ea50afffa9e20d0629c507894d081e6dc94521bd878475e44ea81829e0a3a5a0a6304dd747e1e18d0402eb249403cdad58aa492a26b90e5f0640e129d7
 Homepage: https://gurimos.cloud
 Description: Gurim Recovery — recuperação do boot do Gurim OS
  Partição de recuperação com espelho do boot (partição EFI, GRUB, kernel, tabela de
@@ -786,17 +786,17 @@ Architecture: amd64
 Version: 0.3.2-1
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 343892
 Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-pango-1.0, pkexec | policykit-1, util-linux, mtools, dosfstools, gdisk, efibootmgr, shim-signed, grub-efi-amd64-signed, gurim-recovery-imagem-0 (= 0.3.2-1), gurim-recovery-imagem-1 (= 0.3.2-1), gurim-recovery-imagem-2 (= 0.3.2-1)
 Recommends: btrfs-progs, gpgv, gir1.2-vte-2.91, network-manager, curl, gurim-update (>= 1.3.0)
 Replaces: gurim-recovery (<< 0.3.0)
 Filename: pool/main/g/gurim-recovery/gurim-recovery_0.3.2-1_amd64.deb
-Size: 75825788
-MD5sum: 5092a6ec3b4f7581f9cd3969dd01b330
-SHA1: b165d1e82ad8648caa1af7c29ad3bc68b1ce1084
-SHA256: b3e7e0738e112bc66fcf79a0cd8041cd9100842a14d80fe2580588d9da6d5703
-SHA512: c37a2727a08d304a939de3da17bc7ae763ab3e6b83a284435674af8d1297091a0de255b5d2411d805f8068b04167e15490ec013b3c428654cf059e7503385f12
+Size: 75235540
+MD5sum: 2f1c336d5ecc845bd56407864dc0fc64
+SHA1: c9f8e81584aad95d209af859ee78790a79c34121
+SHA256: e53aa81278be856ccf4026f2b6b6c4e70299e146f43d32f480511de9f5b819e1
+SHA512: f537c60e69abb3009db5cd20046215988b363cae6d8eabb584f9cda45b1ac53ad671eb122cf43e343fd7c32ac79e043ee5387ab8b740f796e2d371ef301f6cfd
 Homepage: https://gurimos.cloud
 Description: Gurim Recovery — recuperação do boot do Gurim OS
  Partição de recuperação com espelho do boot (partição EFI, GRUB, kernel, tabela de
@@ -810,17 +810,17 @@ Architecture: amd64
 Version: 0.3.3-1
 Priority: optional
 Section: admin
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 475528
 Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-pango-1.0, pkexec | policykit-1, util-linux, mtools, dosfstools, gdisk, efibootmgr, shim-signed, grub-efi-amd64-signed, gurim-recovery-imagem-0 (= 0.3.3-1), gurim-recovery-imagem-1 (= 0.3.3-1), gurim-recovery-imagem-2 (= 0.3.3-1), gurim-recovery-imagem-3 (= 0.3.3-1), gurim-recovery-imagem-4 (= 0.3.3-1)
 Recommends: btrfs-progs, gpgv, gir1.2-vte-2.91, network-manager, curl, gurim-update (>= 1.3.0)
 Replaces: gurim-recovery (<< 0.3.0)
 Filename: pool/main/g/gurim-recovery/gurim-recovery_0.3.3-1_amd64.deb
-Size: 75827812
-MD5sum: c34263acd6fc2fd32ae97d1164452182
-SHA1: 4960d98c252751ede68ef54bcb80f114883d64b1
-SHA256: d3fa9f5c412ef10e63625bd2fb6cab4c758a84a52ceca99e287c502602a48e49
-SHA512: 406be47d9e8fdc3e83a75c1214272042702ba5c48e7d49de51ba6ede54c904069f49ce26e262eca0127d83fc7b6b08bc6368f914b5fa1acea0383d19c2a61b30
+Size: 75239156
+MD5sum: f278fa053504b1c88d353b8cc18157ae
+SHA1: aa4ebdb98b7d5c88a87bfc6ec97909dfdbeefb81
+SHA256: 61145837f2c595792cbcfff7541af5b7d941c1af3775f923a6c899cc5d45e96c
+SHA512: 1accb0dc09dbd180b16d8deb0c6f7afbbdd90a1a3abb14082994158d1bbbcc931d3fc5b8c0b6d023312a7d406466ffeec7c469d118436b4766810b9a7866d034
 Homepage: https://gurimos.cloud
 Description: Gurim Recovery — recuperação do boot do Gurim OS
  Partição de recuperação com espelho do boot (partição EFI, GRUB, kernel, tabela de
@@ -834,16 +834,16 @@ Architecture: all
 Version: 1.0.0
 Priority: optional
 Section: net
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 56
 Depends: python3, python3-gi, gir1.2-gtk-3.0, openssl, systemd
 Recommends: libnotify-bin
 Filename: pool/main/g/gurim-smart/gurim-smart_1.0.0_all.deb
-Size: 12592
-MD5sum: 3c1b02e0c25d19497b744cf5d0939931
-SHA1: f808118be206e520e6dd091f70625114df4278cb
-SHA256: f5bdbb62926366d518eb004175c101b5a229623ace1bea32806b0394315cab52
-SHA512: c9c0dc8d2c123c82f90ba7120ecdc3383eb6b07676c607fe7768463c3442bb1a828468156fab7a75ab73dbc66500d76a13ac657c5e34889317bfac86874838a3
+Size: 12604
+MD5sum: d22ffa85b72fb640fa026576e223f551
+SHA1: 55b66a2df3a9b931a4db704db6f3b178a04afe46
+SHA256: dd3cfaedcb9a061296307a88a15d017fb9382a9112faf2fd503efe77bc858642
+SHA512: c1d272561dc3d58b59521cd57371e721d56d61fb91c666d08ef522fed77ffd4ad9f79d4a38759bf898c9dd5627e2a400ae0680ff0a5269a302a84b4b2bb4f55e
 Homepage: https://gurimos.cloud
 Description: Gurim Smart — o celular Android e o computador pela rede local
  Lado do PC do app Gurim Smart: pareamento por código, troca de arquivos nos dois sentidos
@@ -856,16 +856,16 @@ Architecture: all
 Version: 1.3.1
 Priority: optional
 Section: net
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 240
 Depends: python3, python3-gi, gir1.2-gtk-3.0, openssl, systemd, python3-cairo, python3-cups, cups, cups-client, sane-utils, system-config-printer, skanpage, qdbus-qt6, kscreen, pulseaudio-utils, polkitd, pkexec, plasma-pa
 Recommends: libnotify-bin, ipp-usb, sane-airscan, wl-clipboard
 Filename: pool/main/g/gurim-smart/gurim-smart_1.3.1_all.deb
-Size: 36464
-MD5sum: 5f2ba4e87453860424cb61f7b08ff685
-SHA1: b966bc6c08d48df268aa925cbad039338e2ae7c8
-SHA256: 3718a215486b64f8febf2ad498c49f222f0ea0b8d481ec30f75c0c217a0824a6
-SHA512: d8521ea4b22a72aa16d059f75654c28df66db7632ab961b02eac460cd80f1626f544ba03d660baa1723b6915f910ddb247f464613c19716dac6a48bf49a8af9d
+Size: 36496
+MD5sum: 0d1aa9efc9fa51861bc9a77eb3e71ed8
+SHA1: 7c276325bc9337b33bc6cdecf7ce980689dfea27
+SHA256: bcec92df9a9c3722a27c43c062a9ab2de0c8dec17e766c6d80e3daa22251f78f
+SHA512: 8d0bfe8de597be1aedd0c50caf1db7a1b3a23cd304d7d0ff3bc1201d6ef3e2cf016d0517a19fe40416f6b42f0be73daa9ffe5501b44eda3546262e7eb7dca78d
 Homepage: https://gurimos.cloud
 Description: Gurim Smart — celular, telas, áudio, impressão e drivers
  Lado do PC do app Gurim Smart: pareamento por código, troca de arquivos nos dois sentidos
@@ -878,16 +878,16 @@ Architecture: all
 Version: 1.4.1
 Priority: optional
 Section: net
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 184
 Depends: python3, python3-gi, gir1.2-gtk-3.0, openssl, systemd, python3-cairo, python3-cups, cups, cups-client, sane-utils, system-config-printer, skanpage, qdbus-qt6, kscreen, pulseaudio-utils, polkitd, pkexec, plasma-pa
 Recommends: libnotify-bin, ipp-usb, sane-airscan, wl-clipboard
 Filename: pool/main/g/gurim-smart/gurim-smart_1.4.1_all.deb
-Size: 41540
-MD5sum: 86a0384ca4a303ed055b3d13faf98fc7
-SHA1: 3f54e48ca2508901b7d69ad9d41a84e37ed4766f
-SHA256: eef47100fdd8d2078c422f401dcfa20671d71322807b4afcba42e237fd3c9b00
-SHA512: 9787d5bb2e1d830925ccb04c3870330320aa3d43dfb3b44fc8243311cb831570bc1a07ea475cb9b5a155053f6247d8e61f2e9e22ddec43fb5ef0f1dfbaa19689
+Size: 41568
+MD5sum: fca4d02e33d86d955f6c0051f64d7a7e
+SHA1: 9b61de93c643acb6ad67060a31e85da110fd5ec3
+SHA256: 1ebb250993b55dfb92d2810aeb288312893690e8abf4b9e2c6e7e1a4bfc2dd7b
+SHA512: 34f526e358f8423e080044bdeb255bcbd15491f9b06659c6d7c176d12f1afa3175011af726791848f84db659f9fa39ce8d14b5393dd03dd8dd48c97fe6333560
 Homepage: https://gurimos.cloud
 Description: Gurim Smart — celular, telas, áudio, impressão e drivers
  Lado do PC do app Gurim Smart: pareamento por código, troca de arquivos nos dois sentidos
@@ -900,16 +900,16 @@ Architecture: all
 Version: 1.4.2
 Priority: optional
 Section: net
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 184
 Depends: python3, python3-gi, gir1.2-gtk-3.0, openssl, systemd, python3-cairo, python3-cups, cups, cups-client, sane-utils, system-config-printer, skanpage, qdbus-qt6, kscreen, pulseaudio-utils, polkitd, pkexec, plasma-pa
 Recommends: libnotify-bin, ipp-usb, sane-airscan, wl-clipboard
 Filename: pool/main/g/gurim-smart/gurim-smart_1.4.2_all.deb
-Size: 41704
-MD5sum: ec82c81ae98295b2db5b489c037b55be
-SHA1: 95993336fef1b3e035929981cfa2b78223575b77
-SHA256: 95f626842a64c9e8669837b2114c47ee6497ba62e3994b8ffcf4002cc89ccf32
-SHA512: d4ae82c2984fba5d17d8acb3d5db2b754c85c15063889b9317a27d2c59afed545944e9e1daccb4c7d300c05094fbd2e70876fe32c011a6ce682499fbb23cb497
+Size: 41716
+MD5sum: 93d74d2dd095635c787b6e8a4ba4efde
+SHA1: cb565991cf946b6f65e9d459fbdf36f6d59f78a0
+SHA256: f41fb55cc7ea3069617ad356802744a156ec826145b40041f751c48dec141280
+SHA512: b502b7e418b50261ee263b6ea1a3670d1b7fdfd646343a36ecb78e1ba294f177ed4d78d16dfda9517eb3fb1212934a865fcbf193b1776b194c88ce76d9c408d7
 Homepage: https://gurimos.cloud
 Description: Gurim Smart — celular, telas, áudio, impressão e drivers
  Lado do PC do app Gurim Smart: pareamento por código, troca de arquivos nos dois sentidos
@@ -922,16 +922,16 @@ Architecture: all
 Version: 1.4.3
 Priority: optional
 Section: net
-Maintainer: Gurim OS <https://gurimos.cloud>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 184
 Depends: python3, python3-gi, gir1.2-gtk-3.0, openssl, systemd, python3-cairo, python3-cups, cups, cups-client, sane-utils, system-config-printer, skanpage, qdbus-qt6, kscreen, pulseaudio-utils, polkitd, pkexec, plasma-pa
 Recommends: libnotify-bin, ipp-usb, sane-airscan, wl-clipboard
 Filename: pool/main/g/gurim-smart/gurim-smart_1.4.3_all.deb
-Size: 41764
-MD5sum: d4c0c5e17c773e6dbd60b2fe46d6526c
-SHA1: 0e1fdc7fa124e15ed89b95d585ea3eeb19399d95
-SHA256: 36951aef3030e6409de7ca4a583a7fa2ff75b32ac920812a72d29d241b949cb4
-SHA512: 54b6c9b11bd6b0993e92eb52cd0ff0ed135c5a9647ac12e375a6783b4ae8d1c095fde1cf18859aaab62c519747311409700c30b12b4f25a28e6235985d36a851
+Size: 41780
+MD5sum: 464798ec0eb2e79c36fc84044654898b
+SHA1: 0b120ce437fd0b935bd215ecd3d6f58bc6580cd9
+SHA256: 5bf96649a675156e23e3cb45cf985c860eb28c92e7173baf766b5bb90274c5c3
+SHA512: eaff03f40ce57c96fc60e7f06d96285e3c4e9c7caafe95a50bd797ed573be1f1356f90228210877a79ed58f2dad47bfd451747e4c85d2f387519d8443983df24
 Homepage: https://gurimos.cloud
 Description: Gurim Smart — celular, telas, áudio, impressão e drivers
  Lado do PC do app Gurim Smart: pareamento por código, troca de arquivos nos dois sentidos
@@ -1656,16 +1656,16 @@ Architecture: amd64
 Version: 1.0.0-6
 Priority: optional
 Section: misc
-Maintainer: PDV PRO <suporte@pdvpro.local>
+Maintainer: Gurim OS <contato@gurimos.cloud>
 Installed-Size: 80904
 Depends: libc6 (>= 2.17)
 Recommends: cups-client
 Filename: pool/main/p/pdv-pro/pdv-pro_1.0.0-6_amd64.deb
-Size: 33560312
-MD5sum: a845662e8de8838b5b37b7a58031b4e3
-SHA1: 7d05641af42412ae2e25aeef6445beb26cea0bfe
-SHA256: 629bbd9375e5a9b9ffbc3d46e774b0269864965742d4569d3760d822d4f50c68
-SHA512: cece7a9818bad23d9ab83e8920d9eefeed71383841e79b04c6950780dba6d7bcfc37d8319dc36dbb055981d16b6aadfed1d06375df200783d84fd3529a996991
+Size: 33560336
+MD5sum: caca8f5bcd22f52b45b23c162bf3dd0c
+SHA1: 314fab897ebe5d0d4b6909b308fbfb2733936863
+SHA256: 7db370c3a245b3c8b173d5f471978bcadf27e8020c7cba29248ce8015ad861c2
+SHA512: 5a30487c949c61b0f5153d2e5278b05e14a618b8e6a8b623bea817472cff2d34d07228e5324eb2cedf35102928a2a7bd9f6dfe373f3f23375a0e8d501e52e8b7
 Homepage: https://www.deliverylwpe.com.br/pdv-pro
 Description: PDV PRO — Passa Tudo (frente de caixa)
  Sistema de automação comercial: caixa, estoque, financeiro, fiscal e Delivery.
