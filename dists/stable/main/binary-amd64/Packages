@@ -1064,6 +1064,31 @@ Description: Lume Store application catalog
  installed through apt (.rpm converted by alien), and packages can be
  converted between .deb and .rpm.
 
+Package: gurim-store
+Architecture: all
+Version: 0.7.8
+Priority: optional
+Section: utils
+Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
+Depends: python3 (>= 3.10), python3-gi, squashfs-tools, gir1.2-gtk-3.0, gir1.2-flatpak-1.0, pkexec | policykit-1, gir1.2-appstream-1.0, appstream, gir1.2-packagekitglib-1.0, packagekit, flatpak, apt, python3-apt
+Recommends: alien, fakeroot, rpm
+Breaks: lume-store (<< 0.7.2~)
+Replaces: lume-store (<< 0.7.2~)
+Filename: pool/main/g/gurim-store/gurim-store_0.7.8_all.deb
+Size: 59016
+MD5sum: f37d405e78b767b73e6069fde92cc301
+SHA1: 9147166ff270c3e239b6a3f0687526f215909bb2
+SHA256: 8e10418e51d6c7b979a89f4b72aab0412092088813ac1f191d32523b0bb12424
+SHA512: c59886c4a26a8d98f3fa0e241433d4eb72f5e60fd384da221608c55f658e3c332cfd48a4d2c2e630f7dee3d9e5830304c72a70de97761ade95bd215e1b83e64a
+Homepage: https://github.com/eritongrnascimento-svg/lume-store
+Description: Lume Store application catalog
+ Browse, install, remove and update applications from APT (through
+ PackageKit) and Flatpak remotes such as Flathub, with AppStream
+ descriptions, icons and screenshots. AppImage files are extracted and
+ integrated into the menu without FUSE. Local .deb and .rpm files are
+ installed through apt (.rpm converted by alien), and packages can be
+ converted between .deb and .rpm.
+
 Package: gurim-teclado
 Architecture: all
 Version: 1.0.0
