@@ -1,3 +1,27 @@
+Package: gurim-certificados
+Format: 3.0 (native)
+Binary: gurim-certificados
+Architecture: all
+Version: 1.0.1
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13)
+Directory: pool/main/g/gurim-certificados
+Package-List:
+ gurim-certificados deb utils optional arch=all
+Files:
+ b60757385f6532177c48a1a938410ace 576 gurim-certificados_1.0.1.dsc
+ 7d0a861d3dbf1b0bbd7b0dc8365fba23 18424 gurim-certificados_1.0.1.tar.xz
+Checksums-Sha1:
+ ced31ba11e016217ec0d01bb0924cb68a70f15c1 576 gurim-certificados_1.0.1.dsc
+ 9476633d1780fbbf1559ecf45398466d1695e020 18424 gurim-certificados_1.0.1.tar.xz
+Checksums-Sha256:
+ d607718393f7d963158b80b33df091b643afae19e41c09b1ac5bf80c25278443 576 gurim-certificados_1.0.1.dsc
+ 74a3a30e56f5f6f2c63c6569e4d8eb9ddd4a2cc85f11967fa493f059d5794316 18424 gurim-certificados_1.0.1.tar.xz
+Checksums-Sha512:
+ ccf3cbeaf9e6948c65b46c6edd3078d8f2455d2bb0999803f28f392acceb65a54644376f3d94bc75b79c575a63a6290ff8a3a35101c2aee0cbaaa028965b1427 576 gurim-certificados_1.0.1.dsc
+ 77a7f2e2cc0d0a6c479893e17a31cdc7d90db371f727b98eb83adf46f6c69564cc4e4145e1cdcba68769a65c6f59d11838c1c6875f94e02393104e1d65792796 18424 gurim-certificados_1.0.1.tar.xz
+
 Package: kwin
 Format: 3.0 (quilt)
 Binary: kwin-common, kwin-data, kwin-dev, kwin-wayland, libkwin6

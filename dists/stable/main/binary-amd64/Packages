@@ -265,6 +265,25 @@ Description: Gurim Certificados: certificado digital no Gurim OS
  são instaladas pelo próprio app quando faltam.
  Requer os componentes do Gurim OS incluídos na imagem do sistema.
 
+Package: gurim-certificados
+Architecture: all
+Version: 1.0.1
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 84
+Depends: python3, python3-gi, gir1.2-gtk-3.0, python3-cryptography, pkexec | policykit-1
+Suggests: libnss3-tools, opensc, opensc-pkcs11, pcscd, libccid
+Filename: pool/main/g/gurim-certificados/gurim-certificados_1.0.1_all.deb
+Size: 19506
+MD5sum: 24ea070bd6849bbdce015a6c1f8d5901
+SHA1: 013dac7dff02bed8b0e2512a5ecfb034e892d700
+SHA256: 726a1b437863ba76089bc5de3c209e2494526e08e6473759c9187dd730c7ba54
+SHA512: 1d6c65d0aabddcba748c45cb49da3a00bff80827db723e80eaf735a9f1ecc724b3c5fae4e9393ff6c5d8c241c992e72bac284e8cad2b204f90fae0d929404f19
+Description: Gurim Certificados: certificado digital no Gurim OS
+ Instala certificados A1 nos navegadores, configura módulos PKCS#11 para A3
+ e baixa a cadeia ICP-Brasil do ITI conferindo o SHA-512.
+
 Package: gurim-discos
 Architecture: all
 Version: 1.0.1
