@@ -1089,6 +1089,27 @@ Description: Lume Store application catalog
  installed through apt (.rpm converted by alien), and packages can be
  converted between .deb and .rpm.
 
+Package: gurim-store
+Architecture: all
+Version: 0.7.9
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Depends: python3 (>= 3.10), python3-gi, squashfs-tools, gir1.2-gtk-3.0, gir1.2-flatpak-1.0, pkexec | policykit-1, gir1.2-appstream-1.0, appstream, gir1.2-packagekitglib-1.0, packagekit, flatpak, apt, python3-apt
+Recommends: alien, fakeroot, rpm
+Breaks: lume-store (<< 0.7.2~)
+Replaces: lume-store (<< 0.7.2~)
+Filename: pool/main/g/gurim-store/gurim-store_0.7.9_all.deb
+Size: 53210
+MD5sum: 0dde385efa905d1222818cf98a46657d
+SHA1: 5757a77885c59f6b8667c6096614223ccf5f5b1f
+SHA256: c5610a33beb1927c159a508d7e8f25046e5705c91b607fcb638c24cd2ffccf58
+SHA512: fa2b6951b1416dd4fac68470f51edb5c92d86dca613ded87dc6dfd6554f7b0896adadcc56cee56416b21901efc74c6ba13bdcd16413e67d0d253992c04262242
+Homepage: https://github.com/eritongrnascimento-svg/gurim-store
+Description: Gurim Store application catalog
+ Browse, find, install and update applications from APT, Flatpak and local
+ Debian, RPM and AppImage packages.
+
 Package: gurim-teclado
 Architecture: all
 Version: 1.0.0
@@ -1573,57 +1594,6 @@ Homepage: https://lintrucks.online
 Description: Cliente proprietário LinTrucks VTC para ETS2 e ATS
  Telemetria e HUD GTK3. Requer sessão gráfica, chaveiro Secret Service
  desbloqueado e drivers OpenGL/EGL do sistema.
-
-Package: lume-store
-Architecture: all
-Version: 0.7.2
-Priority: optional
-Section: oldlibs
-Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
-Depends: gurim-store (>= 0.7.2)
-Filename: pool/main/l/lume-store/lume-store_0.7.2_all.deb
-Size: 878
-MD5sum: 9c2f8fbd22060b95d581dfaaf9564ad1
-SHA1: 2dbd3a6e67980d990ce3a288dd54b18272431cce
-SHA256: 9ec0fc9f33d0b273e82b3b332d10a8d83f7a9a44cd1571e8ea731f9d16933ca1
-SHA512: fcb01875dc2fb432f304b959406f3e88fc06e1c897c679e6247248af99eb195ea478cc69b861032639a1db04679d1c51cd11ac3024b5c33728b2d7d460fa79eb
-Description: transitional package for gurim-store
- The Lume Store package is now called gurim-store. This empty package
- can be removed safely.
-
-Package: lume-store
-Architecture: all
-Version: 0.7.3
-Priority: optional
-Section: oldlibs
-Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
-Depends: gurim-store (>= 0.7.3)
-Filename: pool/main/l/lume-store/lume-store_0.7.3_all.deb
-Size: 880
-MD5sum: 9e6c09a62d0df57c85544046bd03c946
-SHA1: a7ab605380176753293a062a8f64a53aa7aec9c2
-SHA256: b79e2548ed63ff31220c0aa563756a99952063b5aeee293179cae12d1cfc5fd2
-SHA512: a665c19dd719e8fd943f11793f1e9831fe272f4617690d128a251d1741b919afaf817a2148b81fb25736f71b044136ddcdb5fb71ddb9637692934e291c9fc0b8
-Description: transitional package for gurim-store
- The Lume Store package is now called gurim-store. This empty package
- can be removed safely.
-
-Package: lume-store
-Architecture: all
-Version: 0.7.5
-Priority: optional
-Section: oldlibs
-Maintainer: Lume Store Team <eritongrnascimento-svg@users.noreply.github.com>
-Depends: gurim-store (>= 0.7.5)
-Filename: pool/main/l/lume-store/lume-store_0.7.5_all.deb
-Size: 878
-MD5sum: be9058ed78f764d19032c103c3718a38
-SHA1: 7c16277055160d2971977ac8e6c59d71e28ef772
-SHA256: 8f4e3c657a7559ec0775acad52b02b5ba5e8da85b1016045c05b708b84ea071b
-SHA512: 836c755821b78b09ebfd120c4e1ee300078b1af935b791627e0a2fa7813b463f932df65ce528e304bf46ee6085c1d304827baafc0333a465f063e97a42e64b29
-Description: transitional package for gurim-store
- The Lume Store package is now called gurim-store. This empty package
- can be removed safely.
 
 Package: libkwin6
 Architecture: amd64

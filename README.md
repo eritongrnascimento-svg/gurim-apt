@@ -57,8 +57,7 @@ Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 
 | Pacote | App |
 |---|---|
-| `gurim-store` | Gurim Store, a loja de apps (Flatpak, APT e AppImage) |
-| `lume-store` | nome antigo da Gurim Store (só faz a passagem para `gurim-store`) |
+| `gurim-store` | Gurim Store, catálogo de apps (APT, Flatpak e pacotes locais). [Código-fonte e histórico](https://github.com/eritongrnascimento-svg/gurim-store). |
 | `gurim-update` | Gurim Update: atualizações com o risco de cada uma, fontes, drivers e kernels |
 | `gurim-recovery` | Gurim Recovery para PCs amd64 com UEFI, com kernel e ambiente próprios |
 | `gurim-player` | Gurim Player, música e vídeo |
