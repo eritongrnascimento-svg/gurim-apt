@@ -36,7 +36,9 @@ while read -r arq sha; do
 done < <(awk '/^Filename:/{f=$2} /^SHA256:/{print f, $2}' "$R/main/binary-amd64/Packages")
 
 # Simula um "apt update" de um usuário, com a chave pública e o repositório local
-T=$(mktemp -d "$PWD/.teste-apt.XXXX"); trap 'rm -rf "$T"' EXIT
+TEST_TMP=${GURIM_APT_CHECK_TMPDIR:-$PWD/testes}
+mkdir -p "$TEST_TMP"
+T=$(mktemp -d "$TEST_TMP/.teste-apt.XXXX"); trap 'rm -rf "$T"' EXIT
 mkdir -p "$T"/{etc/sources.list.d,etc/preferences.d,etc/trusted.gpg.d,state/lists/partial,cache/archives/partial}
 cp gurim-archive-keyring.gpg "$T/etc/trusted.gpg.d/gurim.gpg"
 URI=${PWD// /%20}
