@@ -1346,6 +1346,27 @@ Description: Atualizações do Gurim OS com o risco de cada uma
  versão nova do Gurim OS sem formatar (com cópia de segurança no Btrfs): pela ISO ou baixada
  do servidor de atualização do Gurim, com assinatura e SHA-256 conferidos antes de instalar.
 
+Package: gurim-update
+Architecture: all
+Version: 1.5.6
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Depends: gurim-archive-keyring, python3, python3-gi, gir1.2-gtk-3.0, python3-cairo, pkexec | policykit-1, rsync, gpgv, apt, debconf, ca-certificates, dpkg-repack
+Recommends: gir1.2-gtklayershell-0.1, flatpak, gir1.2-flatpak-1.0, kdialog, btrfs-progs, libnotify-bin, squashfs-tools
+Filename: pool/main/g/gurim-update/gurim-update_1.5.6_all.deb
+Size: 94640
+MD5sum: 4bf15f181a7803eb4fa1bd0a997fe0e9
+SHA1: 1ac844b5c88e859c4125464c5b7921ed78365157
+SHA256: 0ebe5c385a04ff55a0296f14a345b2cd8b6ca4b4bd4b832566f3b857e46668d6
+SHA512: 7565eaa1d47185c9e7e2540d2e8be5ca99e8ae586b97c6eb8cfa0548c27dda9f9ceb28ecc3d3badd2c6a299b567316b6a3fa43c9d834750e8badbe7b701fc5af
+Homepage: https://github.com/eritongrnascimento-svg/gurim-update
+Description: Atualizações do Gurim OS com avaliação de risco
+ Reúne atualizações do APT, Plasma, Flatpak e apps do Gurim.
+ O usuário escolhe os itens que deseja instalar e pode ver o risco.
+ Também oferece limpeza do sistema e instalação por ISO ou OTA,
+ com verificação da assinatura e do SHA-256 antes de instalar.
+
 Package: ilha
 Architecture: amd64
 Version: 0.2.0~gurim1

@@ -37,21 +37,26 @@ done < <(awk '/^Filename:/{f=$2} /^SHA256:/{print f, $2}' "$R/main/binary-amd64/
 
 # Simula um "apt update" de um usuário, com a chave pública e o repositório local
 T=$(mktemp -d "$PWD/.teste-apt.XXXX"); trap 'rm -rf "$T"' EXIT
-mkdir -p "$T"/{etc/sources.list.d,etc/preferences.d,state/lists/partial,cache/archives/partial}
+mkdir -p "$T"/{etc/sources.list.d,etc/preferences.d,etc/trusted.gpg.d,state/lists/partial,cache/archives/partial}
+cp gurim-archive-keyring.gpg "$T/etc/trusted.gpg.d/gurim.gpg"
+URI=${PWD// /%20}
+FPR=$(tr -d ' \n' < CHAVE)
 cat > "$T/etc/sources.list.d/gurim.sources" <<EOF
 Types: deb
-URIs: file://$PWD
+URIs: file://$URI
 Suites: $SUITE
 Components: main
-Signed-By: $PWD/gurim-archive-keyring.gpg
+Signed-By: $FPR
 EOF
 : > "$T/etc/sources.list"
 if apt-get update -q \
     -o Dir::Etc="$T/etc" -o Dir::State="$T/state" -o Dir::Cache="$T/cache" \
+    -o Dir::Etc::TrustedParts="$T/etc/trusted.gpg.d" \
     -o Dir::State::status=/var/lib/dpkg/status -o Debug::NoLocking=1 \
     -o APT::Sandbox::User="$(id -un)" > "$T/log" 2>&1 && ! grep -qE "^(W|E):" "$T/log"; then
     ok "apt update"
-    apt-cache -o Dir::Etc="$T/etc" -o Dir::State="$T/state" -o Dir::Cache="$T/cache" \
+    apt-cache -o Dir::Etc="$T/etc" -o Dir::Etc::TrustedParts="$T/etc/trusted.gpg.d" \
+        -o Dir::State="$T/state" -o Dir::Cache="$T/cache" \
         -o Dir::State::status=/var/lib/dpkg/status dumpavail 2>/dev/null |
         awk '/^Package:/{p=$2} /^Version:/{print "        " p " " $2}'
 else
