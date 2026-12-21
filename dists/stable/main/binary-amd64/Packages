@@ -490,6 +490,27 @@ Description: Gurim-GPU: monitor, overlay e testes da placa de vídeo
  Interface Qt para NVIDIA, AMD e Intel, overlay e ferramentas de benchmark.
  Compilado para o Gurim OS.
 
+Package: gurim-icones
+Architecture: all
+Version: 1.0.1
+Priority: optional
+Section: graphics
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 61
+Depends: python3, python3-gi, python3-cairo, gir1.2-gtk-3.0, kde-cli-tools, gtk-update-icon-cache, systemd
+Filename: pool/main/g/gurim-icones/gurim-icones_1.0.1_all.deb
+Size: 15234
+MD5sum: 3091a89edd9dd4c57aa06a72da2d733c
+SHA1: fc430ee9aa5d9faf8f829c23a226df52155b75fe
+SHA256: 484a273d2c3f5767d11787407ff06f28784e562d1245af0e2d3f06241ed1fc7f
+SHA512: 9d9c970938e26d9c8fb645d3fcec593b011e9cd1ea4957647f2aab567d00f71173fab1c9bca0772f711791930dec3f0d5e969b84042a319d56dac4045505f9dd
+Homepage: https://gurimos.cloud
+Description: temas de ícones Gurim com cor de destaque e contraste adaptável
+ Gera os temas Gurim Ícones a partir dos aplicativos instalados e ajusta as
+ pastas e símbolos marcados à cor de destaque do Plasma. A herança de ícones
+ segue o esquema claro/escuro para manter controles visíveis no Dolphin e
+ outros aplicativos KDE. Preserva o desenho atual de vidro e os logotipos.
+
 Package: gurim-jogos
 Architecture: all
 Version: 1.0.0

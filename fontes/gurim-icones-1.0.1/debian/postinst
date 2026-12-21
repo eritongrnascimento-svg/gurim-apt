@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+if [ "$1" = configure ]; then
+    if ! /usr/lib/gurim/gurim-icones-atualizar; then
+        echo "gurim-icones: não foi possível gerar os temas de ícones durante a configuração" >&2
+        exit 1
+    fi
+fi
+#DEBHELPER#
+exit 0
