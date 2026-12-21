@@ -47,6 +47,31 @@ Checksums-Sha512:
  ccf3cbeaf9e6948c65b46c6edd3078d8f2455d2bb0999803f28f392acceb65a54644376f3d94bc75b79c575a63a6290ff8a3a35101c2aee0cbaaa028965b1427 576 gurim-certificados_1.0.1.dsc
  77a7f2e2cc0d0a6c479893e17a31cdc7d90db371f727b98eb83adf46f6c69564cc4e4145e1cdcba68769a65c6f59d11838c1c6875f94e02393104e1d65792796 18424 gurim-certificados_1.0.1.tar.xz
 
+Package: gurim-icones
+Format: 3.0 (native)
+Binary: gurim-icones
+Architecture: all
+Version: 1.0.1
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://gurimos.cloud
+Directory: pool/main/g/gurim-icones
+Package-List:
+ gurim-icones deb graphics optional arch=all
+Files:
+ cb007740d8e717206b451730728190e4 575 gurim-icones_1.0.1.dsc
+ 108eb1609ab7d9899b1c8ffb3a35f04e 13588 gurim-icones_1.0.1.tar.xz
+Checksums-Sha1:
+ 9b85ffe558a952c93d825ddb84dacbc7073acaf1 575 gurim-icones_1.0.1.dsc
+ de251f5f1070f647aa8b7608e1438823ca7b77e5 13588 gurim-icones_1.0.1.tar.xz
+Checksums-Sha256:
+ 9b364863dea097d19fbfad5c663fa53db3c0596f1d3cef932241c5047416b51f 575 gurim-icones_1.0.1.dsc
+ dffb4698c8855f11527da1828f2e17b54d5907acebbc384d1f9bd4922a4ac74a 13588 gurim-icones_1.0.1.tar.xz
+Checksums-Sha512:
+ d07ac4c4c358be3c793a61f7e5d671c529f0d2520a2a676e293036036a335a1ddaea479811ba73ec920ba5b7bbabd8845cc399ddec4608771b4a412aa1219851 575 gurim-icones_1.0.1.dsc
+ 2b7e458841cd5ff31ee6ba7fe6541ee77b202d3371847d7d6bccf8249218a45d74625847bd3d29b00e20a9f0defafb7785b7471c2160f4e17f7240901a31567e 13588 gurim-icones_1.0.1.tar.xz
+
 Package: kwin
 Format: 3.0 (quilt)
 Binary: kwin-common, kwin-data, kwin-dev, kwin-wayland, libkwin6
