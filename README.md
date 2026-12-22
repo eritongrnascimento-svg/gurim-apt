@@ -76,6 +76,14 @@ Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 | `gurim-camera` | Gurim Câmera, foto, vídeo, leitor de códigos e câmera virtual (OBS, Zoom, Teams, navegador) |
 | `gurim-captura` | Gurim Captura, foto e vídeo da tela com marcação ao vivo |
 | `gurim-bloco` | Gurim Bloco de Notas, texto, código e notas adesivas na área de trabalho |
+| `gurim-agenda` | Gurim Agenda, calendário e alarmes, com Google Agenda só para leitura |
+| `gurim-certificados` | Gurim Certificados, certificados digitais no navegador |
+| `gurim-comum` | Aparência, layouts e Informações do sistema, usados pelos outros apps |
+| `gurim-emojis` | Gurim Emojis, seletor de emojis |
+| `gurim-gpu` | Gurim GPU, monitor e ajustes da placa de vídeo |
+| `gurim-icones` | Gurim Ícones, temas de ícones claro e escuro |
+| `gurim-jogos` | Gurim Jogos, modo jogo, Proton e discos |
+| `gurim-teclado` | Gurim Teclado, luz e ajustes do teclado |
 | `nexus-boot` | Nexus Boot, gerenciador de inicialização UEFI |
 | `lintrucks-vtc` | LinTrucks VTC |
 | `pdv-pro` | PDV PRO |
