@@ -164,6 +164,27 @@ Description: Editor de texto local do Gurim OS
  solta nota adesiva na área de trabalho com prazo. O servidor escuta só em
  127.0.0.1 e nada é enviado para fora.
 
+Package: gurim-bloco
+Architecture: amd64
+Version: 0.2.6
+Priority: optional
+Section: editors
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 30836
+Depends: python3 (>= 3.14), python3 (<< 3.15), python3.14, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, gir1.2-gdkpixbuf-2.0, libc6 (>= 2.34), gurim-comum
+Recommends: gir1.2-gtklayershell-0.1
+Filename: pool/main/g/gurim-bloco/gurim-bloco_0.2.6_amd64.deb
+Size: 7613960
+MD5sum: 7792734af2d7ba8259f6b11c22bcdabd
+SHA1: c239b4ee4b4809645a4e39dabe3e0e9843e354e8
+SHA256: 935d813f090294c67949e2b3488b60fe9ab73f1292a4c13ac306f8c4d49d12a2
+SHA512: fccf05242ecb72dacaba676014ee103bc96cc1578e9a98e3ce904fae9fdd824dd0d58688efad2fae16db8ee4b17c3365b1c092363ec3d37e210be92ada3624da
+Homepage: https://gurimos.cloud
+Description: Editor de texto local do Gurim OS
+ Escreve nota, formata, traduz entre português e inglês neste computador e
+ solta nota adesiva na área de trabalho com prazo. O servidor escuta só em
+ 127.0.0.1 e nada é enviado para fora.
+
 Package: gurim-calculadora
 Architecture: all
 Version: 1.0.1
@@ -313,6 +334,27 @@ Description: Gurim Câmera — webcam do Gurim OS
  e código de barras. O texto lido fica copiado para colar num campo.
  O aplicativo não abre links.
 
+Package: gurim-camera
+Architecture: all
+Version: 1.0.9
+Priority: optional
+Section: video
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 157
+Depends: python3 (>= 3.9), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, gstreamer1.0-libav, gstreamer1.0-pipewire, gstreamer1.0-gtk3, libzxing3, xdg-user-dirs
+Recommends: fonts-jetbrains-mono, sound-theme-freedesktop, linux-modules-v4l2loopback-generic | v4l2loopback-dkms
+Filename: pool/main/g/gurim-camera/gurim-camera_1.0.9_all.deb
+Size: 40616
+MD5sum: a0a2bbae76f4e4c9bd1965764fd996e0
+SHA1: abf7564c4b79bde324ebdd4534026d86d3a48c8b
+SHA256: e9a9e395fb8b2da440d16a3cafe9622134d3ed6bed862c6178925b15d1801b9f
+SHA512: d4b251dc9839bcb5cc620a718c985f7b93ebd16bc5dce4c50fdde1756b2911b964857e1044306a9080353eb9f8bd01b1a52f93e0ba20774af828b8900b62c4e1
+Homepage: https://gurimos.cloud
+Description: Gurim Câmera — webcam do Gurim OS
+ Veja a webcam, tire foto, grave vídeo com microfone e leia QR
+ e código de barras. O texto lido fica copiado para colar num campo.
+ O aplicativo não abre links.
+
 Package: gurim-captura
 Architecture: amd64
 Version: 1.0.10
@@ -328,6 +370,27 @@ MD5sum: 02b8f4fe22679e2c1abd81aa79602c06
 SHA1: d91fe7ac90e6818ae5da6c7a785e809e6e09738f
 SHA256: b200aa3dbfb6efb5c51f9b0f06b7614a2cd7a1745ef5dee387ccbd1a753e2134
 SHA512: d70a6ade5a47ef15aa30bc88e1d7fc1b56d1430c367d7b721488358c4980f4a562002a2bed9e71916acf3afea03770ed62a1ed5de23fe915d213cc5db1048b73
+Homepage: https://gurimos.cloud
+Description: Captura de tela e vídeo do Gurim OS
+ Tira foto, anota a imagem, grava a tela e a webcam em vários formatos,
+ lê o texto da captura e traduz no próprio computador. A captura não é
+ publicada num servidor.
+
+Package: gurim-captura
+Architecture: amd64
+Version: 1.0.11
+Priority: optional
+Section: graphics
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 14817
+Depends: python3 (>= 3.14), python3 (<< 3.15), python3.14, python3-gi, python3-gi-cairo, gir1.2-pango-1.0, gir1.2-webkit2-4.1, python3-dbus, python3-pil, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, gir1.2-gstreamer-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-pipewire, ffmpeg, wl-clipboard, libnotify-bin, xdg-desktop-portal, xdg-desktop-portal-kde, libc6 (>= 2.34), gurim-comum
+Recommends: gcc
+Filename: pool/main/g/gurim-captura/gurim-captura_1.0.11_amd64.deb
+Size: 3567696
+MD5sum: cbe5d83f2cf319d377f3c52d3ead2d44
+SHA1: 073023ccf574955bb213f36748a64a1c97710f12
+SHA256: d27fe73aee82ebf160e34c6be37ce67485f0e196eedb5d2fcb543e01fb00cdb3
+SHA512: 2ab4d1913e6723e1914d29234b2a0e87cce7b719cdc175f28f5d5f0698f77d17bdf3b25095c73141298924464fbe78320a3628fffbb0d99ea55629be9200b542
 Homepage: https://gurimos.cloud
 Description: Captura de tela e vídeo do Gurim OS
  Tira foto, anota a imagem, grava a tela e a webcam em vários formatos,
@@ -1882,6 +1945,27 @@ MD5sum: 2cc3bd3faf48c9504b06d06b4316610e
 SHA1: 887ab20f0761b655bc490291c9fd4c6545c00a0e
 SHA256: 38ba34e0cad0cbd1f9f6c636a1ae5a3db85a01abf845446bdf4572412c3a4fcb
 SHA512: 47e12eed7900692894cab181ad318f736defd24beabc1be06bb25ba891358b91f99072debe7a6637bcc1e8d81d403c8f3105702e3a3be5552659cab1f9623b42
+Homepage: https://github.com/eritongrnascimento-svg/gurim-update
+Description: Atualizações do Gurim OS com avaliação de risco
+ Reúne atualizações do APT, Plasma, Flatpak e apps do Gurim.
+ O usuário escolhe os itens que deseja instalar e pode ver o risco.
+ Também oferece limpeza do sistema e instalação por ISO ou OTA,
+ com verificação da assinatura e do SHA-256 antes de instalar.
+
+Package: gurim-update
+Architecture: all
+Version: 1.6.1
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Depends: gurim-archive-keyring, python3, python3-gi, gir1.2-gtk-3.0, python3-cairo, pkexec | policykit-1, rsync, gpgv, apt, debconf, ca-certificates, dpkg-repack
+Recommends: gurim-comum, gir1.2-gtklayershell-0.1, flatpak, gir1.2-flatpak-1.0, kdialog, btrfs-progs, libnotify-bin, squashfs-tools
+Filename: pool/main/g/gurim-update/gurim-update_1.6.1_all.deb
+Size: 343520
+MD5sum: 899f94536b02f50388dfd951d9335f12
+SHA1: 975ed1af475e52ee484526d8c3f7e1c7d8d5d84b
+SHA256: 3381191006f24374bffdf58f74754c3a8819f5b7cc0c3252121f109f08eb29cd
+SHA512: b13b4cccdd8360cf42afbc144c815ed7e66a5eb42e9c694d485bebbc348dcd9105497776738d66217a5ac0e3ea12b9eaabfb9cdb6e5b0b8b2ae4102781777a15
 Homepage: https://github.com/eritongrnascimento-svg/gurim-update
 Description: Atualizações do Gurim OS com avaliação de risco
  Reúne atualizações do APT, Plasma, Flatpak e apps do Gurim.
