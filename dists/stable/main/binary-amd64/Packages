@@ -561,6 +561,27 @@ Description: aparência comum dos aplicativos do Gurim OS
  Moldura, cores e desfoque usados por todos os aplicativos do Gurim, o
  aplicativo de Layout da área de trabalho e o Informações do sistema.
 
+Package: gurim-comum
+Architecture: all
+Version: 1.0.2
+Priority: optional
+Protected: yes
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 232
+Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, pciutils
+Recommends: gurim-icones, usbutils, mesa-utils, vulkan-tools, pulseaudio-utils
+Filename: pool/main/g/gurim-comum/gurim-comum_1.0.2_all.deb
+Size: 52476
+MD5sum: 9e9db94d383b01fe7c33079fe03898fc
+SHA1: c0f6260502c6cccfaf3ff984ecc37f188b94dc04
+SHA256: 84131e18cd2345e356ae463d8c7dc6e4b85f534a6124a4f730d46226feefb0a8
+SHA512: d7afd6ce83f3e759b801734d89b8d8e55f8237e3cc8b446a5fc8743276bd7c9a5bef98f14621b1c9152efe78ffc5664a29c52a2c4c3a64e04070c8669f6cdd1e
+Homepage: https://gurimos.cloud
+Description: aparência comum dos aplicativos do Gurim OS
+ Moldura, cores e desfoque usados por todos os aplicativos do Gurim, o
+ aplicativo de Layout da área de trabalho e o Informações do sistema.
+
 Package: gurim-discos
 Architecture: all
 Version: 1.0.1
@@ -1713,6 +1734,27 @@ MD5sum: e0501f247d07e04c46e69028f8596116
 SHA1: a8b4a01051e6e8b9164bc722a8924e0e9ac7830a
 SHA256: 6f40c45d7171b43eb131db28db2ceb415fda601659f29f79ca438a6cafeaafb0
 SHA512: 9aa3abb2cb2a4443233fa7777e27d3b11aee4ac4e2cc8e9db251ec25ce91e310855f8fd9d93149a6c845ab8bb29f71da788ee89b88493df8f13a046976173de2
+Homepage: https://github.com/eritongrnascimento-svg/gurim-store
+Description: Gurim Store application catalog
+ Browse, find, install and update applications from APT, Flatpak and local
+ Debian, RPM and AppImage packages.
+
+Package: gurim-store
+Architecture: all
+Version: 0.8.2
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Depends: python3 (>= 3.10), python3-gi, squashfs-tools, gir1.2-gtk-3.0, gir1.2-flatpak-1.0, pkexec | policykit-1, gir1.2-appstream-1.0, appstream, gir1.2-packagekitglib-1.0, packagekit, flatpak, apt, python3-apt
+Recommends: alien, fakeroot, rpm
+Breaks: lume-store (<< 0.7.2~)
+Replaces: lume-store (<< 0.7.2~)
+Filename: pool/main/g/gurim-store/gurim-store_0.8.2_all.deb
+Size: 54440
+MD5sum: 070d7d7f5cde6f452ff3b5f36428ef82
+SHA1: 3040b4bb5a1ce727451cbb1c40cd3b0555ef9adb
+SHA256: d87b438ad9792a3cd399cf721127c0fbb651361e0c1922f88ac731596de6ea12
+SHA512: 5051f0ddeb7ee3b31762df3c006bbf892e9bfecd642e10bd4455144138f506ddf8e3e22c53b14ffb0d53ec37ad82b8bb8f8ab52b466edd5f742598ab97ec9e4e
 Homepage: https://github.com/eritongrnascimento-svg/gurim-store
 Description: Gurim Store application catalog
  Browse, find, install and update applications from APT, Flatpak and local
