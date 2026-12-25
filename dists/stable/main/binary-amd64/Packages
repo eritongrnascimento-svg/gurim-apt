@@ -582,6 +582,57 @@ Description: aparência comum dos aplicativos do Gurim OS
  Moldura, cores e desfoque usados por todos os aplicativos do Gurim, o
  aplicativo de Layout da área de trabalho e o Informações do sistema.
 
+Package: gurim-converter
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: video
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 84
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, gurim-comum (>= 1.0.2), ffmpeg, pciutils
+Filename: pool/main/g/gurim-converter/gurim-converter_1.0.0_all.deb
+Size: 25452
+MD5sum: b981dc2581f0638a54b1851295d08c97
+SHA1: c69160c58da9c3712e3fe83da3c3deba867ee447
+SHA256: 9b0a451a7e6b6b3dbd298b9fd4a1b902ca656b1bd3b4d46e189f4828d2ef53e6
+SHA512: 47aeafb8c44737b8c62eabb2bd1e94190e188d6b46c7d505b62efcf3e268054d1383cd5c0f4026df6e6f830f39ab73c196e0f56a61b3eda70056e83cede764af
+Homepage: https://github.com/eritongrnascimento-svg/gurim-converter
+Description: prepara vídeos para o DaVinci Resolve no Linux
+ Analisa cada vídeo e escolhe o caminho mais rápido para ele abrir no
+ DaVinci Resolve: troca só o som quando o vídeo já serve e converte para
+ DNxHR, ProRes, AV1 ou H.265 quando precisa. Usa a placa de vídeo quando
+ ela funciona de verdade e nunca altera o arquivo original.
+ .
+ DaVinci Resolve é marca da Blackmagic Design Pty. Ltd., que não tem
+ ligação com este projeto.
+
+Package: gurim-davinci
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: video
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 99
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, gurim-comum (>= 1.0.2), pciutils, pkexec | policykit-1, squashfs-tools (>= 1:4.5), systemd
+Filename: pool/main/g/gurim-davinci/gurim-davinci_1.0.0_all.deb
+Size: 29036
+MD5sum: a0ea5d8b37600fbb81ec0b3b71db70b6
+SHA1: af9bddbb652b38e0b313b033c25fab68daf2090a
+SHA256: 5bbcf0efc6a71dee6deca3091292aef84580d12154ff2492df5285782e79fd2e
+SHA512: f26291db4f1a92e52f06ed194de90d6e529491c2c2c48a44c8b783004a25334a549c3919297e985a80b918cf861c11d406dca0093f4f5df55edcb6a1b2c93011
+Homepage: https://github.com/eritongrnascimento-svg/gurim-davinci
+Description: instala o DaVinci Resolve no Gurim OS
+ O DaVinci Resolve não vem neste pacote. A pessoa baixa o instalador para
+ Linux no site oficial da Blackmagic Design e aponta o arquivo; o Gurim
+ DaVinci confere o pacote, instala os componentes do sistema que faltam,
+ prepara a aceleração da placa NVIDIA (CUDA) ou AMD (OpenCL) e cria os
+ atalhos. Também atualiza, volta para a versão anterior e remove.
+ .
+ Remover este pacote não remove o DaVinci Resolve já instalado.
+ .
+ DaVinci Resolve é marca da Blackmagic Design Pty. Ltd., que não tem
+ ligação com este projeto.
+
 Package: gurim-discos
 Architecture: all
 Version: 1.0.1

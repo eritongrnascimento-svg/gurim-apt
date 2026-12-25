@@ -79,6 +79,8 @@ Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 | `gurim-agenda` | Gurim Agenda, calendário e alarmes, com Google Agenda só para leitura |
 | `gurim-certificados` | Gurim Certificados, certificados digitais no navegador |
 | `gurim-comum` | Aparência, layouts e Informações do sistema, usados pelos outros apps |
+| `gurim-converter` | Gurim Converter, converte vídeos para editar no DaVinci Resolve no Linux |
+| `gurim-davinci` | Gurim DaVinci, instala o DaVinci Resolve a partir do pacote oficial baixado por você |
 | `gurim-emojis` | Gurim Emojis, seletor de emojis |
 | `gurim-gpu` | Gurim GPU, monitor e ajustes da placa de vídeo |
 | `gurim-icones` | Gurim Ícones, temas de ícones claro e escuro |
