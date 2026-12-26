@@ -478,6 +478,27 @@ Description: Captura de tela e vídeo do Gurim OS
  lê o texto da captura e traduz no próprio computador. A captura não é
  publicada num servidor.
 
+Package: gurim-captura
+Architecture: amd64
+Version: 1.3.0
+Priority: optional
+Section: graphics
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 26197
+Depends: python3 (>= 3.14), python3 (<< 3.15), python3.14, python3-gi, python3-gi-cairo, gir1.2-pango-1.0, gir1.2-webkit2-4.1, python3-dbus, python3-pil, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, gir1.2-gstreamer-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-pipewire, ffmpeg, wl-clipboard, libnotify-bin, xdg-desktop-portal, xdg-desktop-portal-kde, libc6 (>= 2.43), libstdc++6, libgcc-s1, zlib1g, tesseract-ocr, tesseract-ocr-por, tesseract-ocr-eng, libhunspell-1.7-0, hunspell-pt-br, hunspell-en-us, fonts-noto-color-emoji, gurim-comum
+Recommends: gcc
+Filename: pool/main/g/gurim-captura/gurim-captura_1.3.0_amd64.deb
+Size: 7013480
+MD5sum: 5322ef5bf810d94806b945c3a5093713
+SHA1: e22a159b8f4d5139650d14c61c0c757b08a8d0d2
+SHA256: 396e35ce0729d2ccf7af908cf5fa10067bf6975f96ff18343a07614967dc3bff
+SHA512: d6ea09fdbaf2ef124e3e16afc924b330795a42121bb751d672233ee7ae960c5505e89dea4e5607b8d2d97ea8e464ea9f82361cf8b3d491cf2de4d81fe11b8d8f
+Homepage: https://gurimos.cloud
+Description: Captura de tela e vídeo do Gurim OS
+ Tira foto, anota a imagem, grava a tela e a webcam em vários formatos,
+ lê o texto da captura e traduz no próprio computador. A captura não é
+ publicada num servidor.
+
 Package: gurim-certificados
 Architecture: all
 Version: 1.0.0
