@@ -875,6 +875,33 @@ Description: Gurim Emojis — painel de emojis que insere com um clique
  pelo teclado. Ctrl+clique insere e deixa o painel aberto para pôr vários.
  A área de transferência volta ao que era depois de colar.
 
+Package: gurim-files
+Architecture: amd64
+Version: 0.1.0~beta2
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 2080
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.19.3), libwayland-client0 (>= 1.11.0), bubblewrap, gvfs, gvfs-backends
+Recommends: ffmpeg, poppler-utils, librsvg2-bin, libgsf-bin, heif-thumbnailer, 7zip
+Filename: pool/main/g/gurim-files/gurim-files_0.1.0~beta2_amd64.deb
+Size: 736864
+MD5sum: 03e96a02db35b80ff930b2c1aea9a42f
+SHA1: ac79ed46adc847b3d6321d788d734b7b372e929b
+SHA256: 0b1bc4fdd6155d1a20eb99ed9b9167bf8e034b8303bace4fb39fbc4930ce52cf
+SHA512: a5665cfc416d0ea9e232acd471d0f14bb6b00627768fae516640408ec0a18294c815e100f2ad5fec1ea4810150c3eb16bfd27c9e65e25862ed0c1d08b5b840c7
+Homepage: https://github.com/eritongrnascimento-svg/gurim-files
+Description: gerenciador de arquivos do Gurim OS (beta)
+ Modo Tradicional ou modo Colunas, com abas, tela dividida, visão rápida,
+ etiquetas e as ações do Gurim no menu de contexto.
+ .
+ Cada cópia é gravada num arquivo temporário, relida do disco e comparada
+ antes de receber o nome final. Ao mover entre discos, o original só sai
+ depois disso. Se a energia cair, o programa oferece continuar.
+ .
+ É uma versão de testes e não substitui o gerenciador de arquivos do
+ sistema.
+
 Package: gurim-fotos
 Architecture: all
 Version: 1.1.1

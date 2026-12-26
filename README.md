@@ -84,6 +84,7 @@ Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 | `gurim-converter` | Gurim Converter, converte vídeos para editar no DaVinci Resolve no Linux |
 | `gurim-davinci` | Gurim DaVinci, instala o DaVinci Resolve a partir do pacote oficial baixado por você |
 | `gurim-emojis` | Gurim Emojis, seletor de emojis |
+| `gurim-files` | Gurim Files, gerenciador de arquivos com cópia conferida no disco (beta, opcional). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-files). |
 | `gurim-gpu` | Gurim GPU, monitor e ajustes da placa de vídeo |
 | `gurim-icones` | Gurim Ícones, temas de ícones claro e escuro |
 | `gurim-jogos` | Gurim Jogos, modo jogo, Proton e discos |
