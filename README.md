@@ -74,7 +74,7 @@ Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 | `gurim-archive` | Gurim Archive, compactador (zip, 7z, rar, tar…) |
 | `gurim-smart` | Gurim Smart, troca de arquivos com o app do celular e o celular como webcam |
 | `gurim-camera` | Gurim Câmera, foto, vídeo, leitor de códigos e câmera virtual (OBS, Zoom, Teams, navegador) |
-| `gurim-captura` | Gurim Captura, foto e vídeo da tela com marcação ao vivo |
+| `gurim-captura` | Gurim Captura, foto e vídeo da tela com marcação ao vivo, leitura de texto e tradução |
 | `gurim-bloco` | Gurim Bloco de Notas, texto, código e notas adesivas na área de trabalho |
 | `gurim-agenda` | Gurim Agenda, calendário e alarmes, com Google Agenda só para leitura |
 | `gurim-certificados` | Gurim Certificados, certificados digitais no navegador |

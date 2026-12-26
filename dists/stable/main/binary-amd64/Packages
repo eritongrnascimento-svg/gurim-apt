@@ -457,6 +457,27 @@ Description: Captura de tela e vídeo do Gurim OS
  Tira foto, anota a imagem, grava MP4, lê o texto da captura e traduz
  no próprio computador. A captura não é publicada num servidor.
 
+Package: gurim-captura
+Architecture: amd64
+Version: 1.1.0
+Priority: optional
+Section: graphics
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 26119
+Depends: python3 (>= 3.14), python3 (<< 3.15), python3.14, python3-gi, python3-gi-cairo, gir1.2-pango-1.0, gir1.2-webkit2-4.1, python3-dbus, python3-pil, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, gir1.2-gstreamer-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-pipewire, ffmpeg, wl-clipboard, libnotify-bin, xdg-desktop-portal, xdg-desktop-portal-kde, libc6 (>= 2.43), libstdc++6, libgcc-s1, zlib1g, tesseract-ocr, tesseract-ocr-por, tesseract-ocr-eng, libhunspell-1.7-0, hunspell-pt-br, hunspell-en-us, gurim-comum
+Recommends: gcc
+Filename: pool/main/g/gurim-captura/gurim-captura_1.1.0_amd64.deb
+Size: 6997740
+MD5sum: 94e645595b72c6026818f660335df48f
+SHA1: 60a34a2acfab49f56e3b481b6676e139cfdabed5
+SHA256: 405cf4c7f2e894719a9b5740cd20df7718e283285925cceee6b6f0564ef7c089
+SHA512: 9cc59f09fc32e4812015c70a15a005f7a7580767ce5809668a620f2c732768d5322eb8194e222a96ea8fbae631817faf2290c34dfc3dd7c1bf0225bb75f8aaa5
+Homepage: https://gurimos.cloud
+Description: Captura de tela e vídeo do Gurim OS
+ Tira foto, anota a imagem, grava a tela e a webcam em vários formatos,
+ lê o texto da captura e traduz no próprio computador. A captura não é
+ publicada num servidor.
+
 Package: gurim-certificados
 Architecture: all
 Version: 1.0.0
@@ -1258,6 +1279,29 @@ MD5sum: 62fe32635c2aa9c9e9f9d4e1a4a6b218
 SHA1: 8c0cb4261ce7bcdd3062384dab6bb29d8aa2dfab
 SHA256: bf1b3c749ceff5af2a5be9db4572eba3d19db2c0d044726b9bc423b60281d1e7
 SHA512: 6ab1da523df307226d5db7211a311776235a447ea5e1c3197073f7ae765cde0e2ad20e1018d984f42a04b2e9ec5c14c0dc7774a49f02652f9997608c8a8ddc85
+Homepage: https://gurimos.cloud
+Description: Gurim Player — músicas, vídeos e rádios do Gurim OS
+ Player de música e de vídeo do Gurim OS: biblioteca, playlists, rádios,
+ letras sincronizadas,
+ equalizador e visualizadores. Vídeo decodificado e desenhado pela placa
+ (NVDEC/VA-API + OpenGL),
+ legenda, tela cheia e visual vidro fino.
+
+Package: gurim-player
+Architecture: all
+Version: 1.1.4
+Priority: optional
+Section: sound
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 224
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-gtk3, gstreamer1.0-gl, gstreamer1.0-plugins-good, gurim-comum
+Recommends: gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav
+Filename: pool/main/g/gurim-player/gurim-player_1.1.4_all.deb
+Size: 40204
+MD5sum: 758f350c893b83e2ed4528b2e875a391
+SHA1: 440e27c8ff058e0384ded4367b46a9405cc09046
+SHA256: 72c15b5dee7abfa232b6f032e54850a2531c72d34afc9547b29fb1c54ba5eb39
+SHA512: 2e925045ec34b6e0074bcd4e7c4e7780f7c167e2d4ffac22da85dcc813d553a217545c0831f32f9ae1e008a4e45d461528d2f8df244ab279099a7c0ace72303d
 Homepage: https://gurimos.cloud
 Description: Gurim Player — músicas, vídeos e rádios do Gurim OS
  Player de música e de vídeo do Gurim OS: biblioteca, playlists, rádios,

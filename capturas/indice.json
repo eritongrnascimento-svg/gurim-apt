@@ -61,7 +61,8 @@
  "gurim-player": [
   "1.jpg",
   "2.jpg",
-  "3.jpg"
+  "3.jpg",
+  "4.jpg"
  ],
  "gurim-smart": [
   "1.jpg",
@@ -87,7 +88,9 @@
   "1.jpg"
  ],
  "gurim-captura": [
-  "1.jpg"
+  "1.jpg",
+  "2.jpg",
+  "3.jpg"
  ],
  "gurim-gpu": [
   "2.jpg"
