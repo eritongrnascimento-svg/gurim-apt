@@ -943,6 +943,40 @@ Description: gerenciador de arquivos do Gurim OS (beta)
  É uma versão de testes e não substitui o gerenciador de arquivos do
  sistema.
 
+Package: gurim-files
+Architecture: amd64
+Version: 0.1.0~beta4
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 4473
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.19.3), libwayland-client0 (>= 1.11.0), bubblewrap, gvfs, gvfs-backends
+Recommends: 7zip, dosfstools, exfatprogs, ffmpeg, gvfs-fuse, heif-thumbnailer, libgsf-bin, librsvg2-bin, ntfs-3g, openssh-client, pkexec, poppler-utils, pulseaudio-utils, squashfs-tools, udisks2
+Suggests: clamav, wsdd
+Filename: pool/main/g/gurim-files/gurim-files_0.1.0~beta4_amd64.deb
+Size: 1536284
+MD5sum: 951ebd82b3cf8b811043cfa2fa9ab6d1
+SHA1: 51a93442a539b2a097f0998e2638706e4b7c9a2c
+SHA256: f078364dab2b45472d8654c8d5f19aed8b71597606d14064f78ac61f69103701
+SHA512: 5e1b18d09bae9cc1f9bf1b6a8881b887b5576c8cd0f767a310abb25f79b3b207985ae5c9a60cfc7c4eb4b43d92c7c0e93b469aa1e533064c08cecceeb23a2150
+Homepage: https://github.com/eritongrnascimento-svg/gurim-files
+Description: gerenciador de arquivos do Gurim OS (beta)
+ Modo Tradicional ou modo Colunas, com abas, tela dividida, visão rápida,
+ etiquetas e as ações do Gurim no menu de contexto.
+ .
+ Conecta a servidores (SFTP, Windows, NAS, WebDAV e FTP), toca áudio e
+ vídeo num mini player, cuida de discos e pendrives e procura vírus e
+ arquivos com defeito.
+ .
+ Cada cópia é gravada num arquivo temporário, relida do disco e comparada
+ antes de receber o nome final. Ao mover entre discos, o original só sai
+ depois disso. Se a energia cair, o programa oferece continuar.
+ .
+ Fork do Colunas, de Fabricio Polito.
+ .
+ É uma versão de testes e não substitui o gerenciador de arquivos do
+ sistema.
+
 Package: gurim-fotos
 Architecture: all
 Version: 1.1.1
