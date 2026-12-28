@@ -4,48 +4,48 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 28 Dec 2026 18:47:03 +0000
+Date: Mon, 28 Dec 2026 21:12:41 +0000
 Description: Apps do Gurim OS
 Label: Gurim OS
 Origin: Gurim OS
 Suite: stable
-Valid-Until: Wed, 27 Jan 2027 18:47:03 +0000
+Valid-Until: Wed, 27 Jan 2027 21:12:41 +0000
 MD5Sum:
- 24cd2a1965edeaf8531849f5f59b5103             3269 Release
- 3edc9ca4e0f2b25f6dd2ff091928a9a9           186475 main/binary-amd64/Packages
- 78d8bd9373d48c0ce402cb197159f3f6            43610 main/binary-amd64/Packages.gz
- 46bf9e7ecd79767c4ad9fc6e13154f25            36616 main/binary-amd64/Packages.xz
+ 658ce6f7383a433f33585e819468e568             3269 Release
+ 2cfdc023235e611c3cd88c3688a92169           189078 main/binary-amd64/Packages
+ 3df71a3f07917c67c63b310aad48424e            44027 main/binary-amd64/Packages.gz
+ 10c8ada040c8c54e5917134ede9536e2            36988 main/binary-amd64/Packages.xz
  2177c98d054a9ef63c3478bd4a8f46ca             8560 main/source/Sources
  81457a94ccb04361499cb36bea7157b2             3173 main/source/Sources.gz
  177c4da71ebfe254f02fac0b363bf71a             3044 main/source/Sources.xz
 SHA1:
- b076c8ee6c0f48775a009610c4bdb09948b1c7fb             3269 Release
- 28d9b49358280ca633decff6cac6b512b0ed4d7d           186475 main/binary-amd64/Packages
- 07f1446b3e2e39da2b51cd1ded49dfbe138bd1b3            43610 main/binary-amd64/Packages.gz
- 7de4e5a6cc9df7119ce8e8fee503d893cdea850c            36616 main/binary-amd64/Packages.xz
+ b78adb62b1673f2a05e5fd4c4a26f656344d3537             3269 Release
+ f3c7050aeaeecff26455ed637a51a845eb2aa8ba           189078 main/binary-amd64/Packages
+ 7d4aaecbc5918812d40b9f931a72d4b74ac3a295            44027 main/binary-amd64/Packages.gz
+ a24c204ec6ef24f3a4beb88b4baadad30ff99a5f            36988 main/binary-amd64/Packages.xz
  20d74998ca8480b47f303e3750e25ccce53e9d06             8560 main/source/Sources
  47839a85a5ff78465b66e68c56162335ea723a61             3173 main/source/Sources.gz
  d31772cba2acae706cbf28fdd4c4e2851c685f73             3044 main/source/Sources.xz
 SHA256:
- 00db06ae150d3907a09f77c78df5075f5206cea142f4757fe5bf1ca300f5cfec             3269 Release
- 4f8e2fc61c4ba49d140d3e65d8494aede6fda1a36a54729f97ac0f5ab05e3477           186475 main/binary-amd64/Packages
- 19324f6f901419125afa489d1b7b426b4cb2379e02ce9660a20fd2daf634eb41            43610 main/binary-amd64/Packages.gz
- 8e549160237e84aa3772cabdfcfd76b486a8ddc0fbbaddd27d4aaa423268df8f            36616 main/binary-amd64/Packages.xz
+ 4d78c20a629de448daa3b87c4defa02df6c8fc8afd60f938676453c8748e1aa8             3269 Release
+ 43f356c887c8b27d06391c3f3a5bbab651950a0ed3ba0de1baadae2789f15201           189078 main/binary-amd64/Packages
+ 687c6ddd20beea1b23e6760ed35ba9ec9160dade82c32af3e640c913e12788be            44027 main/binary-amd64/Packages.gz
+ 33259449dbe49fb4524fd44e602194ea85e64c11ca832abfd33ca016462be419            36988 main/binary-amd64/Packages.xz
  5a16bd460cdefd1ae508887c71fb91ed6eaf9c31963a12b979ab4021e2007431             8560 main/source/Sources
  058bbc5798b7aa3ea93fe3b3acddea8b52f93aa1d7cb628aa804985dc28a9a0c             3173 main/source/Sources.gz
  89781eaae4817d2d7f3017ef71c97025200bfeaba977a754e3b456aff7f2e65a             3044 main/source/Sources.xz
 SHA512:
- 4a1040afb73af68ee7255b97d4c73eabf21a608666d61d9d17e17b683231be58f222adf99bb2dc436258489d988bac3663b1e5d406801da8310a49ff1641219f             3269 Release
- f795b64958d2aa7a42bbccfe6bc6a4820c2c8a39758262b385e3fcf786c3ed612e8c4ed03f626cd0704eb801d5614d5a0fec93417c0ec7786f7e94586cccb0a8           186475 main/binary-amd64/Packages
- 123f31faabfbb170ad80a9f3e01d92a37d9741c432d9c345da5d09057635e378815c1800708c9ecfc13f7f3cb66fee49f4228ddf79f50052d5f812009f1a8eed            43610 main/binary-amd64/Packages.gz
- ceeb2409aad82ff35e1cceac6ed9d0a3ec1e68ff567692c28824c25079d8972ff6c30b9dfa3c630d4a62b12c783e2e7abb1abcc8eb9b6ed50c1ddb5b7ad5700a            36616 main/binary-amd64/Packages.xz
+ 2171bbfbedd0f53dd95d9e7e76b0f7fbee47913860d4704caf3af6554d81f92892df51c599c5e6492a8fc5fae267ed576a30a27d5c7a33770bba8475a49d9b0d             3269 Release
+ 3efba82bb46aee3e944db4e6c6424035045ef01dd6226b39e1c21866654c783f42c694140647a98491980f0d08c4d2d7165cf5541aefe31e30aa0f8ee7e4e5be           189078 main/binary-amd64/Packages
+ 019d47a757c86d85f1d94a51a48cdfd82c931203c93028e93193f2f02a11232e862d311fdd3e580382b01235079c6e6b64e0d2b1a7e9bcb473753f212f963345            44027 main/binary-amd64/Packages.gz
+ d8dca9971da9306c4a9fd4102771fcfbf8d70f73570d3c5a21787718dcc505bef6986ea7ba63d0bbd4958b9196148eba655d88ffce0cc68941c43e7c44007bff            36988 main/binary-amd64/Packages.xz
  0c69b0da53206890c62ff9a0a491319458207b8f085cb3f0cf67db889a1bdbdcc3dba496841e407785d8ba165ba9bded22d9cc82b039b99c0ed9bad3b2fa5f6a             8560 main/source/Sources
  0ead2a6a7c4fcc99160d45e42ccb413ee63888c2a5d9086f9edbce30bc361e4c90b0611060b7ff49c5a7077a08c00bafa855731191831d1fe5bbe717399ab11e             3173 main/source/Sources.gz
  96b52b0977f84b2f993c32866a1d3e76e048e81c0d731a6237560eef15faf13737c0991d8acdbb7ad2cc066a08f3d736352d3e947ceb648e0fa2dac6c178bb6e             3044 main/source/Sources.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRBR+fJh4b/0Vxzn/QWMjkH5zCQiwUCazKupwAKCRAWMjkH5zCQ
-izWRAQCp8IK8nCNGNiV05kyZM0ZGg1IX+fUKaZl644asef0koAEAjlAuQBdobCEa
-m/kakh5O/ouC6yhv14+rFZdNhvqxCgI=
-=ZWyc
+iHUEARYKAB0WIQRBR+fJh4b/0Vxzn/QWMjkH5zCQiwUCazLQygAKCRAWMjkH5zCQ
+i4YjAQDw/QS2O92If1TlioaK6FKa5AAjB3Z6kIOQkXEOZ53kxAEAh3tejBA3iXcW
+SyDVJfQk8I2pkZ7eMUwNhD/djmvLago=
+=4Gxw
 -----END PGP SIGNATURE-----

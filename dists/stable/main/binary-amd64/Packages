@@ -581,6 +581,27 @@ Description: Captura de tela e vídeo do Gurim OS
  lê o texto da captura e traduz no próprio computador. A captura não é
  publicada num servidor.
 
+Package: gurim-captura
+Architecture: amd64
+Version: 1.3.2
+Priority: optional
+Section: graphics
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 26206
+Depends: python3 (>= 3.14), python3 (<< 3.15), python3.14, python3-gi, python3-gi-cairo, gir1.2-pango-1.0, gir1.2-webkit2-4.1, python3-dbus, python3-pil, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, gir1.2-gstreamer-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-pipewire, ffmpeg, wl-clipboard, libnotify-bin, xdg-desktop-portal, xdg-desktop-portal-kde | xdg-desktop-portal-wlr, libc6 (>= 2.43), libstdc++6, libgcc-s1, zlib1g, tesseract-ocr, tesseract-ocr-por, tesseract-ocr-eng, libhunspell-1.7-0, hunspell-pt-br, hunspell-en-us, fonts-noto-color-emoji, gurim-comum
+Recommends: gcc
+Filename: pool/main/g/gurim-captura/gurim-captura_1.3.2_amd64.deb
+Size: 7017592
+MD5sum: 2486d300d0c98ee1edf796d9a26ba19b
+SHA1: 59cc869afdd8a73f2d91611029e9ebf6904cde95
+SHA256: a6d289d7c36072a305b8c12282f091cf27a77462b6225b13adcfff31f7105ce7
+SHA512: 6e9cf206e5b3bbfb99fb429ff5dc137e25773eed1519f6f7ab794aa660c89e693be6e070b9b676930e2d4f252aa125f19ebb7c169c9b4e070594fbe64beef471
+Homepage: https://gurimos.cloud
+Description: Captura de tela e vídeo do Gurim OS
+ Tira foto, anota a imagem, grava a tela e a webcam em vários formatos,
+ lê o texto da captura e traduz no próprio computador. A captura não é
+ publicada num servidor.
+
 Package: gurim-certificados
 Architecture: all
 Version: 1.0.0
@@ -988,6 +1009,30 @@ MD5sum: 4061f049d507f7bdc61df74e98a6e185
 SHA1: f733c575091d069767e82b9f6b003704a774e310
 SHA256: c06a52c93aa1c041a780f15526edc7b85b0d534d80c9cd7635e3bbdd31139650
 SHA512: 2ed638baae5b1e45235fd552182c8055190bd2d696ea1d96fe2bfcf92d36f9e27e58eb1be8fbf0dd584cd2c36eec7439feb8bb7295463560ce787a5da1fe37ae
+Homepage: https://gurimos.cloud
+Description: Gurim Emojis — painel de emojis que insere com um clique
+ Meta+. abre o painel; um clique põe o emoji direto onde você está digitando,
+ em qualquer app
+ (navegador, Kate, terminal...). Busca em português sem acento, recentes,
+ tons de pele e navegação
+ pelo teclado. Ctrl+clique insere e deixa o painel aberto para pôr vários.
+ A área de transferência volta ao que era depois de colar.
+
+Package: gurim-emojis
+Architecture: amd64
+Version: 1.0.5
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 65
+Depends: gurim-comum, python3 (>= 3.9), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-pango-1.0, gir1.2-ibus-1.0, ibus-data, wl-clipboard, fonts-noto-color-emoji, libwayland-client0, libc6
+Recommends: fonts-jetbrains-mono
+Filename: pool/main/g/gurim-emojis/gurim-emojis_1.0.5_amd64.deb
+Size: 19220
+MD5sum: 4ba17070adba59d4602aa75bb4249c43
+SHA1: 39218bfe26ba0e3af76421f28704ae9cb4b1a2a4
+SHA256: 659f09c01aed9a357ad3de91a9b42e837e11f58c869a8493a7f34152070dfa0f
+SHA512: 89d089b893367eff9ba25535f5de997574d6d1b236071ad9999ba7a2afaf8d4aeb94ac82a56473319bba44fdbb959b3e54acfd154d91d90745bc74e2af8a023c
 Homepage: https://gurimos.cloud
 Description: Gurim Emojis — painel de emojis que insere com um clique
  Meta+. abre o painel; um clique põe o emoji direto onde você está digitando,
