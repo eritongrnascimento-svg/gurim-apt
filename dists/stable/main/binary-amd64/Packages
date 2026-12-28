@@ -313,6 +313,27 @@ Description: Gurim Calculadora — calculadora do Gurim OS com 27 modos
 
 Package: gurim-camera
 Architecture: all
+Version: 1.0.10
+Priority: optional
+Section: video
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 157
+Depends: python3 (>= 3.9), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, gstreamer1.0-libav, gstreamer1.0-pipewire, gstreamer1.0-gtk3, libzxing3, xdg-user-dirs, gurim-comum
+Recommends: fonts-jetbrains-mono, sound-theme-freedesktop, linux-modules-v4l2loopback-generic | v4l2loopback-dkms
+Filename: pool/main/g/gurim-camera/gurim-camera_1.0.10_all.deb
+Size: 40716
+MD5sum: 8de468d680c27fa3070fb9ed8795f02f
+SHA1: 07e129b82b6e4e41140cba8aa347ec7804e28624
+SHA256: 43561cbd6c32559f07e8e4b80314009434a6c71bc16e17879a42984ea0963761
+SHA512: 2dbceb497af8b6fd5605cb8fd5551772a6739517d54e5e2beed386c8b76076f7bfcc2281d86d0c3f6a42c74a2d39f759b1bb1209e2e0e2c081ab31d72cc4dc4b
+Homepage: https://gurimos.cloud
+Description: Gurim Câmera — webcam do Gurim OS
+ Veja a webcam, tire foto, grave vídeo com microfone e leia QR
+ e código de barras. O texto lido fica copiado para colar num campo.
+ O aplicativo não abre links.
+
+Package: gurim-camera
+Architecture: all
 Version: 1.0.6
 Priority: optional
 Section: video
@@ -701,6 +722,27 @@ MD5sum: b6932176659030b62c9a4a1bf68ae368
 SHA1: a4c507d9116e35418057b20c4d81cd92f9927ddb
 SHA256: 36a620ff2728c48cb47d9599ee6d75003048bf313fd32a28ec6172cbca2ff672
 SHA512: 6f4f794ed732b3eb7d3bf5a65ae6d04501036b46cca77f89e3f687d0c09758bedba04b0ab23e6f5785e9256567ebc2ea4349513a30e0b68d37d0bbbe6c71a906
+Homepage: https://gurimos.cloud
+Description: aparência comum dos aplicativos do Gurim OS
+ Moldura, cores e desfoque usados por todos os aplicativos do Gurim, o
+ aplicativo de Layout da área de trabalho e o Informações do sistema.
+
+Package: gurim-comum
+Architecture: all
+Version: 1.0.4
+Priority: optional
+Protected: yes
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 205
+Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, pciutils
+Recommends: gurim-icones, usbutils, mesa-utils, vulkan-tools, pulseaudio-utils
+Filename: pool/main/g/gurim-comum/gurim-comum_1.0.4_all.deb
+Size: 54732
+MD5sum: 9306bc49ff75b7e4bb7f58a240718c65
+SHA1: 6125bddc8375be712fbca2d423651e643b1a0c44
+SHA256: 53f487c1f7d85dbee8f3192136138da65a40ecb4f4e51e56c2bb025ccd81dd74
+SHA512: b6b5847af24292e7bfc3aae8b340101de54bdc5c613045464e0ab551a3190cff8ad8c798275d7363a96d7780b2e661745623b308e5078244cf05a4faeb1930e5
 Homepage: https://gurimos.cloud
 Description: aparência comum dos aplicativos do Gurim OS
  Moldura, cores e desfoque usados por todos os aplicativos do Gurim, o
@@ -2705,6 +2747,27 @@ MD5sum: 6b662dbf852ada6cbd0ec21c02be0583
 SHA1: 3bd9401cc5920500d2355eadcff94cc549b828da
 SHA256: 3e774a378048a9bafbb9d178cf31f7cfdbe5896253ea1cefe1567341443c2487
 SHA512: 60924bb01ef4bd983c96ba45b7438820e8a2fc71059a21e96c834f9fb9c34e19ec2d33886a400b02ac95babaa80d20d35c8354804d900ef51409f31a25f3feb3
+Homepage: https://github.com/eritongrnascimento-svg/gurim-update
+Description: Atualizações do Gurim OS com avaliação de risco
+ Reúne atualizações do APT, Plasma, Flatpak e apps do Gurim.
+ O usuário escolhe os itens que deseja instalar e pode ver o risco.
+ Também oferece limpeza do sistema e instalação por ISO ou OTA,
+ com verificação da assinatura e do SHA-256 antes de instalar.
+
+Package: gurim-update
+Architecture: all
+Version: 1.6.3.1
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Depends: gurim-archive-keyring, python3, python3-gi, gir1.2-gtk-3.0, python3-cairo, pkexec | policykit-1, rsync, gpgv, apt, debconf, ca-certificates, dpkg-repack
+Recommends: gurim-comum, gir1.2-gtklayershell-0.1, flatpak, gir1.2-flatpak-1.0, kdialog, btrfs-progs, libnotify-bin, squashfs-tools
+Filename: pool/main/g/gurim-update/gurim-update_1.6.3.1_all.deb
+Size: 349268
+MD5sum: b461bd202ea8f545bb5ae2511852b7da
+SHA1: 7c39d941f8f840986409f9deae9bcd85d57fe2e0
+SHA256: 1f19f09da89f278e52b255d747167bca5e7b79122f496956d00395d7ca26fb6d
+SHA512: bbdd5c8e89c0e6b943ba4288c19f9db1dd95a42d93c80b5cc9271e292edbbb5ee16e7f660008e0deffa42ed2809c5557c7c604b0ef6bddb9c2f60326f891ffff
 Homepage: https://github.com/eritongrnascimento-svg/gurim-update
 Description: Atualizações do Gurim OS com avaliação de risco
  Reúne atualizações do APT, Plasma, Flatpak e apps do Gurim.
