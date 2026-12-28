@@ -1169,6 +1169,43 @@ Description: gerenciador de arquivos do Gurim OS (beta)
  É uma versão de testes e não substitui o gerenciador de arquivos do
  sistema.
 
+Package: gurim-files
+Architecture: amd64
+Version: 0.1.0~beta8
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 5754
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.19.3), libwayland-client0 (>= 1.11.0), bubblewrap, gvfs, gvfs-backends, udisks2
+Recommends: xdg-desktop-portal, 7zip, dosfstools, exfatprogs, ffmpeg, gvfs-fuse, heif-thumbnailer, libgsf-bin, librsvg2-bin, ntfs-3g, openssh-client, pkexec, poppler-utils, pulseaudio-utils, squashfs-tools
+Suggests: clamav, wsdd
+Filename: pool/main/g/gurim-files/gurim-files_0.1.0~beta8_amd64.deb
+Size: 1848444
+MD5sum: aebea1ae69b20cce034fc83332ca4b89
+SHA1: d259df31dc7f996fe72c2ed725b36c4bff8a589b
+SHA256: 0f739b62bfc46152bf86973152b1b9f645a9c971141ee8e1e70db7b86da09a99
+SHA512: 084e5438d93b891fceaf4f6bf86bdbe1ad976b926b490d82ac3eddfc51f6aab29dbff4d4c8cf408fe03aef684a0fe07845f72e3772ad0ad1050a964091bf2c70
+Homepage: https://github.com/eritongrnascimento-svg/gurim-files
+Description: gerenciador de arquivos do Gurim OS (beta)
+ Modo Tradicional ou modo Colunas, com abas, tela dividida, visão rápida,
+ etiquetas e as ações do Gurim no menu de contexto.
+ .
+ Conecta a servidores (SFTP, Windows, NAS, WebDAV e FTP), toca áudio e
+ vídeo num mini player, cuida de discos e pendrives e procura vírus e
+ arquivos com defeito.
+ .
+ É também a janela de abrir e salvar dos outros programas, quando é o
+ gerenciador de arquivos padrão.
+ .
+ Cada cópia é gravada num arquivo temporário, relida do disco e comparada
+ antes de receber o nome final. Ao mover entre discos, o original só sai
+ depois disso. Se a energia cair, o programa oferece continuar.
+ .
+ Fork do Colunas, de Fabricio Polito.
+ .
+ É uma versão de testes e não substitui o gerenciador de arquivos do
+ sistema.
+
 Package: gurim-fotos
 Architecture: all
 Version: 1.1.1
