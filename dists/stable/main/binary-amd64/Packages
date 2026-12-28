@@ -2289,6 +2289,37 @@ Description: Gurim Teclado para instalações do Gurim OS
  Atualiza o aplicativo integrado ao Gurim OS e seu ícone.
  Requer os componentes do Gurim OS incluídos na imagem do sistema.
 
+Package: gurim-terminal
+Architecture: amd64
+Version: 0.1.0~beta2
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 1172
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.19.3), libpango-1.0-0 (>= 1.14.0), libvte-2.91-gtk4-0 (>= 0.75.0), libwayland-client0 (>= 1.11.0)
+Recommends: fonts-jetbrains-mono
+Suggests: openssh-client
+Filename: pool/main/g/gurim-terminal/gurim-terminal_0.1.0~beta2_amd64.deb
+Size: 419736
+MD5sum: 5050a942f67755bced0cba0a7eca2ef8
+SHA1: 049334fb864757ce5329fd5b5a418b6b4e4e7337
+SHA256: 15df19032103cd9decfaccbbce621fd392810960f8d3da4b2a5f08723a88cdab
+SHA512: 76e4af240b1e55d61ec4d335484b13fca8400b35da47ef2765a956811f5c727f07be64ae50bdb6a4217404280ba0322f81deefe5f745fb0acea125474d044f71
+Homepage: https://gurimos.cloud
+Description: terminal do Gurim OS (beta)
+ Abas, divisões, busca, cores sempre legíveis e aparência do Gurim.
+ .
+ Confere o que é colado: retira caracteres escondidos, mostra textos de
+ várias linhas e avisa sobre comandos que baixam e executam.
+ .
+ Mostra quando o terminal está com poder de administrador, em outro
+ computador ou esperando uma senha.
+ .
+ Não atende endereços vindos do navegador nem recebe comandos de outros
+ programas.
+ .
+ É uma versão de testes e não substitui o terminal do sistema.
+
 Package: gurim-update
 Architecture: all
 Version: 1.1.1

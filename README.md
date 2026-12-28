@@ -85,6 +85,7 @@ Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 | `gurim-davinci` | Gurim DaVinci, instala o DaVinci Resolve a partir do pacote oficial baixado por você |
 | `gurim-emojis` | Gurim Emojis, seletor de emojis |
 | `gurim-files` | Gurim Files, gerenciador de arquivos com cópia conferida no disco (beta, opcional). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-files). |
+| `gurim-terminal` | Gurim Terminal, terminal com abas, divisões e conferência do que é colado (beta, opcional). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-terminal). |
 | `gurim-gpu` | Gurim GPU, monitor e ajustes da placa de vídeo |
 | `gurim-icones` | Gurim Ícones, temas de ícones claro e escuro |
 | `gurim-jogos` | Gurim Jogos, modo jogo, Proton e discos |
