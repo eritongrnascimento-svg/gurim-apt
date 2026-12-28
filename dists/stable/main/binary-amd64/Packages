@@ -2357,6 +2357,37 @@ Description: terminal do Gurim OS (beta)
  .
  É uma versão de testes e não substitui o terminal do sistema.
 
+Package: gurim-terminal
+Architecture: amd64
+Version: 0.1.0~beta3
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 1456
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.19.3), libpango-1.0-0 (>= 1.14.0), libvte-2.91-gtk4-0 (>= 0.75.0), libwayland-client0 (>= 1.11.0)
+Recommends: fonts-jetbrains-mono
+Suggests: openssh-client
+Filename: pool/main/g/gurim-terminal/gurim-terminal_0.1.0~beta3_amd64.deb
+Size: 520280
+MD5sum: 550c50f5796db2a72076a8a8a4817d5f
+SHA1: 56382dbed9680f9b3bb58c78e6aa77c798d01955
+SHA256: b87aaf8ab9bbc1314a98149f7761bf795691141ff3e7f5b52ea25740c16fbf3f
+SHA512: 9c9702771aee51ec39484f64be501d67419bb1a13c505abf5ba9a7d17aa6fbfec4fc554031e66d6ac99ad6b2df5f0c09419526e294e63b76f9eb87ffd883197d
+Homepage: https://gurimos.cloud
+Description: terminal do Gurim OS (beta)
+ Abas, divisões, busca, cores sempre legíveis e aparência do Gurim.
+ .
+ Confere o que é colado: retira caracteres escondidos, mostra textos de
+ várias linhas e avisa sobre comandos que baixam e executam.
+ .
+ Mostra quando o terminal está com poder de administrador, em outro
+ computador ou esperando uma senha.
+ .
+ Não atende endereços vindos do navegador nem recebe comandos de outros
+ programas.
+ .
+ É uma versão de testes e não substitui o terminal do sistema.
+
 Package: gurim-update
 Architecture: all
 Version: 1.1.1
