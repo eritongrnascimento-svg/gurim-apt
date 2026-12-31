@@ -2686,6 +2686,27 @@ Description: Gurim Store application catalog
  Browse, find, install and update applications from APT, Flatpak and local
  Debian, RPM and AppImage packages.
 
+Package: gurim-store
+Architecture: all
+Version: 0.8.5
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Depends: python3 (>= 3.10), python3-gi, squashfs-tools, gir1.2-gtk-3.0, gir1.2-flatpak-1.0, pkexec | policykit-1, gir1.2-appstream-1.0, appstream, gir1.2-packagekitglib-1.0, packagekit, flatpak, apt, python3-apt
+Recommends: alien, fakeroot, rpm
+Breaks: lume-store (<< 0.7.2~)
+Replaces: lume-store (<< 0.7.2~)
+Filename: pool/main/g/gurim-store/gurim-store_0.8.5_all.deb
+Size: 55738
+MD5sum: ba67f2c60429f841a8f965bc4269836a
+SHA1: 236effab0c25c8f970666d9dd46f727226b9a548
+SHA256: d35386414ec292b84a0072ba24468040804c3458f99c736dd1ef63174febd129
+SHA512: b0547c984ba9fb4ac7604581844902603c1b56cf29b64b4963f8f4db38e4a34dd96c138f96cca98134acbf5dad49fd03daa7fca1c74322320f761414ffe3b632
+Homepage: https://github.com/eritongrnascimento-svg/gurim-store
+Description: Gurim Store application catalog
+ Browse, find, install and update applications from APT, Flatpak and local
+ Debian, RPM and AppImage packages.
+
 Package: gurim-teclado
 Architecture: all
 Version: 1.0.0
