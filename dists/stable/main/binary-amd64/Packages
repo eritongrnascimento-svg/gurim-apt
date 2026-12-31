@@ -956,6 +956,27 @@ Description: Desktop Manager, as áreas de trabalho do Gurim OS
  desligada some da tela de entrada e continua instalada. Uma das duas fica
  sempre ligada. Remover este programa faz as duas voltarem a aparecer.
 
+Package: gurim-desktop-manager
+Architecture: all
+Version: 0.1.0~alfa2
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 146
+Depends: apt, gir1.2-gdkpixbuf-2.0, gir1.2-gtk-3.0, gurim-comum (>= 1.0.4), librsvg2-common, pkexec, polkitd, python3 (>= 3.12), python3-gi, python3-gi-cairo, systemd
+Recommends: libnotify-bin
+Filename: pool/main/g/gurim-desktop-manager/gurim-desktop-manager_0.1.0~alfa2_all.deb
+Size: 30760
+MD5sum: d69f85090cd7d674e5227c787232762f
+SHA1: f7718cbdf302d48bc47e833bb5d77cb7981d2248
+SHA256: 06d949d19cb8ded61cbbf4e97e04f155d55bec75114f6157daca92ad1ad667f4
+SHA512: 21eb3c831b616c7be995cb111bf92c9288a630e9bf1269666817f9899d6f16aeaf7b8f5bfacfaead6b154f119d723242d1f18163ef97855f0350c6c4b0700325
+Homepage: https://gurimos.cloud
+Description: Desktop Manager, as áreas de trabalho do Gurim OS
+ Instala, liga, desliga e escolhe entre o Gurim Desktop e o KDE Plasma. A área
+ desligada some da tela de entrada e continua instalada. Uma das duas fica
+ sempre ligada. Remover este programa faz as duas voltarem a aparecer.
+
 Package: gurim-desktop
 Architecture: amd64
 Version: 0.1.0~beta2.8
