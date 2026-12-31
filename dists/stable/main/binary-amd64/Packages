@@ -935,6 +935,27 @@ Description: instala o DaVinci Resolve no Gurim OS
  DaVinci Resolve é marca da Blackmagic Design Pty. Ltd., que não tem
  ligação com este projeto.
 
+Package: gurim-desktop-manager
+Architecture: all
+Version: 0.1.0~alfa1
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 145
+Depends: apt, gir1.2-gdkpixbuf-2.0, gir1.2-gtk-3.0, gurim-comum (>= 1.0.4), librsvg2-common, pkexec, polkitd, python3 (>= 3.12), python3-gi, python3-gi-cairo, systemd
+Recommends: libnotify-bin
+Filename: pool/main/g/gurim-desktop-manager/gurim-desktop-manager_0.1.0~alfa1_all.deb
+Size: 30524
+MD5sum: 1bb30d6e80ec5f2bfa7d17199a197638
+SHA1: 579e0814ad09b31e725b297cef703825a6812cef
+SHA256: ce908f21e9f31f164a7b4892ec15a4aa0d5bcc00e02e95a3926ce3ca572d6d81
+SHA512: 506d11c2edad523511ab29b445bd413a73cb3ae3ce3365c4866cc37e8fc530294fc424f6d361687195e02977164a6943b777c2051fed8706b665b564f8b22cd3
+Homepage: https://gurimos.cloud
+Description: Desktop Manager, as áreas de trabalho do Gurim OS
+ Instala, liga, desliga e escolhe entre o Gurim Desktop e o KDE Plasma. A área
+ desligada some da tela de entrada e continua instalada. Uma das duas fica
+ sempre ligada. Remover este programa faz as duas voltarem a aparecer.
+
 Package: gurim-desktop
 Architecture: amd64
 Version: 0.1.0~beta2.8
