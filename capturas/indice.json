@@ -149,5 +149,11 @@
  "gurim-action": [
   "1.jpg",
   "2.jpg"
+ ],
+ "gurim-safe": [
+  "1.jpg",
+  "2.jpg",
+  "3.jpg",
+  "4.jpg"
  ]
 }
