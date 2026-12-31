@@ -1,3 +1,31 @@
+Package: gurim-action
+Architecture: amd64
+Version: 0.1.0~beta1
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 1899
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.19.3), libgtk4-layer-shell0 (>= 1.0.2), libpango-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.11.0), pulseaudio-utils
+Recommends: network-manager, fonts-jetbrains-mono
+Suggests: gurim-monitor
+Filename: pool/main/g/gurim-action/gurim-action_0.1.0~beta1_amd64.deb
+Size: 675256
+MD5sum: e05e780c79d7ca3b191f0a5cf801183a
+SHA1: 986c11872256d4d9c9d54ef8cbd2ebaf3069e6e5
+SHA256: 87d6ecd11b312c48c3f9a1d60ad13a16245fed154801a0eba526bb65d0a62a4c
+SHA512: 9b3c8bdec985ca71a9d55940396a26346b20b12e511bbb0b89773d34608fb46ac6d0f8b0716d547adee6c4f657adb2e91721849d0e18a9e58480c715d069e934
+Homepage: https://gurimos.cloud
+Description: barra inteligente do Gurim OS (beta)
+ Abre com Alt + Espaço e responde ao que se digita: abre programas e
+ arquivos, faz contas, cria lembretes e controla o som, as redes, o
+ Bluetooth, a tela, o tema, a música e a energia.
+ .
+ Mostra o uso do processador, da memória e da placa de vídeo e quais
+ programas pesam mais.
+ .
+ O que desliga, encerra ou apaga pede confirmação. O que se digita fica no
+ computador; só a pesquisa na web abre o navegador.
+
 Package: gurim-agenda
 Architecture: all
 Version: 1.0.1
@@ -806,6 +834,27 @@ MD5sum: 9306bc49ff75b7e4bb7f58a240718c65
 SHA1: 6125bddc8375be712fbca2d423651e643b1a0c44
 SHA256: 53f487c1f7d85dbee8f3192136138da65a40ecb4f4e51e56c2bb025ccd81dd74
 SHA512: b6b5847af24292e7bfc3aae8b340101de54bdc5c613045464e0ab551a3190cff8ad8c798275d7363a96d7780b2e661745623b308e5078244cf05a4faeb1930e5
+Homepage: https://gurimos.cloud
+Description: aparência comum dos aplicativos do Gurim OS
+ Moldura, cores e desfoque usados por todos os aplicativos do Gurim, o
+ aplicativo de Layout da área de trabalho e o Informações do sistema.
+
+Package: gurim-comum
+Architecture: all
+Version: 1.0.5
+Priority: optional
+Protected: yes
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 207
+Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, pciutils
+Recommends: gurim-icones, usbutils, mesa-utils, vulkan-tools, pulseaudio-utils
+Filename: pool/main/g/gurim-comum/gurim-comum_1.0.5_all.deb
+Size: 55240
+MD5sum: 3a2b36ec5a8cf484f6efa404c3a4618e
+SHA1: 864f57c22f286ff47f3ebdbb289a7bbbde90e469
+SHA256: 16dbde0730c8523b3fa247648e6240e9e2d81eacf0e4b565c9ab2c6d8ba2bbe6
+SHA512: a91b762a77249259ccaaadf6f180a26f02eb3de5bfe43935b2d2aaccc8a583cd454e85259a4c71685db404cf379546d92032bdfa0361cdd35408a67d8f5e58cc
 Homepage: https://gurimos.cloud
 Description: aparência comum dos aplicativos do Gurim OS
  Moldura, cores e desfoque usados por todos os aplicativos do Gurim, o
@@ -3280,6 +3329,25 @@ MD5sum: d6a0ec6df771bd7e07ff2d16e4c48961
 SHA1: 1d0fb90a88ea773aefc3c8e46e6296266e31d9de
 SHA256: af1481af6fb2b5a0ec16faeb1493195e6273aa9204485acd51b136b388d1a5c3
 SHA512: 2ebce73611d357565998072ea94c6e0f803ca35c2e2d7c2cf78108051fe210793407c87915cf1df6ed18b4b8badc2763006aef6462ee7a4268dfc09d2fbdc606
+Homepage: https://gurimos.cloud
+Description: Shell e dock do Gurim OS para KDE Plasma
+ Pílula no topo da tela com relógio, notificações, mídia e bandeja.
+ Inclui central de controle e uma dock na borda inferior no Plasma 6.6.
+
+Package: ilha
+Architecture: amd64
+Version: 0.3.0~gurim17
+Priority: optional
+Section: kde
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Depends: kio6, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6bluezqt6 (>= 6.0.0), libkf6calendarcore6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6holidays6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6pulseaudioqt5 (>= 1.6.0), libkf6runner6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkwaylandclient6 (>= 4:6.1.0), liblayershellqtinterface6 (>= 6.6.0), libpipewire-0.3-0t64 (>= 0.3.1), libpulse0 (>= 0.99.1), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libxcb1, qml6-module-qtquick, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-dialogs, qml6-module-qtcore, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtquick-window, geoclue-2.0, qt6-image-formats-plugins, kdialog
+Recommends: kimageformat6-plugins, qml6-module-org-kde-desktop, kio-extras
+Filename: pool/main/i/ilha/ilha_0.3.0~gurim17_amd64.deb
+Size: 2476976
+MD5sum: 654b7e1ae0a216c986e87bf2e9e3b0b4
+SHA1: 6730d4d8e8e2f9595fc618714fb36acdff00d825
+SHA256: 2f4bfaf81ea44c5015ba281185e787e8e66e8c56a3f9dced717dd7bb2e597f1c
+SHA512: 2b6d29413c06c8f9b4016f28db4fc933175f0dde38143231bba8d9f4b2ff7c1ba3331f87409fbb2ecd15eaecde19bf97f38850ed41d690b88eb361348ef7d6f7
 Homepage: https://gurimos.cloud
 Description: Shell e dock do Gurim OS para KDE Plasma
  Pílula no topo da tela com relógio, notificações, mídia e bandeja.
