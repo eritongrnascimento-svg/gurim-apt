@@ -155,5 +155,18 @@
   "2.jpg",
   "3.jpg",
   "4.jpg"
+ ],
+ "gurim-desktop": [
+  "1.jpg",
+  "2.jpg",
+  "3.jpg",
+  "4.jpg",
+  "5.jpg"
+ ],
+ "gurim-login": [
+  "1.jpg"
+ ],
+ "gurim-pin": [
+  "1.jpg"
  ]
 }

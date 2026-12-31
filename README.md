@@ -88,6 +88,9 @@ Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 | `gurim-terminal` | Gurim Terminal, terminal com abas, divisões e conferência do que é colado (beta, opcional). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-terminal). |
 | `gurim-action` | Gurim Action, barra inteligente que abre com Alt + Espaço: programas, arquivos e controles do sistema (beta, opcional). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-action). |
 | `gurim-safe` | Gurim Safe (alfa), cofre de senhas em KDBX 4, só neste computador. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-desktop/tree/main/gurim-safe) |
+| `gurim-desktop` | Gurim Desktop Environment (beta), área de trabalho opcional do Gurim OS, ao lado do Plasma. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-desktop) |
+| `gurim-login` | Gurim Login (beta), tela de entrada do Gurim OS. Instalar não troca a tela: `sudo gurim-login ativar`. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-desktop) |
+| `gurim-pin` | Gurim PIN (beta), entrar e desbloquear a tela com PIN. Só liga quando você cria um. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-desktop) |
 | `gurim-gpu` | Gurim GPU, monitor e ajustes da placa de vídeo |
 | `gurim-icones` | Gurim Ícones, temas de ícones claro e escuro |
 | `gurim-jogos` | Gurim Jogos, modo jogo, Proton e discos |
