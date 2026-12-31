@@ -2369,6 +2369,27 @@ Description: Gurim Recovery — recuperação do boot do Gurim OS
  arquivos de boot, reinstala GRUB e kernel e deixa o Gurim OS para a próxima
  inicialização. O terminal só existe como saída de emergência.
 
+Package: gurim-safe
+Architecture: all
+Version: 0.1.0~alfa1
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 262
+Depends: gir1.2-gtk-3.0, gurim-comum (>= 1.0.4), libpam-modules, libpam-runtime, python3 (>= 3.12), python3-cryptography (>= 44), python3-gi, python3-gi-cairo, python3-pykeepass (>= 4.1), python3-pyotp, python3-zxcvbn, systemd
+Recommends: gir1.2-gtklayershell-0.1, gurim-desktop
+Filename: pool/main/g/gurim-safe/gurim-safe_0.1.0~alfa1_all.deb
+Size: 60496
+MD5sum: 8cbdbc7a42c4d0af1d4fba7ef72feae3
+SHA1: d39c0d24fa40baae40ac1fb773386ea149766477
+SHA256: 0373007c252037030422387beeb2b4832b00197234a99f892c6e6bb627be93a7
+SHA512: 64aa25c5b14bc6f9642eaad5cc30cb33c5d6fa930afdcb1bb09fb2e378e3f32b132e5c6bc9eeb8b9d7f108e48e3149a3b9132f003ae353f90ca24a8fd9a578e2
+Homepage: https://gurimos.cloud
+Description: Gurim Safe, o cofre de senhas do Gurim OS
+ Guarda as senhas da pessoa e as dos programas em arquivos KDBX 4, o mesmo
+ formato do KeePass, só neste computador. No Gurim Desktop atende os programas
+ no lugar do GNOME Keyring e do KWallet, sem apagar nem mudar o que há neles.
+
 Package: gurim-smart
 Architecture: all
 Version: 1.0.0
