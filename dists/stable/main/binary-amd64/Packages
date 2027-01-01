@@ -979,6 +979,29 @@ Description: Desktop Manager, as áreas de trabalho do Gurim OS
 
 Package: gurim-desktop
 Architecture: amd64
+Version: 0.1.0~beta2.10
+Priority: optional
+Section: x11
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 69638
+Depends: libc6 (>= 2.43), libcairo2 (>= 1.2.4), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.119), libegl1, libeis1 (>= 1.0.901), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.3), libgles2, libglib2.0-0t64 (>= 2.52.0), libinih1 (>= 40), libinput10 (>= 1.26.0), libjemalloc2 (>= 5.0.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libpipewire-0.3-0t64 (>= 0.3.34), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libstdc++6 (>= 14), libsystemd0 (>= 243), libtomlplusplus3t64 (>= 3.2.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.24.0), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-present0, libxcb-randr0 (>= 1.3), libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-xfixes0 (>= 1.15), libxcb-xinput0 (>= 1.17.0), libxcb1 (>= 1.6), libxkbcommon0 (>= 1.12.3), gir1.2-gtk-3.0, gir1.2-gtk-4.0, gir1.2-gtk4sessionlock-1.0, gir1.2-gtklayershell-0.1, gir1.2-polkit-1.0, grim, gurim-comum (>= 1.0.5), ilha (>= 0.3.0~gurim16), libglib2.0-bin, libgtk4-layer-shell0, libnotify-bin, libpam0g, libpython3.14, pkexec, policykit-1-gnome, polkitd, procps, python3, python3-gi, python3-gi-cairo, slurp, swaybg, swayidle, swaylock, wireplumber, wl-clipboard, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, xwayland
+Recommends: cups-client, cups-pk-helper, ddcutil, gammastep
+Conflicts: umbriel
+Filename: pool/main/g/gurim-desktop/gurim-desktop_0.1.0~beta2.10_amd64.deb
+Size: 5399372
+MD5sum: ab0f15a91878f8f25b1a32230a8bbb2f
+SHA1: 2209ae623f8ae3d4e284c42bd37c4a06c10e6ca4
+SHA256: 43b871e66d77271f13c4d0a8327958186c012f5770cd0a4bef27f31a9b2abbd8
+SHA512: b90a948c5609e65687c12503a3d5935fe370f36be3b1bd7ece2c67d833c12bb2ecd373aab3e0b7c1b9581c58194d81163a081b4ac983997e8b059c73c5057a17
+Homepage: https://github.com/eritongrnascimento-svg/gurim-desktop
+Description: Gurim Desktop Environment (GDE), a área de trabalho do Gurim OS (beta)
+ Sessão de área de trabalho opcional, que aparece na tela de entrada ao lado do
+ Plasma. Une a Gurim Shell ao compositor Umbriel, sem usar o KWin.
+ .
+ Versão beta: o Plasma continua instalado, ao lado.
+
+Package: gurim-desktop
+Architecture: amd64
 Version: 0.1.0~beta2.8
 Priority: optional
 Section: x11
@@ -1902,6 +1925,27 @@ Description: Gurim Leitor — livros e a Bíblia
 
 Package: gurim-login
 Architecture: all
+Version: 0.1.0~beta2.10
+Priority: optional
+Section: x11
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 692
+Depends: gir1.2-gdkpixbuf-2.0, gir1.2-gtk-3.0, gurim-comum, pkexec, python3, python3-gi, sddm, qml6-module-qtquick, qml6-module-qtquick-effects, qt6-svg-plugins | libqt6svg6
+Recommends: fonts-inter, plymouth
+Filename: pool/main/g/gurim-login/gurim-login_0.1.0~beta2.10_all.deb
+Size: 472556
+MD5sum: f19d5867dee077df6d18e7ede3f8a278
+SHA1: 00760b02f033726ceb7e1a288c089690e4f4a900
+SHA256: e6c8c0583e23f21f248f80a58ffae7815767d484b7c43de4e6da821eeb9dd8d5
+SHA512: c1845866867f9060d8c013ccd449dccecb96b6400ba89715f6ac90c8050d597300b41743ae9964290164bce95152d47f9687625f527a74205d03ddd3585f249b
+Homepage: https://github.com/eritongrnascimento-svg/gurim-desktop
+Description: Tela de entrada do Gurim OS (beta)
+ Tela do Gurim Login com seletor de sessões. Serve para o Plasma e para o
+ Gurim Desktop. Instalar não troca a tela: quem troca é
+ "sudo gurim-login ativar", e "sudo gurim-login voltar" desfaz.
+
+Package: gurim-login
+Architecture: all
 Version: 0.1.0~beta2.8
 Priority: optional
 Section: x11
@@ -2204,6 +2248,30 @@ Description: Gurim Pendrive — grava imagens e formata pendrives
  zeros. Discos internos nunca aparecem. Tudo pelo UDisks2: o app não roda
  como root.
  Item "Gravar no pendrive" no menu do Dolphin. Substitui o mintstick.
+
+Package: gurim-pin
+Architecture: all
+Version: 0.1.0~beta2.10
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 15
+Depends: libpam-modules, pkexec, polkitd, python3, systemd
+Enhances: sddm, swaylock
+Filename: pool/main/g/gurim-pin/gurim-pin_0.1.0~beta2.10_all.deb
+Size: 7376
+MD5sum: df4faf9d03c14fd17a66dde8cf48ffaf
+SHA1: fc2bd80d6c4fdeb41d0113a4683597ecdd991e79
+SHA256: 3f90f708cba610eb554167feb4ac51fba6a4ef97601226d2e384f440cd47e28f
+SHA512: 0021949ef6e280082a1d2f03b5d084db8e6cc5727dec6039e9df9eaf73898f7a1b34bec98ef31b40e722ead967e0d1821cb9b12ea3d4ff02076821218226c7a1
+Homepage: https://github.com/eritongrnascimento-svg/gurim-desktop
+Description: PIN para entrar no Gurim OS e desbloquear a tela (beta)
+ Permite entrar e desbloquear a tela com um PIN de 4 a 12 números. A senha
+ continua funcionando nos mesmos lugares e é a única aceita pelo sudo e pelos
+ pedidos de administrador.
+ .
+ Instalar não muda nada: o PIN só liga quando a pessoa cria um, e remover o
+ pacote devolve a entrada como era.
 
 Package: gurim-pin
 Architecture: all
