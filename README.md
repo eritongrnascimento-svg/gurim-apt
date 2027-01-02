@@ -88,6 +88,9 @@ Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 | `gurim-terminal` | Gurim Terminal, terminal com abas, divisões e conferência do que é colado (beta, opcional). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-terminal). |
 | `gurim-action` | Gurim Action, barra inteligente que abre com Alt + Espaço: programas, arquivos e controles do sistema (beta, opcional). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-action). |
 | `gurim-safe` | Gurim Safe (alfa), cofre de senhas em KDBX 4, só neste computador. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-desktop/tree/main/gurim-safe) |
+| `gurim-leitor-tela` | Gurim Leitor de Tela, lê em voz alta o que está na tela, sem internet (opcional). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-acessibilidade). |
+| `gurim-voz` | Gurim Voz, fala em português para o leitor de tela e para os programas que falam pelo sistema. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-acessibilidade/tree/main/voz). |
+| `gurim-voz-faber` | Voz Faber para o Gurim Voz (CC0) |
 | `gurim-desktop-manager` | Desktop Manager (alfa), instala, liga e desliga o Gurim Desktop e o Plasma. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-desktop/tree/main/gurim-desktop-manager) |
 | `gurim-desktop` | Gurim Desktop Environment (beta), área de trabalho opcional do Gurim OS, ao lado do Plasma. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-desktop) |
 | `gurim-login` | Gurim Login (beta), tela de entrada do Gurim OS. Instalar não troca a tela: `sudo gurim-login ativar`. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-desktop) |

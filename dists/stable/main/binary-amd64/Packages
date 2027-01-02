@@ -1899,6 +1899,26 @@ Homepage: https://gurimos.cloud
 Description: Bíblia em português para o Gurim Leitor
  Bíblia Livre: Copyright © 2018 Diego Santos, Mario Sérgio e Marco Teles (sites.google.com/site/biblialivre). Licença Creative Commons Atribuição 3.0 Brasil (CC BY 3.0 BR): reprodução permitida desde que mencionados fonte e autores. Texto USFM do eBible.org.
 
+Package: gurim-leitor-tela
+Architecture: all
+Version: 0.2.1
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 60
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-3.0, gir1.2-atspi-2.0, at-spi2-core, python3-speechd, speech-dispatcher, speech-dispatcher-espeak-ng, gurim-comum, gurim-voz (>= 0.1.1)
+Filename: pool/main/g/gurim-leitor-tela/gurim-leitor-tela_0.2.1_all.deb
+Size: 17092
+MD5sum: 8ef9088ec1b71488c43652d267849668
+SHA1: ed3217f17676182eaec2c37a8970319fbe8eee27
+SHA256: ddd2b0112a331147655b968c10dab280a436f7ae6a5d60d5c32ee54775462283
+SHA512: 874644abf39d00ae897eb8f4020375f5f9d2f39ff3dfb1dedbc832f858d5f8682dd9237cc72ec16142ee9bc9087256122359d45869cf5f44dc49fd185e9f2626
+Homepage: https://gurimos.cloud
+Description: Gurim Leitor de Tela - lê em voz alta o que está na tela
+ Fala a janela, o item em foco, o texto digitado e as notificações, lê a página
+ inteira e anda por títulos e links, em português.
+ Nada do que é lido sai do computador.
+
 Package: gurim-leitor
 Architecture: all
 Version: 1.0.0
@@ -3576,6 +3596,47 @@ Description: Atualizações do Gurim OS com avaliação de risco
  O usuário escolhe os itens que deseja instalar e pode ver o risco.
  Também oferece limpeza do sistema e instalação por ISO ou OTA,
  com verificação da assinatura e do SHA-256 antes de instalar.
+
+Package: gurim-voz-faber
+Architecture: all
+Version: 0.1.1
+Priority: optional
+Section: sound
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 81100
+Filename: pool/main/g/gurim-voz-faber/gurim-voz-faber_0.1.1_all.deb
+Size: 65178028
+MD5sum: 17c316d3f9e76bff44f7ac909138b023
+SHA1: 825eb245c9bbf462a80b0f81cf133aa05dd69aed
+SHA256: b656f4d9d754517647224ae367ac8fc1ea9313555e58e20ea6cbf96a7b01712f
+SHA512: 7b4b360b2d24ed7fbee452a8ea1c02d6c0a89b52c18de942ae3016d665f10cd9ea6e5181a6c347aca6fc158ccc21ed69954907af236ed2c0fd8df26977a7f634
+Homepage: https://gurimos.cloud
+Description: Voz Faber para o Gurim Voz
+ Voz masculina em português do Brasil, do projeto Piper, treinada com gravações
+ de domínio público (CC0).
+
+Package: gurim-voz
+Architecture: amd64
+Version: 0.1.1
+Priority: optional
+Section: sound
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 44
+Depends: libc6 (>= 2.38), libonnxruntime1.23, libespeak-ng1, libpulse0, python3 (>= 3.9)
+Recommends: gurim-voz-faber (>= 0.1.1)
+Breaks: gurim-voz-faber (<< 0.1.1)
+Filename: pool/main/g/gurim-voz/gurim-voz_0.1.1_amd64.deb
+Size: 14924
+MD5sum: a39404f2a2f899f903639d14b6854eb5
+SHA1: b92729ec6bc35176c162804f881968af86b6e789
+SHA256: af1554059db250bece90f39749d43997cf8da5ae10df4867223c5f7b381977bd
+SHA512: 23d8bfc6435cfd2828b260adff3d39dc77170566373e9fc88a371307bb338bd7d7bc618c4b10eb6c6ae7e0f115db62892f7abd8d4a38fb10bccdc22e5a14a4a6
+Homepage: https://gurimos.cloud
+Description: Gurim Voz - fala em português, sem internet
+ Motor de voz usado pelo Gurim Leitor de Tela e pelos programas que falam pelo
+ sistema, com a voz natural Faber ou a voz
+ leve do eSpeak. O texto é falado no próprio
+ computador: nada é gravado nem enviado.
 
 Package: ilha
 Architecture: amd64
