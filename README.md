@@ -73,6 +73,7 @@ Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 | `gurim-monitor` | Gurim Monitor, monitor do sistema e otimizador de memória |
 | `gurim-archive` | Gurim Archive, compactador (zip, 7z, rar, tar…) |
 | `gurim-smart` | Gurim Smart, troca de arquivos com o app do celular e o celular como webcam |
+| `gurim-compartilhar` | Gurim Compartilhar, pastas na rede da casa com Windows, Mac, Linux e celular. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-compartilhar). |
 | `gurim-camera` | Gurim Câmera, foto, vídeo, leitor de códigos e câmera virtual (OBS, Zoom, Teams, navegador) |
 | `gurim-captura` | Gurim Captura, foto e vídeo da tela com marcação ao vivo, leitura de texto e tradução |
 | `gurim-notepad` | Gurim NotePad, editor de texto e código em abas, com 20 linguagens |
@@ -88,6 +89,7 @@ Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 | `gurim-terminal` | Gurim Terminal, terminal com abas, divisões e conferência do que é colado (beta, opcional). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-terminal). |
 | `gurim-action` | Gurim Action, barra inteligente que abre com Alt + Espaço: programas, arquivos e controles do sistema (beta, opcional). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-action). |
 | `gurim-safe` | Gurim Safe (alfa), cofre de senhas em KDBX 4, só neste computador. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-desktop/tree/main/gurim-safe) |
+| `gurim-familia` | Gurim Família (alfa), controle dos pais: tempo de uso, internet e aplicativos por conta de criança. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-familia). |
 | `gurim-leitor-tela` | Gurim Leitor de Tela, lê em voz alta o que está na tela, sem internet (opcional). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-acessibilidade). |
 | `gurim-voz` | Gurim Voz, fala em português para o leitor de tela e para os programas que falam pelo sistema. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-acessibilidade/tree/main/voz). |
 | `gurim-voz-faber` | Voz Faber para o Gurim Voz (CC0) |
@@ -97,8 +99,10 @@ Achou uma falha? Veja [SECURITY.md](SECURITY.md).
 | `gurim-pin` | Gurim PIN (beta), entrar e desbloquear a tela com PIN. Só liga quando você cria um. [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-desktop) |
 | `gurim-gpu` | Gurim GPU, monitor e ajustes da placa de vídeo |
 | `gurim-icones` | Gurim Ícones, temas de ícones claro e escuro |
+| `gurim-wallpapers` | Papéis de parede do Gurim OS em 4K, com modo dinâmico (imagens CC BY-SA 4.0). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-wallpapers). |
 | `gurim-jogos` | Gurim Jogos, modo jogo, Proton e discos |
 | `gurim-teclado` | Gurim Teclado, luz e ajustes do teclado |
+| `gurim-teclado-virtual` | Gurim Teclado Virtual, teclado na tela para toque e acessibilidade, com sugestão de palavras no próprio computador (opcional). [Código-fonte](https://github.com/eritongrnascimento-svg/gurim-acessibilidade/tree/main/teclado). |
 | `nexus-boot` | Nexus Boot, gerenciador de inicialização UEFI |
 | `lintrucks-vtc` | LinTrucks VTC |
 | `pdv-pro` | PDV PRO |

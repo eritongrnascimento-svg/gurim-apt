@@ -736,6 +736,26 @@ Description: Gurim Certificados: certificado digital no Gurim OS
  são instaladas pelo próprio app quando faltam.
  Requer os componentes do Gurim OS incluídos na imagem do sistema.
 
+Package: gurim-compartilhar
+Architecture: all
+Version: 0.1.1
+Priority: optional
+Section: net
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 52
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-3.0, gurim-comum, pkexec
+Suggests: samba
+Filename: pool/main/g/gurim-compartilhar/gurim-compartilhar_0.1.1_all.deb
+Size: 11572
+MD5sum: d4b4a9df073b24ef3f080bbd9d22d831
+SHA1: 82cdaa848984d37eec13101b93ef2293fd8927c5
+SHA256: c0005a8c685f36e990f26615d2a201bb9b1df34e416a537ad0c025a6b4653088
+SHA512: 459d2369634dde4769a3770cb37e36ac18bdb4a6a8eddb7d328d83357f95ceda82de3728d7ee08bfe96206cb8f7f85a1bb761f26a7a4a61a8490b8df4c50b68f
+Homepage: https://gurimos.cloud
+Description: Gurim Compartilhar - pastas na rede da casa
+ Compartilha pastas com Windows, Mac, Linux e celular na mesma rede, com senha
+ ou sem. O Samba é instalado só quando a primeira pasta é compartilhada.
+
 Package: gurim-comum
 Architecture: all
 Version: 1.0.0
@@ -855,6 +875,27 @@ MD5sum: 3a2b36ec5a8cf484f6efa404c3a4618e
 SHA1: 864f57c22f286ff47f3ebdbb289a7bbbde90e469
 SHA256: 16dbde0730c8523b3fa247648e6240e9e2d81eacf0e4b565c9ab2c6d8ba2bbe6
 SHA512: a91b762a77249259ccaaadf6f180a26f02eb3de5bfe43935b2d2aaccc8a583cd454e85259a4c71685db404cf379546d92032bdfa0361cdd35408a67d8f5e58cc
+Homepage: https://gurimos.cloud
+Description: aparência comum dos aplicativos do Gurim OS
+ Moldura, cores e desfoque usados por todos os aplicativos do Gurim, o
+ aplicativo de Layout da área de trabalho e o Informações do sistema.
+
+Package: gurim-comum
+Architecture: all
+Version: 1.0.7
+Priority: optional
+Protected: yes
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 273
+Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, pciutils
+Recommends: gurim-icones, usbutils, mesa-utils, vulkan-tools, pulseaudio-utils
+Filename: pool/main/g/gurim-comum/gurim-comum_1.0.7_all.deb
+Size: 71568
+MD5sum: 5361578055a72c882a541595433abecc
+SHA1: 3661ef6f4ec8e9818aa7fcdc7cdd3557a4fd3424
+SHA256: 19a155838706ddeb90e2ff445f70166b35c416fa34518ec2fe5b64cff296a840
+SHA512: 143e9f8f88864f2027980b5ef397a119ad4915d0c351cf0e2ec94d5697591c3bee4ca5f6b980800ced7b97ab3431c448796f1697903d812e2bb49f9015f66ac4
 Homepage: https://gurimos.cloud
 Description: aparência comum dos aplicativos do Gurim OS
  Moldura, cores e desfoque usados por todos os aplicativos do Gurim, o
@@ -1329,6 +1370,25 @@ Description: Gurim Emojis — painel de emojis que insere com um clique
  pelo teclado. Ctrl+clique insere e deixa o painel aberto para pôr vários.
  A área de transferência volta ao que era depois de colar.
 
+Package: gurim-familia
+Architecture: all
+Version: 0.1.0~alfa7
+Priority: optional
+Section: admin
+Maintainer: Equipe Gurim OS <contato@gurimos.cloud>
+Installed-Size: 132
+Depends: python3 (>= 3.12), python3-gi, gir1.2-glib-2.0, gir1.2-gtk-3.0, gurim-comum, nftables, dnsmasq-base, acl, openssl, polkitd, pkexec, libpam-runtime, libpam-modules, systemd
+Recommends: malcontent, avahi-daemon, avahi-utils, libnss-mdns
+Filename: pool/main/g/gurim-familia/gurim-familia_0.1.0~alfa7_all.deb
+Size: 37120
+MD5sum: 5f3f25ceedcf96caa5299a844bd6ad56
+SHA1: 14d79f1f948094c1b9da1934ff4fb122263beb88
+SHA256: a7dfee191fb1f805c7694ce3ce0615b0b4e5b838d6bf2ba3d5ad628bcaa28665
+SHA512: 9d4d822f11bab54a35273cf7d9724d9cb835011663a4da133fa73d893aa35585d03bb01735f895be2a6f822522818996ee64530e58fe338e7396de02db21d289
+Description: Controle dos pais do Gurim OS
+ Tempo de uso, internet e aplicativos por conta de criança, com controle por
+ outro PC da casa.
+
 Package: gurim-files
 Architecture: amd64
 Version: 0.1.0~beta11
@@ -1382,6 +1442,43 @@ MD5sum: d9114b7e908c21cae1ea0a46a4a01fc2
 SHA1: bac7d41361d4dc1e87170fb578fa56b2a26c5a1f
 SHA256: 20ab983c5524b724020452d4fd768ee3cc68c2723bab71e4616f8cff9be82695
 SHA512: 1900ab0dd0eb3139e2ffad3a5d8fba8f345e476bdf6bb1ea631f9df70a4e55f492a8058f148b972e627018a2ac8f1c280205f2645167f30667cdb5fcb2c62fda
+Homepage: https://github.com/eritongrnascimento-svg/gurim-files
+Description: gerenciador de arquivos do Gurim OS (beta)
+ Modo Tradicional ou modo Colunas, com abas, tela dividida, visão rápida,
+ etiquetas e as ações do Gurim no menu de contexto.
+ .
+ Conecta a servidores (SFTP, Windows, NAS, WebDAV e FTP), toca áudio e
+ vídeo num mini player, cuida de discos e pendrives e procura vírus e
+ arquivos com defeito.
+ .
+ É também a janela de abrir e salvar dos outros programas, quando é o
+ gerenciador de arquivos padrão.
+ .
+ Cada cópia é gravada num arquivo temporário, relida do disco e comparada
+ antes de receber o nome final. Ao mover entre discos, o original só sai
+ depois disso. Se a energia cair, o programa oferece continuar.
+ .
+ Fork do Colunas, de Fabricio Polito.
+ .
+ É uma versão de testes e não substitui o gerenciador de arquivos do
+ sistema.
+
+Package: gurim-files
+Architecture: amd64
+Version: 0.1.0~beta14
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 5811
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.19.3), libwayland-client0 (>= 1.11.0), bubblewrap, gvfs, gvfs-backends, udisks2
+Recommends: xdg-desktop-portal, 7zip, dosfstools, exfatprogs, ffmpeg, gvfs-fuse, heif-thumbnailer, libgsf-bin, librsvg2-bin, ntfs-3g, openssh-client, pkexec, poppler-utils, pulseaudio-utils, squashfs-tools
+Suggests: clamav, wsdd
+Filename: pool/main/g/gurim-files/gurim-files_0.1.0~beta14_amd64.deb
+Size: 1868504
+MD5sum: 23e3622e6f69fe2bdc59b11275246088
+SHA1: 6b348cff987d8d85eb62479e1d3744d00f91fdab
+SHA256: fe57bbc53ad81d07be904d75ef4793e4c572a820326deaa34422b0d5d1f1fbe4
+SHA512: f6df0c655c16bc9617c734e6e637de4a3ee4710d2c90d517eff1afa1b43b2da667b8e522b0285b55b7506d1badad7285ec7a5664916d6b26faefe95c2319672d
 Homepage: https://github.com/eritongrnascimento-svg/gurim-files
 Description: gerenciador de arquivos do Gurim OS (beta)
  Modo Tradicional ou modo Colunas, com abas, tela dividida, visão rápida,
@@ -1908,6 +2005,27 @@ Description: temas de ícones Gurim com cor de destaque e contraste adaptável
  segue o esquema claro/escuro para manter controles visíveis no Dolphin e
  outros aplicativos KDE. Preserva o desenho atual de vidro e os logotipos.
 
+Package: gurim-icones
+Architecture: all
+Version: 1.0.7
+Priority: optional
+Section: graphics
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 266
+Depends: python3, python3-gi, python3-cairo, gir1.2-gtk-3.0, libkf6config-bin, gtk-update-icon-cache, systemd
+Filename: pool/main/g/gurim-icones/gurim-icones_1.0.7_all.deb
+Size: 199908
+MD5sum: 826f96c099023639d43dc8bc2f7a98dc
+SHA1: 88c6503fc880b326a03bba7ddd7a295950ed9aaf
+SHA256: c836f7208150ebe49d2b48a6e0c2f70e50ea019eaeb6c1386a2f4b36d04328c6
+SHA512: 48fa99f71da2a9a0834f4f5510d8b28e59ba3929dc0a3995ba9021dc31cef09b05de51bddd9c8bf4d40139fdcb2f886ccfbea71ae8b82d9405b0efad3a81ccb6
+Homepage: https://gurimos.cloud
+Description: temas de ícones Gurim com cor de destaque e contraste adaptável
+ Gera os temas Gurim Ícones a partir dos aplicativos instalados e ajusta as
+ pastas e símbolos marcados à cor de destaque do Plasma. A herança de ícones
+ segue o esquema claro/escuro para manter controles visíveis no Dolphin e
+ outros aplicativos KDE. Preserva o desenho atual de vidro e os logotipos.
+
 Package: gurim-jogos
 Architecture: all
 Version: 1.0.0
@@ -1924,6 +2042,25 @@ SHA512: 54005487d9371acf08600d7e4e4d1f0d3952ab0da73599703f2bd9af73acd3babe148dcb
 Description: Gurim Jogos para instalações do Gurim OS
  Atualiza o aplicativo integrado ao Gurim OS e seu ícone.
  Requer os componentes do Gurim OS incluídos na imagem do sistema.
+
+Package: gurim-jogos
+Architecture: all
+Version: 1.2.0
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 40
+Depends: python3, python3-gi, gir1.2-gtk-3.0, python3-cairo, gurim-comum (>= 1.0.6)
+Recommends: gamemode
+Filename: pool/main/g/gurim-jogos/gurim-jogos_1.2.0_all.deb
+Size: 12572
+MD5sum: 80e57b242e868612a68a41d0c930fb09
+SHA1: ceccc4cd35a81c3e38ecc09e8d4fd85a55f2b8a6
+SHA256: 0f723e09a73f8cf2db395bc409f6d62c2d65cfc0d4b71ce2d1ac92fac949af03
+SHA512: dda32bc1372fd557f3077133f0fb44b42829b0a9204371bbae17df18e4de556a9fa73a8d6730f173b414ad09c6dc426ca7d128bcc912f84d9345743540fb7f25
+Description: Gurim Jogos para instalações do Gurim OS
+ Atualiza o aplicativo integrado ao Gurim OS e seu ícone.
+ Usa o serviço do Gurim OS que já vem no sistema.
 
 Package: gurim-leitor-biblia
 Architecture: all
@@ -2327,6 +2464,35 @@ Description: Gurim PDF — leitor e editor de PDF do Gurim OS
  desenho, formas e setas), formulários, assinatura desenhada ou por imagem, texto e imagem na
  página; reordenar, girar, excluir, extrair e inserir páginas; juntar, dividir, comprimir
  (Ghostscript), OCR (Tesseract), marca d'água, numeração e metadados, com desfazer e refazer.
+
+Package: gurim-pdf
+Architecture: all
+Version: 1.0.1
+Priority: optional
+Section: graphics
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 181
+Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-poppler-0.18, gir1.2-pango-1.0, python3-pikepdf, python3-pil, ghostscript, gurim-comum
+Recommends: tesseract-ocr, tesseract-ocr-por, tesseract-ocr-eng, fonts-jetbrains-mono
+Suggests: ocrmypdf
+Filename: pool/main/g/gurim-pdf/gurim-pdf_1.0.1_all.deb
+Size: 44908
+MD5sum: e67ef88ce5053f3422aed50f02fddf76
+SHA1: 3cf4887d78742262b5627d1831264460423c2865
+SHA256: 7ac78665a0b55580f4a63f404ca2443dbc6b58813b9b36904a2a71afede18c2c
+SHA512: 3f0f431f0c99a560fc039af4481ae917ded22cef9fb0a7584c14933de4057529a6e6275e75ce0bd971e6daf8e245820f2a15d77fb60bc3cb9505450d5dd1a285
+Homepage: https://gurimos.cloud
+Description: Gurim PDF — leitor e editor de PDF do Gurim OS
+ Leitor e editor de PDF do Gurim OS, no lugar do Okular: abas, miniaturas,
+ sumário, busca,
+ apresentação, modo noturno e impressão. Anotações (realce, sublinhado,
+ tachado, nota, texto,
+ desenho, formas e setas), formulários, assinatura desenhada ou por imagem,
+ texto e imagem na
+ página; reordenar, girar, excluir, extrair e inserir páginas; juntar,
+ dividir, comprimir
+ (Ghostscript), OCR (Tesseract), marca d'água, numeração e metadados, com
+ desfazer e refazer.
 
 Package: gurim-pendrive
 Architecture: all
@@ -2986,6 +3152,30 @@ Description: Gurim Smart — celular, telas, áudio, impressão e drivers
  "Enviar para o celular" no menu do Dolphin. Funciona como serviço do usuário
  (gurim-smart.service), sem internet e sem conta.
 
+Package: gurim-smart
+Architecture: all
+Version: 1.4.7
+Priority: optional
+Section: net
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 155
+Depends: python3, python3-gi, gir1.2-gtk-3.0, openssl, systemd, python3-cairo, python3-cups, cups, cups-client, sane-utils, system-config-printer, skanpage, qdbus-qt6, kscreen | gurim-desktop, pulseaudio-utils, polkitd, pkexec, plasma-pa | gurim-desktop, gurim-comum
+Recommends: libnotify-bin, ipp-usb, sane-airscan, wl-clipboard
+Filename: pool/main/g/gurim-smart/gurim-smart_1.4.7_all.deb
+Size: 42108
+MD5sum: b93505af2c06f10520d080468fa4ea6e
+SHA1: 178bf2a5151a969f31ed2eadb2565b3f346493ec
+SHA256: 3d64ce03869ba968e59879ee044e00b43f647edbfc49e1fd1b51f85f3de0b726
+SHA512: 4e09bbc128dfb8c485685b3581113870e196c270f854515a5b890ebf8d66fc5088377f1fddad4c736b6f9fcdd60fca5fe0f8d7a152ee6005077cc94ded7ad048
+Homepage: https://gurimos.cloud
+Description: Gurim Smart — celular, telas, áudio, impressão e drivers
+ Lado do PC do app Gurim Smart: pareamento por código, troca de arquivos nos
+ dois sentidos
+ pela rede local (HTTPS com certificado próprio na porta 47820, descoberta
+ UDP na 47821) e
+ "Enviar para o celular" no menu do Dolphin. Funciona como serviço do usuário
+ (gurim-smart.service), sem internet e sem conta.
+
 Package: gurim-store
 Architecture: all
 Version: 0.7.2
@@ -3241,6 +3431,27 @@ Description: Gurim Store application catalog
  Browse, find, install and update applications from APT, Flatpak and local
  Debian, RPM and AppImage packages.
 
+Package: gurim-teclado-virtual
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 72
+Depends: python3 (>= 3.9), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, python3-xlib, gurim-comum, libwayland-client0, libc6
+Recommends: gir1.2-atspi-2.0, hunspell-pt-br
+Filename: pool/main/g/gurim-teclado-virtual/gurim-teclado-virtual_0.1.0_amd64.deb
+Size: 17324
+MD5sum: 7b6e8f30de1f1c5cb2ee3d8cc074ccbf
+SHA1: cd5a3f0e389c9ce216ac4d1d66f1f0f00fb8ccd3
+SHA256: b58a3969b76e0e55e6ad3f8537938950006fa56fd2caa84aca2e2e5703e2ec4a
+SHA512: 66d2e06ea839d575b46926e890cde283352c3c046da8ea08bb6ce751a5c17bd4940670dbb2c7acfeeaded2ccdf530b26482a226c24a01b93b5bd365133e426b1
+Homepage: https://gurimos.cloud
+Description: Gurim Teclado Virtual - teclado na tela
+ Digita em qualquer app por toque ou mouse, no layout do sistema, com acentos,
+ sugestões de palavras e opção de digitar sem clicar.
+ Não guarda nem envia o que é digitado.
+
 Package: gurim-teclado
 Architecture: all
 Version: 1.0.0
@@ -3257,6 +3468,25 @@ SHA512: 0eaf3447071622b63fb70651a8502152143ddce2b1a7f9c54903fecf1a17981d473bc2b0
 Description: Gurim Teclado para instalações do Gurim OS
  Atualiza o aplicativo integrado ao Gurim OS e seu ícone.
  Requer os componentes do Gurim OS incluídos na imagem do sistema.
+
+Package: gurim-teclado
+Architecture: all
+Version: 1.1.0
+Priority: optional
+Section: utils
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Installed-Size: 39
+Depends: python3, python3-gi, gir1.2-gtk-3.0, python3-cairo, gurim-comum (>= 1.0.6)
+Recommends: gurim-teclado-virtual
+Filename: pool/main/g/gurim-teclado/gurim-teclado_1.1.0_all.deb
+Size: 11524
+MD5sum: f3886eb4eee43bfe78fe3f4efeb2498e
+SHA1: 1378c298879794063204bd058d1137348d223116
+SHA256: ead3e757a14dc59670028989afb494ef6b9c77876934d92f87e780b4649e8d83
+SHA512: 8e2c3cfc4be37d8020b30d0196fe76c5aa8a73a310887269ead77c8e123702b4b7d6a826dda496a9ec5a784da48955fc3616e4402f96425c206dcd0e4f031840
+Description: Gurim Teclado para instalações do Gurim OS
+ Atualiza o aplicativo integrado ao Gurim OS e seu ícone.
+ Usa o serviço do Gurim OS que já vem no sistema.
 
 Package: gurim-terminal
 Architecture: amd64
@@ -3686,6 +3916,27 @@ Description: Atualizações do Gurim OS com avaliação de risco
  Também oferece limpeza do sistema e instalação por ISO ou OTA,
  com verificação da assinatura e do SHA-256 antes de instalar.
 
+Package: gurim-update
+Architecture: all
+Version: 1.6.4
+Priority: optional
+Section: admin
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Depends: gurim-archive-keyring, python3, python3-gi, gir1.2-gtk-3.0, python3-cairo, pkexec | policykit-1, rsync, squashfs-tools (>= 1:4.6), gpgv, apt, debconf, ca-certificates, dpkg-repack
+Recommends: gurim-comum, gir1.2-gtklayershell-0.1, flatpak, gir1.2-flatpak-1.0, kdialog, btrfs-progs, libnotify-bin, squashfs-tools
+Filename: pool/main/g/gurim-update/gurim-update_1.6.4_all.deb
+Size: 383552
+MD5sum: 46d8eb124ef291dcf5063f111d68e184
+SHA1: eb142d13b5c935f6ef5559db163e49908a89fc8d
+SHA256: f992a2bd82f459a533b4f348bee83ca2f7629d320275146e36aaeff8d1093e43
+SHA512: 0d72905651462e2184216f19de48a7139b8f0fd66cabc678aa79547a70236dbd556ccb2233d99f212b4e48fe8989d310a7857e6b0cc2ca127da0cf10eb86ac7a
+Homepage: https://github.com/eritongrnascimento-svg/gurim-update
+Description: Atualizações do Gurim OS com avaliação de risco
+ Reúne atualizações do APT, Plasma, Flatpak e apps do Gurim.
+ O usuário escolhe os itens que deseja instalar e pode ver o risco.
+ Também oferece limpeza do sistema e instalação por ISO ou OTA,
+ com verificação da assinatura e do SHA-256 antes de instalar.
+
 Package: gurim-voz-faber
 Architecture: all
 Version: 0.1.1
@@ -3726,6 +3977,25 @@ Description: Gurim Voz - fala em português, sem internet
  sistema, com a voz natural Faber ou a voz
  leve do eSpeak. O texto é falado no próprio
  computador: nada é gravado nem enviado.
+
+Package: gurim-wallpapers
+Architecture: all
+Version: 1.0.1
+Priority: optional
+Section: x11
+Maintainer: Gurim OS <contato@gurimos.cloud>
+Depends: python3, python3-gi, libnotify-bin
+Recommends: plasma-workspace
+Filename: pool/main/g/gurim-wallpapers/gurim-wallpapers_1.0.1_all.deb
+Size: 24423540
+MD5sum: bc205b80d8106ee5b49ed0f28ec03023
+SHA1: f74b1ebd53455768751c38893dce33f669e57724
+SHA256: 6936950c3b7b66ef22b49705d941ae9451eabeed9b23f272d85a70bbb5c2ab9c
+SHA512: 2f308f78e42129431ac82e95842dc5fd4bb20a7ec3fe10d0c030b24eba4a424dc1902b00536d6cf4c8e7009b2d370b7838e99ac8644fbfbafd432ab6a087e003
+Homepage: https://gurimos.cloud
+Description: Papéis de parede do guriatã, com modo dinâmico
+ Vinte imagens em 4K do Gurim OS. No modo dinâmico, a imagem muda ao longo
+ do dia: amanhecer, dia claro, entardecer e noite.
 
 Package: ilha
 Architecture: amd64
